@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import { Link } from 'react-router-dom';
 import { Linkedin, Instagram, Mail, Phone } from 'lucide-react';
 
 const Footer = () => {
@@ -71,6 +72,14 @@ const Footer = () => {
                   </a>
                 </li>
               ))}
+              <li>
+                <Link
+                  to="/partners"
+                  className="text-text-secondary hover:text-accent-gold transition-colors duration-200 text-sm"
+                >
+                  Partners
+                </Link>
+              </li>
             </ul>
           </motion.div>
 
