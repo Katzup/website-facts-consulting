@@ -3,6 +3,70 @@ import type { BlogPost } from './blogPosts';
 
 export const factsPosts: BlogPost[] = [
   {
+    id: 'facts-right-about-the-direction-wrong-about-the-date',
+    title: "Right About the Direction, Wrong About the Date",
+    excerpt: "A leaked 167-page letter from Leopold Aschenbrenner's AI hedge fund predicts the fall of Nvidia and gold and the rise of Anthropic. The fund's own summer losses carry the more useful lesson: a forecast can be right about where things are going and wrong about when.",
+    content: `<a href="/images/blog/facts/right-about-the-direction-wrong-about-the-date.jpg" target="_blank" rel="noopener noreferrer"><img src="/images/blog/facts/right-about-the-direction-wrong-about-the-date.jpg" alt="Right About the Direction, Wrong About the Date. Two panels: The direction, AI will change your industry, reasonable to plan on. The date, when it arrives, much less certain; don't borrow against it." class="my-6 max-w-full h-auto rounded" loading="lazy"/></a>
+
+<em>What a leaked hedge fund letter about AI can and can't tell a company that will never buy Nvidia stock</em>
+
+Leopold Aschenbrenner may be the best-known forecaster of where artificial intelligence is headed. His fund also lost a large part of its public-stock portfolio this summer. Both of those facts are true at once, and the second one is more useful to a business owner than most of his predictions.
+
+Aschenbrenner is a former OpenAI researcher who became widely known in 2024 for a long essay arguing that machines smarter than people were coming within the decade. He then started a hedge fund, Situational Awareness LP. Last week a 167-page letter from the fund to its investors leaked, first to The Wall Street Journal and then online, according to Business Insider. It has been argued over on social media since.
+
+I haven't read the letter. It is a private document written for the fund's investors, and I don't think a posted copy of someone's confidential investor letter is mine to pass around. What follows is based on the press coverage, which quotes it at length.
+
+## What the letter predicts
+
+The central argument, as reported, is that AI models that help improve themselves will widen the gap between the leading labs and everyone else. From there the letter draws conclusions that range from plausible to startling.
+
+- <strong>Nvidia.</strong> The letter is bearish. "The advance of the AI models will render the engineering expertise at NVDA as obsolete as mathematicians," Aschenbrenner wrote, in a passage quoted by Business Insider. The idea is that models good enough to design chips will cut the cost of designing them.
+- <strong>Anthropic.</strong> "We think that by some measures, Anthropic could be the most profitable company in the world by EOY27," he wrote. The fund has long been a major investor in Anthropic.
+- <strong>Revenue.</strong> One analyst summarized the letter's view that the money in AI comes from intensity of use, a smaller number of customers using it heavily, rather than from broad adoption.
+- <strong>Gold and cities.</strong> Robots mining asteroids would flood the gold market by the early 2030s. Robots building and moving industry would reduce the value of a city location, sending production to "deserts, oceans, and 'perhaps eventually beyond this planet.'"
+- <strong>The Mona Lisa.</strong> It is "perhaps the best 'buy and hold' asset we can come up with." Unfortunately, he added, "the French Republic is not selling."
+
+The reaction split about as you'd expect. Elon Musk wrote that "Leopold is right that all human activity will be vastly exceeded by super intelligence and robots," and added that the timing of investment decisions "matters immensely." The venture capitalist Gavin Baker called the letter great. Ben Golub, an economist at Northwestern, said it has "serious errors that open their argument to attack, in many cases needlessly," among them the assumption that robots will be cheap to deploy and that wages will fall quickly to match them. The analyst Dan Fitzpatrick called it "the oldest story in the book of trading."
+
+## The part of the story the predictions leave out
+
+In July, according to the Journal and CNBC, the fund suffered heavy losses as AI infrastructure stocks fell, and it sold most of its public-stock positions, with Citadel taking on about 80 percent of them. The reported figures for the losses and the fund's size before and after differ from source to source, so I won't repeat a number. What isn't in dispute is that the fund was borrowing to amplify its bets, and the bets went against it before they had time to work.
+
+That is the pattern worth noticing. A forecaster can be right about where something is going and still be ruined by when. Musk's comment, of all the reactions, gets closest to it. The letter may yet prove correct about Nvidia, about Anthropic, even about gold. The fund still had to sell.
+
+I don't know whether Aschenbrenner's long-range forecasts will hold. Some of them read to me like conclusions that depend on a chain of assumptions, each reasonable, multiplied together. Golub's point about robots and wages is the kind of link that tends to break. But I would be uncomfortable dismissing a document because it is bold. People who were early and loud about personal computers, the internet, and cloud computing were also called outlandish, and some of them were.
+
+## What a CxO can take from it
+
+Most of the companies I work with will never own Nvidia stock, and none will mine an asteroid. Three ideas still carry over.
+
+<strong>Separate the direction from the date.</strong> Leadership teams often agree that AI will change their industry and then make commitments as if they also knew when. Those are two different claims, and the second deserves much less confidence. A plan that depends on the direction being right can survive a slow year. A plan that depends on the date being right, a three-year payback on a system, a hiring freeze that assumes automation arrives on schedule, cannot.
+
+<strong>Don't borrow against a forecast.</strong> The fund's problem was not the forecast. It was the leverage that left no room to wait. A smaller company's version of leverage is rarely a margin loan. It is a large fixed commitment, a long contract, or a reorganization that can't be undone if the technology arrives later than expected. Spending in stages, with a <a href="/blog/what-would-make-you-reverse-it" class="text-navy underline">condition written down for pausing</a>, costs some speed and buys the ability to be early without being finished.
+
+<strong>Look at intensity, not adoption.</strong> If the letter is right that the revenue goes to heavy users, the same logic probably applies inside a company. Giving everyone a license and counting log-ins measures adoption. The returns, if they come, more likely come from a few processes where AI is used deeply and every day. That is a narrower and more testable bet.
+
+## The open question
+
+Aschenbrenner has bet heavily that the future arrives fast. If he is right, the companies that waited will look slow. If he is early, the ones that committed everything on his schedule will look like his fund did in July.
+
+The question for a leadership team isn't whether to believe him. It is which of your current AI commitments assumes not just that the change is coming, but that it is coming on time, and what you would do if it came two years late.
+
+## Sources
+
+Truman Dickerson, "The 5 wildest AI predictions from Leopold Aschenbrenner's leaked investor letter," <em>Business Insider</em>, November 28, 2026. The quotations from the letter are from this article. <a href="https://uk.finance.yahoo.com/news/5-wildest-ai-predictions-leopold-211115743.html" target="_blank" rel="noopener noreferrer" class="text-navy underline">Link</a>
+
+Truman Dickerson, "What smart people are saying about Leopold Aschenbrenner's leaked investor letter," <em>Business Insider</em>, November 29, 2026. The reactions from Musk, Baker, Golub, Fitzpatrick, and the revenue summary are from this article. <a href="https://uk.finance.yahoo.com/news/smart-people-saying-leopold-aschenbrenners-224203002.html" target="_blank" rel="noopener noreferrer" class="text-navy underline">Link</a>
+
+The fund's July 2026 losses and the Citadel transaction were reported by <em>The Wall Street Journal</em> and CNBC on July 30-31, 2026.`,
+    author: 'Bob Katz',
+    date: '2026-11-30',
+    category: 'CxO Advisory',
+    image: '/images/blog/facts/right-about-the-direction-wrong-about-the-date.jpg',
+    readTime: '5 min',
+    slug: 'right-about-the-direction-wrong-about-the-date',
+  },
+  {
     id: 'facts-what-would-make-you-reverse-it',
     title: "The Recommendation Was Approved. What Would Make You Reverse It?",
     excerpt: "Most setbacks are not crises, and most plans never say which ones are. Why the condition for pausing a decision belongs on the page the day it is approved, who should be allowed to pause, and why the threshold has to come first.",
