@@ -3,6 +3,307 @@ import type { BlogPost } from './blogPosts';
 
 export const factsPosts: BlogPost[] = [
   {
+    id: 'facts-piketty-was-right-about-compounding',
+    title: "Piketty Was Right About Compounding. But Is He Asking the Right Question?",
+    excerpt: "Piketty's r > g is sound arithmetic. But in an economy where capital can increasingly do the work of labor, the question that matters may be who owns the capital. The wealthiest 10% of U.S. households hold about 88% of corporate equities and mutual fund shares; the bottom half hold 0.6%.",
+    content: `<a href="/images/blog/facts/piketty-was-right-about-compounding.webp" target="_blank" rel="noopener noreferrer"><img src="/images/blog/facts/piketty-was-right-about-compounding.webp" alt="Cover: Piketty Was Right About Compounding. But Is He Asking the Right Question? A group of people, among them an office worker and construction workers, look out at a city skyline at dusk. A humanoid robot rises over the city, and a glowing line labelled Capital (r) climbs away from a flatter line labelled Economy (g) toward a lit penthouse, beside the formula r > g." class="my-6 max-w-full h-auto rounded" loading="lazy"/></a>
+
+<em>In an AI-driven economy, the distribution of capital ownership may become every bit as important as the taxation of capital returns.</em>
+
+<strong>SentientEdge | Economics, Capital Markets & Artificial Intelligence</strong>
+
+In 2014, French economist Thomas Piketty published <em>Capital in the Twenty-First Century</em>, a book that turned a remarkably simple mathematical inequality into one of the most consequential economic debates of our time:
+
+<strong>r > g</strong>
+
+When the rate of return on capital exceeds the rate of economic growth, accumulated wealth has the potential to grow faster than the economy that supports it. Over generations, this dynamic can contribute to an increasing concentration of wealth among those who already possess it.
+
+Piketty has advocated progressive wealth taxation as a means of counteracting this tendency.
+
+More than a decade after the publication of his book, however, artificial intelligence is introducing a new dimension to the discussion.
+
+What happens when the capital that generates those returns becomes increasingly capable of performing the work previously performed by labor?
+
+And what happens when the people whose labor is being displaced own relatively little of that capital?
+
+The answers may require us to look beyond the traditional debate over taxing the rich.
+
+## The Mathematics of Inequality
+
+From a mathematical perspective, Piketty's observation is straightforward.
+
+Assume that capital generates an annual real return of 5%, while the economy grows at a real rate of 2%. If all investment returns are reinvested, the compounding effect produces a substantial divergence.
+
+<div class="overflow-x-auto mb-6"><table class="w-full text-sm text-left text-gray-700 border-collapse"><thead><tr><th class="py-2 pr-4 font-semibold text-dark-blue border-b border-gray-300">Years</th><th class="py-2 pr-4 font-semibold text-dark-blue border-b border-gray-300" style="text-align:right">Capital at 5%</th><th class="py-2 pr-4 font-semibold text-dark-blue border-b border-gray-300" style="text-align:right">Economy at 2%</th></tr></thead><tbody><tr><td class="py-2 pr-4 border-b border-gray-200">0</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">100</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">100</td></tr><tr><td class="py-2 pr-4 border-b border-gray-200">10</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">163</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">122</td></tr><tr><td class="py-2 pr-4 border-b border-gray-200">20</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">265</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">149</td></tr><tr><td class="py-2 pr-4 border-b border-gray-200">30</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">432</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">181</td></tr><tr><td class="py-2 pr-4 border-b border-gray-200">40</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">704</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">221</td></tr><tr><td class="py-2 pr-4 border-b border-gray-200">50</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">1,147</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">269</td></tr></tbody></table></div>
+
+After 50 years, the original capital has grown more than elevenfold, while the economy has grown less than threefold. The value of that capital relative to economic output has more than quadrupled.
+
+Anyone familiar with investment management recognizes the power of this arithmetic.
+
+But anyone familiar with investment management should also recognize its limitations.
+
+Capital does not earn a predictable 5% every year. Businesses fail. Investments lose money. Wealth holders consume a portion of their returns, pay taxes, divide their estates among heirs and occasionally destroy fortunes through spectacularly poor capital allocation.
+
+Meanwhile, new wealth is created through entrepreneurship, employment, savings and technological innovation.
+
+We are comparing the potential growth of an existing stock of capital with the growth of an annual flow of economic output. They are related, but they are not interchangeable.
+
+Even Piketty acknowledges this distinction. In a 2015 article published in the <em>Journal of Economic Perspectives</em>, he clarified that the gap between capital returns and economic growth is an important explanatory factor, but neither the only nor even the primary tool for explaining changes in inequality or forecasting its future path.
+
+The mathematics is sound. Its application requires considerably more context.
+
+## Is r > g Actually a Problem?
+
+Before discussing how to narrow the gap between capital returns and economic growth, we should ask why that gap exists in the first place.
+
+Suppose an entrepreneur invests $10 million in a business that develops a revolutionary technology. The business generates a 20% return on invested capital while the broader economy grows at 2%.
+
+Is that evidence of economic dysfunction?
+
+Not necessarily.
+
+The entrepreneur accepted uncertainty, committed resources, deferred consumption and potentially created something that did not previously exist. Customers benefit from new products. Employees receive compensation. Suppliers generate revenue. Investors earn returns.
+
+The same cannot necessarily be said for a business that generates exceptional returns by restricting competition, exploiting regulatory advantages or extracting monopoly rents.
+
+Both businesses may generate identical financial returns, but their contributions to the economy are fundamentally different.
+
+Piketty's inequality does not distinguish between them.
+
+From a capital allocation perspective, that distinction matters.
+
+An economy in which exceptional returns attract investment toward productive opportunities is not the same as an economy in which exceptional returns are sustained by barriers preventing others from competing.
+
+The appropriate economic response to each may also be quite different.
+
+## The Variable We May Be Overlooking
+
+Much of the public discussion surrounding Piketty focuses on two variables: the return on capital and the growth of the economy.
+
+But there is another variable that deserves considerably more attention:
+
+<strong>Who owns the capital?</strong>
+
+Consider two hypothetical economies with identical economic growth rates, identical returns on capital and identical levels of technological innovation.
+
+In the first economy, ownership of productive assets is broadly distributed. Most households participate meaningfully in the capital markets through retirement accounts, pensions, investment funds or employee ownership programs.
+
+In the second economy, ownership of productive assets is concentrated among a relatively small number of individuals.
+
+The mathematical relationship between r and g is identical in both economies.
+
+Their distributional outcomes may be dramatically different.
+
+This is not merely a theoretical distinction.
+
+According to the Federal Reserve's Distributional Financial Accounts for the second quarter of 2026, ownership of assets classified as corporate equities and mutual fund shares in the United States was distributed approximately as follows:
+
+<div class="overflow-x-auto mb-6"><table class="w-full text-sm text-left text-gray-700 border-collapse"><thead><tr><th class="py-2 pr-4 font-semibold text-dark-blue border-b border-gray-300">Household wealth percentile</th><th class="py-2 pr-4 font-semibold text-dark-blue border-b border-gray-300" style="text-align:right">Share of assets</th></tr></thead><tbody><tr><td class="py-2 pr-4 border-b border-gray-200">Wealthiest 1%</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">50.9%</td></tr><tr><td class="py-2 pr-4 border-b border-gray-200">Next 9%</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">37.2%</td></tr><tr><td class="py-2 pr-4 border-b border-gray-200">Next 40%</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">11.4%</td></tr><tr><td class="py-2 pr-4 border-b border-gray-200">Bottom 50%</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">0.6%</td></tr></tbody></table></div>
+
+These figures exclude separately classified pension entitlements and should not be interpreted as a complete measure of households' indirect exposure to equity markets. Nevertheless, the concentration is striking.
+
+The wealthiest 10% hold approximately 88% of the assets in this category.
+
+Half of American households collectively hold less than 1%.
+
+When capital markets appreciate, the benefits are distributed in accordance with ownership, not population.
+
+That observation becomes particularly important when we consider what artificial intelligence might do to the relationship between capital and labor.
+
+## Artificial Intelligence Changes the Equation
+
+Throughout much of modern economic history, technological innovation has increased the productivity of human labor.
+
+The steam engine, electricity, mechanization and computers changed how humans worked, eliminated certain occupations and created entirely new industries and employment opportunities.
+
+Artificial intelligence may ultimately follow a similar trajectory.
+
+But there is a possibility that deserves serious consideration: AI could become a sufficiently effective substitute for certain forms of cognitive labor that the relationship between corporate growth and employment growth fundamentally changes.
+
+Consider a hypothetical company with $1 billion in annual revenue and a 15% operating margin.
+
+Through the deployment of artificial intelligence, it increases revenue by 10% while reducing operating expenses by $100 million.
+
+For simplicity, assume that the incremental revenue is generated without additional operating expenses and that the expense savings are net of AI deployment costs.
+
+<div class="overflow-x-auto mb-6"><table class="w-full text-sm text-left text-gray-700 border-collapse"><thead><tr><th class="py-2 pr-4 font-semibold text-dark-blue border-b border-gray-300">Financial metric</th><th class="py-2 pr-4 font-semibold text-dark-blue border-b border-gray-300" style="text-align:right">Before AI</th><th class="py-2 pr-4 font-semibold text-dark-blue border-b border-gray-300" style="text-align:right">After AI</th></tr></thead><tbody><tr><td class="py-2 pr-4 border-b border-gray-200">Revenue</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">$1.00B</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">$1.10B</td></tr><tr><td class="py-2 pr-4 border-b border-gray-200">Operating expenses</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">$850M</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">$750M</td></tr><tr><td class="py-2 pr-4 border-b border-gray-200">Operating profit</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">$150M</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">$350M</td></tr><tr><td class="py-2 pr-4 border-b border-gray-200">Operating margin</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">15.0%</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">31.8%</td></tr></tbody></table></div>
+
+Revenue increases by 10%.
+
+Operating profit increases by 133%.
+
+Under these deliberately aggressive assumptions, the company has created substantial economic value for its shareholders.
+
+But how much additional income has it created for its employees?
+
+That depends on where the expense reductions occurred, whether displaced employees find comparable employment, whether remaining employees participate in the productivity gains and whether competition ultimately passes some of those gains on to customers.
+
+This example is not a forecast. It illustrates the potential divergence between corporate profitability and labor income.
+
+Multiply this dynamic across thousands of enterprises and the implications become significant.
+
+We could experience a period in which GDP increases, corporate earnings accelerate and equity markets generate substantial returns, while portions of the population experience stagnant wages or deteriorating employment prospects.
+
+Research published by the International Monetary Fund has identified this possibility. A 2025 working paper, <em>AI Adoption and Inequality</em>, explores how artificial intelligence could affect wage inequality differently from previous waves of automation while simultaneously increasing wealth inequality through higher capital returns.
+
+The implications are not predetermined. But they are substantial enough to warrant attention.
+
+## When Economic Growth Is Not Enough
+
+One response to Piketty's analysis is that we should concentrate on increasing g rather than reducing r.
+
+There is considerable economic logic to that argument. Higher productivity, innovation and economic growth can improve living standards without necessarily penalizing successful capital allocation.
+
+Artificial intelligence, however, introduces an interesting complication.
+
+Consider the following illustrative scenarios:
+
+<div class="overflow-x-auto mb-6"><table class="w-full text-sm text-left text-gray-700 border-collapse"><thead><tr><th class="py-2 pr-4 font-semibold text-dark-blue border-b border-gray-300">Economic variable</th><th class="py-2 pr-4 font-semibold text-dark-blue border-b border-gray-300" style="text-align:right">Conventional economy</th><th class="py-2 pr-4 font-semibold text-dark-blue border-b border-gray-300" style="text-align:right">AI-intensive economy</th></tr></thead><tbody><tr><td class="py-2 pr-4 border-b border-gray-200">Real return on capital (r)</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">5%</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">8%</td></tr><tr><td class="py-2 pr-4 border-b border-gray-200">Real GDP growth (g)</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">2%</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">4%</td></tr><tr><td class="py-2 pr-4 border-b border-gray-200">Real median wage growth</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">2%</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">1%</td></tr><tr><td class="py-2 pr-4 border-b border-gray-200">Difference between r and g</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">3%</td><td class="py-2 pr-4 border-b border-gray-200" style="text-align:right">4%</td></tr></tbody></table></div>
+
+Economic growth has doubled.
+
+Yet the gap between capital returns and economic growth has increased, while median wage growth has slowed.
+
+The aggregate economy is performing better. Its representative worker is not necessarily experiencing a corresponding improvement.
+
+This is one of the limitations of relying on GDP growth as the principal indicator of economic prosperity.
+
+GDP tells us how much an economy produces. It does not tell us how the benefits of that production are distributed.
+
+In an AI-intensive economy, corporate earnings and stock market indices may become similarly incomplete measures of broadly shared prosperity.
+
+## The Demand-Side Paradox
+
+There is another dimension to this discussion that should concern investors and corporate executives.
+
+One company's labor expense is another company's customer income.
+
+From the perspective of an individual enterprise, reducing labor costs through automation may be an entirely rational decision.
+
+From the perspective of the aggregate economy, however, simultaneous reductions in labor income across numerous enterprises could create a different problem.
+
+Who purchases the additional products and services that these increasingly productive businesses are capable of producing?
+
+Lower prices, new occupations, capital income, government spending and investment could offset some or all of the loss in purchasing power. The net effect is uncertain.
+
+Nevertheless, the distinction between microeconomic rationality and macroeconomic sustainability is important.
+
+What makes financial sense for every individual company does not necessarily produce the same outcome when aggregated across the entire economy.
+
+Businesses require customers. Customers require purchasing power.
+
+An economy characterized by extraordinary productive capacity but insufficiently distributed purchasing power could face a demand problem alongside its celebrated supply-side achievements.
+
+The distribution of AI's financial benefits is therefore not exclusively a question of social equity.
+
+It may also become a question of long-term corporate profitability and investment sustainability.
+
+## Taxing Capital Versus Broadening Its Ownership
+
+Piketty's proposed wealth taxation addresses the concentration of accumulated assets through redistribution.
+
+Supporters argue that conventional income taxation fails to capture much of the economic appreciation experienced by the wealthiest households, particularly when capital gains remain unrealized.
+
+Critics raise legitimate concerns about asset valuations, investment incentives, liquidity, capital migration and administrative complexity.
+
+These competing considerations deserve empirical analysis rather than ideological dismissal.
+
+But wealth taxation is only one mechanism through which the distribution of economic benefits can be influenced.
+
+Another approach is to examine how more individuals might participate in the ownership of productive capital.
+
+Existing and proposed mechanisms include:
+
+- Broader participation in retirement investment programs, particularly among lower-income households.
+- Employee stock ownership and appropriately diversified equity compensation.
+- Profit-sharing arrangements that allow employees to participate in productivity improvements.
+- Capital endowments or investment accounts established early in life.
+- Greater access to entrepreneurial capital and business ownership.
+- Broadly owned investment funds that provide diversified exposure to productive assets.
+
+None of these approaches is a complete solution.
+
+Employee ownership can expose workers to the simultaneous loss of employment and invested wealth. Retirement programs often provide the greatest benefits to households already capable of saving. Public investment funds raise questions of governance, funding and political influence. Equity ownership also exposes households to market risk.
+
+Moreover, expanding capital ownership does not eliminate the need for adequate wages, effective competition or opportunities for meaningful employment.
+
+Nevertheless, these mechanisms address a different part of the problem.
+
+Taxation can redistribute some of the benefits of capital ownership after they have accrued.
+
+Broader ownership can change who receives those benefits as they accrue.
+
+The distinction is economically significant.
+
+## A Different Set of Metrics
+
+As investors, analysts and corporate executives, we may need to expand the set of metrics through which we evaluate the economic impact of artificial intelligence.
+
+Today, much of the AI investment discussion revolves around capital expenditures, revenue growth, productivity improvements, operating margins and returns on invested capital.
+
+These are essential measurements.
+
+But they tell only part of the story.
+
+A more comprehensive economic dashboard might also track:
+
+<div class="overflow-x-auto mb-6"><table class="w-full text-sm text-left text-gray-700 border-collapse"><thead><tr><th class="py-2 pr-4 font-semibold text-dark-blue border-b border-gray-300">Metric</th><th class="py-2 pr-4 font-semibold text-dark-blue border-b border-gray-300">What it tells us</th></tr></thead><tbody><tr><td class="py-2 pr-4 border-b border-gray-200">Real median household income</td><td class="py-2 pr-4 border-b border-gray-200">Whether household purchasing power is improving</td></tr><tr><td class="py-2 pr-4 border-b border-gray-200">Labor share of national income</td><td class="py-2 pr-4 border-b border-gray-200">How economic output is distributed between labor and other income sources</td></tr><tr><td class="py-2 pr-4 border-b border-gray-200">Distribution of capital ownership</td><td class="py-2 pr-4 border-b border-gray-200">Who participates in investment returns</td></tr><tr><td class="py-2 pr-4 border-b border-gray-200">Productivity versus median wage growth</td><td class="py-2 pr-4 border-b border-gray-200">Whether workers share in productivity improvements</td></tr><tr><td class="py-2 pr-4 border-b border-gray-200">Employment intensity of economic growth</td><td class="py-2 pr-4 border-b border-gray-200">How much employment accompanies additional output</td></tr><tr><td class="py-2 pr-4 border-b border-gray-200">Industry concentration</td><td class="py-2 pr-4 border-b border-gray-200">Whether economic returns are supported by competitive markets</td></tr></tbody></table></div>
+
+Monitoring these metrics alongside conventional financial indicators would provide a more complete picture of how AI is transforming the economy.
+
+For investors, it could also provide an early indication of structural demand risks that traditional financial models may overlook.
+
+## The Question Beyond Piketty
+
+Piketty's original contribution was to remind us that the accumulation of capital is inseparable from the distribution of economic outcomes.
+
+Artificial intelligence may make that relationship even more consequential.
+
+In an earlier industrial economy, most individuals participated in economic growth primarily by selling their labor.
+
+If artificial intelligence substantially reduces the amount of human labor required to produce goods and services, that traditional mechanism of participation may become less reliable for some households.
+
+Individuals who own productive capital will have a mechanism through which they can benefit from this transformation.
+
+Those who depend exclusively on selling their labor may face a more uncertain future.
+
+The eventual outcome will depend on technological capabilities, competitive markets, institutional arrangements, public policy and the adaptability of both businesses and workers.
+
+But the question deserves attention now, while the infrastructure of the AI economy is being built, rather than after its economic benefits have already been distributed.
+
+Perhaps the most consequential economic question of the next several decades will not simply be how much wealth the rich should be permitted to accumulate, or how heavily that wealth should be taxed.
+
+It will be how ordinary individuals participate in an economy in which capital can increasingly perform the work of labor.
+
+Piketty asked us to consider what happens when capital grows faster than the economy.
+
+Artificial intelligence forces us to consider a complementary question:
+
+<strong>What happens when capital can increasingly do the work, but most of the people whose work it performs own very little of the capital?</strong>
+
+### References and Further Reading
+
+1. Thomas Piketty, <em>Capital in the Twenty-First Century</em>, Harvard University Press, 2014.
+
+2. Thomas Piketty, <a href="https://www.aeaweb.org/articles?id=10.1257/jep.29.1.67" target="_blank" rel="noopener noreferrer" class="text-navy underline">Putting Distribution Back at the Center of Economics: Reflections on Capital in the Twenty-First Century</a>, <em>Journal of Economic Perspectives</em>, Winter 2015.
+
+3. Federal Reserve, <a href="https://www.federalreserve.gov/releases/z1/dataviz/dfa/compare/chart/" target="_blank" rel="noopener noreferrer" class="text-navy underline">Distributional Financial Accounts</a>, second quarter 2026, released September 18, 2026.
+
+4. International Monetary Fund, <a href="https://www.imf.org/en/publications/staff-discussion-notes/issues/2024/01/14/gen-ai-artificial-intelligence-and-the-future-of-work-542379" target="_blank" rel="noopener noreferrer" class="text-navy underline">Gen-AI: Artificial Intelligence and the Future of Work</a>, January 2024.
+
+5. Emma Rockall, Marina M. Tavares and Carlo Pizzinelli, <a href="https://www.imf.org/-/media/files/publications/wp/2025/english/wpiea2025068-print-pdf.pdf" target="_blank" rel="noopener noreferrer" class="text-navy underline">AI Adoption and Inequality</a>, IMF Working Paper, April 2025.
+
+6. Michael S. Barr, <a href="https://www.federalreserve.gov/newsevents/speech/barr20261112a.htm" target="_blank" rel="noopener noreferrer" class="text-navy underline">American Inequality and the Future of AI</a>, Federal Reserve, November 12, 2026.
+
+<em>SentientEdge examines the intersection of artificial intelligence, quantitative analysis, capital markets and economic decision-making.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-01',
+    category: 'AI',
+    image: '/images/blog/facts/piketty-was-right-about-compounding.webp',
+    readTime: '11 min',
+    slug: 'piketty-was-right-about-compounding',
+  },
+  {
     id: 'facts-right-about-the-direction-wrong-about-the-date',
     title: "Right About the Direction, Wrong About the Date",
     excerpt: "A leaked 167-page letter from Leopold Aschenbrenner's AI hedge fund predicts the fall of Nvidia and gold and the rise of Anthropic. The fund's own summer losses carry the more useful lesson: a forecast can be right about where things are going and wrong about when.",
