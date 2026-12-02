@@ -533,6 +533,157 @@ Securities and Exchange Commission, "Semiannual Reporting," proposed rule, File 
     slug: 'who-decides-how-often-bad-news-gets-reported',
   },
   {
+    id: 'facts-cxo-advisory-letter-2026-12-02',
+    title: "CxO Advisory Letter: Week of December 2, 2026",
+    excerpt: "In the same Gartner survey, 47% had already overrun their 2026 AI budgets. Also this week: a coding-assistant study that found fewer junior hires and no rise in separations, the smallest online sellers' gains from platform AI, internal first-timers taking the top HR job, and what the Fed's November Beige Book did and didn't say about AI.",
+    content: `## This week
+
+More than half of finance leaders at companies with $250 million or more in revenue now plan to fund next year's AI increases by cutting SG&amp;A headcount and budgets. In the same survey, 47% said they had already overspent this year's AI budget. The strongest causal study of the week points somewhere else: when large firms adopted a coding assistant, separations did not rise. They hired about 29% fewer technical people, and most of the reduction came at the junior level. Meanwhile the Federal Reserve's November Beige Book, whose October edition tied AI to slower hiring in five districts, left AI out of its national summary entirely.
+
+## Finance &amp; performance management
+
+### Finance leaders plan to fund AI by cutting SG&amp;A, while nearly half have already overrun their AI budgets
+
+<em>Gartner survey, released November 30, 2026; reported by CFO Dive, "Workforce cuts expected to fund AI budget hikes in 2027: Gartner," December 1, 2026.</em> <a href="https://www.cfodive.com/news/workforce-cuts-help-fund-cfos-ai-investments-gartner/875942/" class="text-navy underline" target="_blank" rel="noopener noreferrer">CFO Dive</a> · <a href="https://www.gartner.com/en/newsroom/press-releases/2026-11-30-gartner-says-enterprises-risk-undermining" class="text-navy underline" target="_blank" rel="noopener noreferrer">Gartner release</a>
+
+<strong>What the evidence shows.</strong> Gartner surveyed 150 CFOs and finance executives worldwide at organizations with at least $250 million in annual revenue, between August 17 and September 17. The sample size, dates and revenue cutoff match Gartner's November 11 release on M&amp;A and capital spending, which suggests it is the same survey.
+
+- 92% expect to increase AI budgets in 2027, with average AI spending projected to rise 15% to 16%.
+- 54% plan to fund that increase with SG&amp;A headcount and budget reductions.
+- 70% expect AI-driven automation to cause SG&amp;A headcount reductions next year.
+- On overall workforce, the split is close: 43% expect to add headcount in 2027 and 41% expect cuts.
+- 47% exceeded their initial 2026 AI budgets. The most common cause was higher-than-expected usage charges; data preparation, systems integration and implementation consulting also contributed.
+- 67% hold a contingency buffer of only 1% to 10% for unexpected AI costs.
+
+Gartner's Nauman Abbasi says finance has offered up more headcount reductions than the other SG&amp;A functions, and procurement has seen the smallest AI savings. His warning: "Pre-baking anticipated AI cost reductions into budgets often backfires." Gartner recommends not removing roles until AI-enabled workflows are "operationally mature," and funding further AI spending from savings already realized.
+
+<a href="/images/blog/facts/cxo-advisory-letter-2026-12-02-gartner-ai-funding-sga.png" target="_blank" rel="noopener noreferrer"><img src="/images/blog/facts/cxo-advisory-letter-2026-12-02-gartner-ai-funding-sga.png" alt="Bar chart: Gartner survey of 150 CFOs and finance executives at firms with $250 million or more in revenue, August 17 to September 17, 2026. Expect to raise AI budget in 2027: 92%. Expect AI-driven SG&amp;A headcount cuts: 70%. Plan to fund the AI increase with SG&amp;A cuts: 54%. Exceeded initial 2026 AI budget: 47%. Source: Gartner, via CFO Dive." class="my-6 max-w-full h-auto rounded" loading="lazy"/></a>
+
+<strong>How solid is it.</strong> INDEPENDENT SURVEY. The sample is small (150) and global, the companies are $250M and up, and most of the figures are plans, not results; the 47% overrun is the exception. The figures here are as CFO Dive reported them.
+
+<strong>Which roles it affects.</strong> CFO, Chief Accounting Officer/Controller, CIO, CHRO.
+
+<strong>For an SMB leadership team.</strong>
+
+- In the 2027 budget, list every AI line that assumes a headcount saving. For each one, name the workflow, the date it must be running in production, and who signs off that it works before the role is removed.
+- Pull 2026 actual AI spend against plan by vendor. If usage-based charges drove an overrun, set the 2027 AI contingency from that variance rather than a flat percentage.
+
+## C-suite role shifts
+
+### Companies are promoting from within for the top HR job, and CHROs are staying longer
+
+<em>Russell Reynolds Associates, Global CHRO Turnover Index (Q1–Q3 2026 update); reported by HRD America, "Half of appointed CHROs in 2026 are internal first-timers," November 12, 2026.</em> <a href="https://www.russellreynolds.com/en/insights/reports-surveys/global-chro-turnover-index" class="text-navy underline" target="_blank" rel="noopener noreferrer">Russell Reynolds</a> · <a href="https://www.hcamag.com/us/specialization/leadership/half-of-appointed-chros-in-2026-are-internal-first-timers/597227" class="text-navy underline" target="_blank" rel="noopener noreferrer">HRD America</a>
+
+<strong>What the evidence shows.</strong> The index tracks top HR appointments at companies in 12 major indices, including the S&amp;P 500, FTSE 100, DAX 40, Nikkei 225 and S&amp;P/TSX Composite. For the first three quarters of 2026:
+
+- 126 CHROs were appointed globally, up 9% from a year earlier.
+- Departures fell 33%, from 121 to 81.
+- Average tenure of outgoing CHROs rose to 5.36 years, against an eight-year average of 4.86 years. That is the highest in the series.
+- 50% of appointees were internal hires who had never been a public-company CHRO, also the highest in the series. External first-timers fell to 14%, a series low. Experienced CHROs made up 36%.
+
+In 2025, the index counted 155 appointments, up from 124 in 2024, with elevated CEO turnover at S&amp;P 500 companies named as a likely driver. HRD America's report of the 2026 index says CEO turnover is beginning to "normalise following two consecutive years of record highs." The succession questions it raises are whether a candidate can "operate as an enterprise leader," "lead across the seams," and "exercise judgment in ambiguity."
+
+<strong>How solid is it.</strong> PRIMARY DATA (appointment counts), large listed companies only. The Q1–Q3 2026 figures appear in HRD America's report of the index. Russell Reynolds' public page shows only the 2025 figures.
+
+<strong>Which roles it affects.</strong> CHRO/Chief People Officer, CEO.
+
+<strong>For an SMB leadership team.</strong> Large companies are betting that the person running HR next should come from inside and be judged on enterprise leadership, not HR depth. For a company your size, ask whether there is an internal candidate who could take on the people role within two years. Then name the one or two enterprise responsibilities, such as workforce planning tied to the AI budget, that person should own now as a test.
+
+## Tech/IT strategy for the mid-market
+
+### When large firms adopted a coding assistant, they hired fewer junior engineers and separations did not rise
+
+<em>Lindsey Raymond (MIT) and Eleanor Dillon (Microsoft Research), "AI-Assisted Programming and Labor Demand," arXiv 2611.31083, posted November 23, 2026.</em> <a href="https://arxiv.org/abs/2611.31083" class="text-navy underline" target="_blank" rel="noopener noreferrer">arXiv</a>
+
+<strong>What the evidence shows.</strong> The study follows 5,414 GitHub Enterprise customers headquartered in the Americas and Europe, monthly from January 2021 to June 2025. Together the firms employ about 45 million people and 1.6 million U.S. technical workers. The firms had software contract reviews scheduled before GitHub Copilot existed. The authors use those review dates to separate the effect of adopting from the kind of firm that adopts early. Without that step, early adopters look different: they were already hiring more and had larger, more technical workforces.
+
+- Among firms the review pushed into adopting, quarterly technical hiring fell 29% after one year, from roughly 55 hires per firm to roughly 39.
+- Junior software engineer hiring fell about 40%. Hiring of experienced engineers and of systems and infrastructure staff did not change detectably.
+- The share of junior technical hires going into code-intensive roles fell from 72% to an estimated 52%.
+- Experienced hires became more selective: 1.3 more years of experience on average, and 4.7 points more likely to hold a master's or PhD.
+- There was no change in separations, total technical headcount or time to fill vacancies, and hiring did not move offshore to India.
+- Accountant hiring, used as a placebo, did not move.
+
+<a href="/images/blog/facts/cxo-advisory-letter-2026-12-02-copilot-junior-code-share.png" target="_blank" rel="noopener noreferrer"><img src="/images/blog/facts/cxo-advisory-letter-2026-12-02-copilot-junior-code-share.png" alt="Bar chart: share of junior technical hires going into code-intensive roles, 72% before GitHub Copilot adoption and an estimated 52% after. Source: Raymond (MIT) and Dillon (Microsoft Research), arXiv 2611.31083." class="my-6 max-w-full h-auto rounded" loading="lazy"/></a>
+
+<strong>How solid is it.</strong> PRIMARY DATA (quasi-experimental working paper, not yet peer reviewed). The main weakness is precision: the 95% confidence interval on the 29% figure is wide and includes zero. The firms are large multinationals with an average of 8,284 employees. The tools studied are first-generation autocomplete and chat, not the agentic tools now being sold. One co-author works at Microsoft, which owns GitHub.
+
+<strong>Which roles it affects.</strong> CTO, CIO, CHRO, CFO.
+
+<strong>For an SMB leadership team.</strong>
+
+- Ask the CTO or IT lead how many 2027 technical requisitions are for junior, code-heavy roles, and which of those were written before the team had coding assistants.
+- If junior hiring falls, decide now where your future mid-level engineers will come from, whether through apprenticeships, internal moves from support roles, or paying more for experienced hires later. Put a number on that choice.
+
+## AI adoption in SMBs
+
+### On a shared AI platform, the smallest sellers gained the most
+
+<em>Panle Jia Barwick, Lu Fang, Jinhan Liu, Huilan Xu and Zhe Yuan, "AI as Shared Business Infrastructure: Firm Growth and the Distribution of Gains," NBER Working Paper 36003, November 2026.</em> <a href="https://www.nber.org/papers/w36003" class="text-navy underline" target="_blank" rel="noopener noreferrer">NBER</a>
+
+<strong>What the evidence shows.</strong> In 2024 a large Chinese e-commerce platform built a generative AI system into the operating software its sellers already use. The system runs on models and data the platform maintains, so sellers get ready-to-use applications without building anything. The authors link complete records of each firm's AI use to its monthly operations and sales, focusing on firms with annual sales below RMB 5 million (roughly $700,000).
+
+- Adoption raised monthly sales by 51.6%, mainly through a 47.0% increase in orders.
+- Adopters reached more customers, updated product lines faster, and delivered better product and service quality.
+- Adopters produced more product content and changed listings more often while spending less staff time per order.
+- Gains were largest for firms that had high operating costs relative to sales before adoption, and in categories where demand is hard to predict and buyers struggle to find the right product. The smallest firms gained the most in proportional terms.
+- In categories that had the most information problems before the rollout, total sales by existing firms rose and more new firms and products entered. The authors conclude that AI "expands markets rather than merely shifting sales from non-adopters to adopters."
+
+<strong>How solid is it.</strong> PRIMARY DATA (working paper; matched difference-in-differences with instrumental-variable checks). Its limits: one platform, in one country, among very small online sellers, and firms chose whether to adopt. The authors say adoption is not an input into the platform's ranking or traffic-allocation algorithms, so the gains are not a built-in traffic bonus. I suspect the harder question is whether the same tools would pay off for sellers whose platform does not also run their storefront.
+
+<strong>Which roles it affects.</strong> CEO, CMO, CRO, CIO.
+
+<strong>For an SMB leadership team.</strong> The paper studies AI delivered inside software sellers already used, not tools they built. List the AI features your existing platforms (ERP, CRM, e-commerce, marketplace) already include or will turn on in 2027. For each, assign an owner and set one sales or cost metric to compare before and after, over a 90-day test.
+
+### The Fed's November Beige Book: AI still appears in nine districts, but in a different tone
+
+<em>Federal Reserve, Beige Book, November 25, 2026 (information collected through November 16).</em> <a href="https://www.federalreserve.gov/monetarypolicy/beigebook202611-summary.htm" class="text-navy underline" target="_blank" rel="noopener noreferrer">Federal Reserve</a>
+
+<strong>What the evidence shows.</strong> The October national summary said five districts reported firms that had "reduced staffing levels (through attrition), delayed hiring, or anticipated less job creation after increasing productivity by investing in AI." The November national summary does not mention AI. It describes firms "hiring primarily to replace for attrition" and "utilizing existing staff more efficiently."
+
+AI still appears in 9 of the 12 district reports, the same count as October though not the same districts, and the content has changed:
+
+- <strong>Dallas:</strong> "Contacts largely said that AI thus far had not impacted their head counts." In October one Dallas accounting contact said some large accounting firms were delaying new employment contracts because they may not need as many entry-level employees, "partly due to efficiency gains from AI."
+- <strong>Kansas City:</strong> "Most firms reported they are training existing employees to work alongside AI tools." AI "has had little impact on employment levels."
+- <strong>Atlanta:</strong> Most firms said AI would make employees more efficient, "not replace them in the near term."
+- <strong>Cleveland:</strong> "some firms across sectors reported using AI to limit hiring amid soft demand or to offset rising costs given high inflation." Cleveland also reported rising costs for "software, AI tools, and computer hardware."
+- <strong>Boston:</strong> Effects ranged from "limited effects" to "retraining employees to work alongside AI tools, and hiring less because of AI."
+- <strong>San Francisco:</strong> "Several contacts reported using AI and automation to meet demand without having to change staffing levels." One California contact also described a divide in banking, where large banks had the resources to "deploy automation and AI tools while smaller and community-based institutions did not."
+
+<strong>How solid is it.</strong> PRIMARY DATA, qualitative. The Beige Book is anecdotal reporting from contacts; it has no sample frame and is not weighted. Its value is in direction and in the wording, not in counts.
+
+<strong>Which roles it affects.</strong> CEO, CFO, CHRO.
+
+<strong>For an SMB leadership team.</strong> The Fed's contacts describe three ways of handling AI: retraining staff, hiring less, and taking on more work with the same headcount. Ask your leadership team which of the three your 2027 operating plan assumes, function by function, and make sure the headcount plan and the training budget agree with that answer.
+
+## The numbers
+
+- <strong>54%</strong>: Finance leaders planning to fund 2027 AI increases with SG&amp;A headcount and budget cuts (Gartner, via CFO Dive, Nov 30 / Dec 1, 2026)
+- <strong>47%</strong>: Organizations that exceeded their initial 2026 AI budgets (Gartner, via CFO Dive)
+- <strong>−29%</strong>: Quarterly technical hiring one year after Copilot adoption (no change in separations) (Raymond &amp; Dillon, arXiv 2611.31083)
+- <strong>+51.6%</strong>: Monthly sales of small online sellers after adopting a platform-embedded AI tool (NBER WP 36003)
+- <strong>50%</strong>: Global CHRO appointments in Q1–Q3 2026 that were internal first-timers (Russell Reynolds, via HRD America)
+- <strong>9 of 12</strong>: Fed districts mentioning AI in the November Beige Book; the national summary mentions it nowhere (Federal Reserve)
+
+## What I'm watching
+
+- <strong>Two Kaspersky studies on small-business cyber incidents that disagree.</strong> A November 19 release from its IT Security Risks study (nearly 2,000 interviews) puts the median cost of fixing one incident at $89,000 for SMBs, against $360,000 for enterprises. It says 55% of SMBs had an incident in the past year. A September 8 release from a separate Kaspersky study (1,800 interviews in 18 countries, 616 of them at companies under 500 employees) says 86% did. In that study, accounting and finance were the third most targeted department, hit in 24% of the most harmful attacks. Both are vendor research with no fieldwork dates and no outside agency, and they cannot both describe the same population. I would not quote either number to a board yet. The finance-department figure is still worth raising with your controller.
+- <strong>Whether the Copilot result holds for agentic tools.</strong> The paper's sample ends in June 2025 and, in the authors' words, captures "the first wave of AI coding assistants," which mostly autocompleted code. If those tools change the work of experienced engineers rather than juniors, the pattern could look quite different. No study I have seen measures that yet.
+- <strong>Whether AI's absence from the November Beige Book summary is a signal or an editorial choice.</strong> Each edition's summary is written by a different Reserve Bank. One month is not a trend. The January edition will say more.
+
+<em>This letter is general information, not legal, tax, accounting or investment advice.</em>
+
+<em>FACTS Consulting — Finance, Analytics, Consultative Transformational Services</em>
+
+<em>We Make You Smarter.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-02',
+    category: 'CxO Advisory',
+    image: '/images/blog/facts/cxo-advisory-letter-2026-12-02.jpg',
+    readTime: '11 min',
+    slug: 'cxo-advisory-letter-2026-12-02',
+  },
+  {
     id: 'facts-cxo-advisory-letter-2026-11-25',
     title: "CxO Advisory Letter: Week of November 25, 2026",
     excerpt: "In the same poll, 67% of CFOs at companies under $50 million forecast higher 2027 revenue, against 95% at $1 billion or more. Also this week: finance's jump in AI agent use, mid-market software spend and AI renewal uplifts, how buyers and sellers price AI, and the Census Bureau's \"do not know\" answers.",
