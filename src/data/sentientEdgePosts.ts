@@ -6,14 +6,18 @@ export const sentientEdgePosts: BlogPost[] = [
   {
     id: 'facts-sentientedge-research-letter-2026-11-27',
     title: "SentientEdge Research Letter: November 27, 2026",
-    excerpt: "A graph-based statistical-arbitrage model reports a Sharpe ratio of 1.78. At 5 basis points a trade it is −0.43. In all three papers this week, the extra machinery stops adding value once it faces a proper control: a twenty-year-old volatility forecast, or a simple rule about how many stocks to hold.",
+    excerpt: "A graph-based statistical-arbitrage model reports a Sharpe ratio of 1.78. At 5 basis points a trade it is −0.43. Across this week's papers, the extra machinery stops adding value once it faces a proper control: a twenty-year-old volatility forecast, or a simple rule about how many stocks to hold.",
     content: `## This week
 
 A graph-based statistical-arbitrage model reports a Sharpe ratio of 1.78 on S&amp;P 500 stocks over 2015–2024, against 0.55 for the classic factor-model version. It trades about one and a half times its book every day. At 2 basis points a trade the Sharpe ratio is 0.90; at 5 basis points it is −0.43.
 
-The other two papers this week reach a quieter version of the same answer. A carefully built covariance model with three physics-inspired ingredients does no better than a twenty-year-old volatility forecast, and the ablations find nothing for any of the three. A robust portfolio optimiser turns out, once its breadth is matched, to be doing almost nothing that a simple rule about how many stocks to hold would not do. In each case the extra machinery stops adding value once it faces a proper control.
+Two more papers reach a quieter version of the same answer. A carefully built covariance model with three physics-inspired ingredients does no better than a twenty-year-old volatility forecast, and the ablations find nothing for any of the three. A robust portfolio optimiser turns out, once its breadth is matched, to be doing almost nothing that a simple rule about how many stocks to hold would not do. In each case the extra machinery stops adding value once it faces a proper control.
 
-Three items, all from arXiv. One (item 2) was posted on 20 November and missed last week's letter.
+The four papers added on 3 December say the same thing more bluntly. On news headlines, a simple table of how stocks react to each type of news beats embeddings from a large language model. AI trading agents pick stocks no better than random picks from the same sector on the same day. Technical indicators add nothing to a model that already sees the price chart. And a paper on spotting when a strategy stops working reports, plainly, that its own strategy failed its pre-registered holdout.
+
+Seven items, all from arXiv. One (item 2) was posted on 20 November and missed last week's letter.
+
+<em>Expanded on 3 December 2026: items 4 to 7 were added from a second review of the same week's papers. Items 1 to 3 are unchanged.</em>
 
 ## 1. Graph-Informed Deep Factor Model for Statistical Arbitrage
 
@@ -110,10 +114,154 @@ Jiahao Chen · submitted 23 Nov 2026 · <a href="https://arxiv.org/abs/2611.3004
 
 <strong>What we will do with it.</strong> Before we adopt any portfolio optimiser for our books, we will compare it with two simple alternatives built from the same forecasts: equal weight over the same names, and a rule that holds a fixed number of effective names chosen from past data only. The optimiser has to beat both after our trading costs, on a final period we do not look at while choosing its settings. If its net gain over the past-breadth rule has a 95% interval that includes zero, we keep the simpler rule.
 
+## 4. The Information Content of News Embeddings
+
+Chun He (Kellogg) · submitted 24 Nov 2026 · <a href="https://arxiv.org/abs/2611.33458" class="text-navy underline" target="_blank" rel="noopener noreferrer">arXiv:2611.33458</a> · <a href="https://github.com/rootchunhe/news-embeddings" class="text-navy underline" target="_blank" rel="noopener noreferrer">code</a> released; the news data (RavenPack) requires a licence.
+
+<strong>Method.</strong>
+
+- Text: single-company Dow Jones headlines, matched to U.S. common stocks at or above the NYSE 5th size percentile.
+- Two frozen language models, RoBERTa-large (trained on text to July 2019) and Llama-2 13B (to September 2022), turn each headline into an embedding. A ridge regression maps it to the next open-to-open return.
+- Walk-forward: for each test year, train on up to eight earlier years, leaving the two most recent for validation.
+- The null, with no language model at all: each news event category's average next-day return over the prior eight years, shrunk toward its event group's average.
+- The author also splits the models' predictive power into event type, firm identity and the rest, and uses a model trained only on pre-2000 text to test for memory of later outcomes.
+
+<strong>What they tested and found (daily decile long-short portfolios, out of sample 2004–2025):</strong>
+
+<div class="overflow-x-auto mb-6"><table class="w-full text-sm text-left text-gray-700 border-collapse"><thead><tr><th class="py-2 pr-4 font-semibold text-dark-blue border-b border-gray-300">Signal</th><th class="py-2 pr-4 font-semibold text-dark-blue border-b border-gray-300">Rank correlation with returns, % (t)</th><th class="py-2 pr-4 font-semibold text-dark-blue border-b border-gray-300">Sharpe, equal-weighted</th><th class="py-2 pr-4 font-semibold text-dark-blue border-b border-gray-300">Sharpe, value-weighted</th></tr></thead><tbody><tr><td class="py-2 pr-4 border-b border-gray-200 whitespace-nowrap">Event-category average (the null)</td><td class="py-2 pr-4 border-b border-gray-200 whitespace-nowrap">3.33 (37.6)</td><td class="py-2 pr-4 border-b border-gray-200 whitespace-nowrap">6.35</td><td class="py-2 pr-4 border-b border-gray-200 whitespace-nowrap">2.30</td></tr><tr><td class="py-2 pr-4 border-b border-gray-200 whitespace-nowrap">Llama-2 13B</td><td class="py-2 pr-4 border-b border-gray-200 whitespace-nowrap">2.67 (29.8)</td><td class="py-2 pr-4 border-b border-gray-200 whitespace-nowrap">4.97</td><td class="py-2 pr-4 border-b border-gray-200 whitespace-nowrap">1.90</td></tr><tr><td class="py-2 pr-4 border-b border-gray-200 whitespace-nowrap">RoBERTa-large</td><td class="py-2 pr-4 border-b border-gray-200 whitespace-nowrap">2.41 (28.2)</td><td class="py-2 pr-4 border-b border-gray-200 whitespace-nowrap">4.92</td><td class="py-2 pr-4 border-b border-gray-200 whitespace-nowrap">1.21</td></tr></tbody></table></div>
+
+- These are before costs. The null's lead in rank correlation and equal-weighted Sharpe is statistically significant; its value-weighted lead over Llama-2 is not.
+- After costs (10 basis points per 100% turnover, 20 for the smallest stocks), value-weighted portfolios lose money for every signal at daily rebalancing. Equal-weighted, they stay positive: Sharpe 2.50 for the null, 1.24 for Llama-2 and 0.79 for RoBERTa. (The arXiv web version of the table shows these with minus signs; the PDF and the text show them as positive, and the minus signs come from a formatting bug.)
+- Adding Llama-2's leftover forecast to the null lifts rank correlation to 3.54 and the equal-weighted Sharpe to 6.83: a real but small increment.
+- A model trained only on text from before 2000 still reaches a rank correlation of 1.90. The author's calibration attributes about 70% of Llama-2's firm-identity signal before 2023 to memory from its training data, and Llama-2's edge in that component fades from 2021, before its training cutoff.
+
+<strong>Limitations.</strong>
+
+- This is a daily, next-open strategy whose value sits mostly in small, equal-weighted names, at high turnover. That is a different business from weekly or monthly portfolios.
+- Headlines only. Full articles might change the ranking, though the null would still be the bar to clear.
+- The 70% memory share is a model-based estimate, not a direct measurement.
+- There is no correction for the number of model and specification choices tried, though the null's margin is large enough that this probably does not change the conclusion.
+
+<strong>Evidence vs speculation.</strong>
+
+- EVIDENCE: a baseline with no language model, just the average reaction to each type of news, beats LLM headline embeddings on rank correlation and equal-weighted Sharpe over 22 years of walk-forward testing.
+- EVIDENCE: value-weighted and net of modest costs, none of these daily news signals makes money.
+- EVIDENCE (model-based, moderate): much of a modern language model's apparent advantage before its training cutoff comes from remembering firms and outcomes, not from reading.
+- SPECULATION: that full-text or longer-horizon versions would reverse the ranking. Not tested.
+
+<strong>What we will do with it.</strong> We use an AI model to label the tone of management on earnings calls, and we show that only as a display label, not in any ranking. This paper says to build the simple baseline first, because it may be the whole signal. Our baseline will be a lookup table: for each stock, its earnings-surprise quintile within its sector, valued at that cell's historical 60-day sector-adjusted return using trailing data only, scored on calls from 2025 onward. Any text-based signal from earnings calls, including our tone label, must beat that lookup's 60-day rank correlation by a margin whose bootstrap 95% interval excludes zero. If none does, call text stays a display label and we stop work on it. The lookup itself is a benchmark, not a candidate signal.
+
+## 5. LLM Trading Agents Earn Beta, Not Alpha: A Look-Ahead-Free Benchmark
+
+Jackson Wang · submitted 14 Nov 2026 · <a href="https://arxiv.org/abs/2611.19530" class="text-navy underline" target="_blank" rel="noopener noreferrer">arXiv:2611.19530</a> · <a href="https://github.com/jackson-cmd/risk-aware-trading-agents" class="text-navy underline" target="_blank" rel="noopener noreferrer">code, frozen market replays and leaderboard</a> released.
+
+<strong>Method.</strong>
+
+- Three replayed periods: the 2020 crash and rebound (253 trading days), the 2022 bear market (251) and 2026 to 11 November (217).
+- Rules: 56 large U.S. stocks across 11 sectors, long-only, at most 10 names. The agents decide every fifth close and trade at the next open, and they see news only from the minute it was published.
+- Costs: 5 basis points per fill, plus a tenth of the overnight gap, plus a market-impact charge that rises with order size relative to volume. Orders are capped at 1% of daily volume.
+- Attribution: a four-factor model (the S&amp;P 500, small caps, the Nasdaq-100 and momentum within the list).
+- The placebo: each decision is compared with 1,000 random swaps to another stock in the same sector on the same day.
+
+<strong>What they tested and found (91 runs of six models from four vendors, including 24 reruns of frozen code):</strong>
+
+- No run has a statistically significant alpha (largest |t| = 1.79). Average alpha is −2.3% a year, with a 95% interval from −4.7% to +0.1%.
+- Factor exposure accounts for a median 78% of the components of each run's return.
+- Against random same-sector picks, the agents' choices rank at the 54th percentile on average. Seven runs fall above the 95th percentile and six below the 5th, about what chance predicts.
+- Two runs of the same model differ by 5.2 percentage points on average, against an 8.7-point gap between the best and worst models, so the leaderboard is mostly noise.
+- On leakage: a standard check with fixed cut dates missed every planted one-day leak in 2026; moving the cuts to the decision dates caught all 48. One model recalls 2022 stock moves with a rank correlation of 0.69, against 0.25 after its training cutoff.
+
+<strong>Limitations.</strong>
+
+- Low power. One run's alpha has a standard error of about 7% a year, so "no significant alpha" is weak evidence of none. The pooled interval is the more informative figure, and it is still compatible with a slightly positive alpha.
+- Survivorship: the universe is today's large caps, replayed back through 2020 and 2022.
+- The results cover these prompts, tools and decision schedules; better agent designs might do better, though the noise between runs makes small improvements hard to detect.
+- The appendix's count of news events is not reconciled (3,289 in the text against 2,831 in its own table).
+
+<strong>Evidence vs speculation.</strong>
+
+- EVIDENCE: on leak-checked replays that include a period after the models' training cutoffs, LLM agents' stock picks are indistinguishable from random picks in the same sector, and their returns are mostly market and factor exposure.
+- EVIDENCE: run-to-run noise is about as large as the differences between models.
+- SPECULATION: that no agent design could earn alpha here. The test is too weak to show that.
+
+<strong>What we will do with it.</strong> The reusable part is the placebo, not the agents. Our clean 12-month momentum strategy holds 25 stocks with a cap on each sector, and we have never asked whether its picks add anything beyond the sector mix that cap produces. For every weekly portfolio since November 2024, we will replace each stock with a random eligible stock from the same sector on the same date, 1,000 times, and settle the results at 20 and 60 days with our usual costs. If the real portfolio's median percentile at 60 days is below 60 and its block-bootstrap 95% interval includes 50, we will record that the strategy's measured edge is sector allocation, not stock selection, and judge its live track record against a sector-tilt benchmark from then on.
+
+## 6. Per-Prediction Uncertainty Is Not a Regime Detector: A Detectability Bound and Two-Level Deployment for Cross-Sectional Equity Rankers
+
+Ursina Sanderink (Quant Signal Lab) · submitted 2 Jul 2026, first listed in November · <a href="https://arxiv.org/abs/2611.27992" class="text-navy underline" target="_blank" rel="noopener noreferrer">arXiv:2611.27992</a> · 66 pages · builds on the author's "When Alpha Breaks" (arXiv:2603.13252) · the method is released as an open-source Python package; the data and pipeline are private.
+
+<strong>Method.</strong>
+
+- A stock ranker: gradient-boosted trees on 39 features, each ranked within the date, predicting 20-day returns in excess of QQQ (also 60 and 90 days).
+- A second model predicts each stock's ranking error, giving a per-stock uncertainty score. Separately, a portfolio-level "health index" is built from the ranker's realised accuracy, feature drift and disagreement between models.
+- The question: can either one flag the months when the ranker stops working?
+- Validation: 109 monthly walk-forward folds, February 2016 to February 2025, with a 90-trading-day embargo. Development ended in December 2023 and was frozen on 1 January 2024. The final holdout, January 2024 to February 2025, was evaluated once.
+- Universe: about 84 AI-themed U.S. stocks on average. Price and liquidity filters are point-in-time; membership of the theme is not.
+
+<strong>What they tested and found.</strong>
+
+- Per-stock uncertainty cannot detect regime breaks; the paper derives a bound explaining why. The portfolio-level health index does better: AUROC 0.72 overall and 0.75 on the holdout (95% interval 0.62–0.85, about 14 effective observations), against 0.45 and 0.50 for a rule based on the VIX percentile.
+- The ranker failed its own holdout. Median 20-day rank correlation fell from 0.091 in development to 0.017, against a pre-registered bar of 0.04. At 60 and 90 days it turned negative (−0.044 and −0.052).
+- Using the health index to switch the strategy off cut returns more than risk: Sharpe 1.88 gated against 2.73 ungated over the full sample. The holdout figures (0.93 against 1.65) rest on only five complete months. Drawdown in the March–July 2024 stress window improved only from −7.4% to −6.7%.
+- The author concludes that, on this panel, the results should not be used for alpha-timing or allocation claims, and that a broad-market replication is needed before the alpha can be called portable.
+
+<strong>Limitations.</strong>
+
+- Theme membership was chosen with hindsight. On a list of AI winners, the reported five-factor alpha of 87% a year (t = 9.3), which the author flags as likely inflated, says more about selection than skill.
+- The deflated Sharpe ratio assumes 5 trials, while the paper describes a much larger search across policies, model architectures and settings.
+- Some figures from a separate robustness refit (a gated holdout Sharpe of 1.02, an ungated full-sample Sharpe of 1.50) are not reconciled with the main tables.
+- The holdout's health-index result rests on 14 monthly observations.
+
+<strong>Evidence vs speculation.</strong>
+
+- EVIDENCE: on its own frozen holdout, the ranker's edge largely disappeared, and the author reports it plainly against a pre-registered bar.
+- EVIDENCE (thin): a monitor built from the strategy's own realised performance flagged bad months better than a VIX rule, on a small holdout.
+- SPECULATION: that market-state indicators generally cannot substitute for monitoring the strategy itself. Plausible, but the evidence is one small, hindsight-selected universe.
+
+<strong>What we will do with it.</strong> We label market regimes with a classifier based on breadth and concentration, and we have never tested whether its labels tell us when our own momentum strategy stops working, which is how such labels tend to get used. Over our 2008–2026 weekly replay, we will define a bad month as one in which the strategy's trailing four-week rank correlation with forward returns is below zero, and compare three lagged predictors of it: our regime classifier, the strategy's own trailing 12-week accuracy, and a VIX-percentile rule, each scored by AUROC with block-bootstrap intervals. If the classifier's interval includes 0.5, or its estimate falls below the trailing-accuracy predictor's, we will record that it has no value as a strategy-health signal.
+
+## 7. Do Candlestick Charts Suffice? The Incremental Economic Value of Technical Indicators in Stock Return Prediction
+
+Peng Liu, Yanyan Zheng · submitted 23 Nov 2026 · <a href="https://arxiv.org/abs/2611.30584" class="text-navy underline" target="_blank" rel="noopener noreferrer">arXiv:2611.30584</a> · published in <em>International Review of Economics &amp; Finance</em> 112, 106009 (2026) · no code; data from Baostock/CSMAR or on request.
+
+<strong>Method.</strong>
+
+- Input: a 20-day window drawn as a nine-channel image: price bars (open, high, low, close), with volume and eight common technical indicators (moving averages, ADX, MACD, RSI, stochastic, Bollinger and ATR bands) as optional extra channels.
+- Label: whether the next five-day return is positive.
+- Models: 2D and 1D convolutional networks, an LSTM and a regularised logistic regression, each an ensemble of five initialisations.
+- Split: one fixed chronological split: train 2013–18, validate 2019–20, test 2021–25.
+- Sample: 1,707 main-board China A-shares listed before 2011.
+
+<strong>What they tested and found (weekly high-minus-low deciles, 2021–25):</strong>
+
+<div class="overflow-x-auto mb-6"><table class="w-full text-sm text-left text-gray-700 border-collapse"><thead><tr><th class="py-2 pr-4 font-semibold text-dark-blue border-b border-gray-300">2D CNN inputs</th><th class="py-2 pr-4 font-semibold text-dark-blue border-b border-gray-300">Annual return</th><th class="py-2 pr-4 font-semibold text-dark-blue border-b border-gray-300">Sharpe</th></tr></thead><tbody><tr><td class="py-2 pr-4 border-b border-gray-200 whitespace-nowrap">Price bars only</td><td class="py-2 pr-4 border-b border-gray-200 whitespace-nowrap">0.38</td><td class="py-2 pr-4 border-b border-gray-200 whitespace-nowrap">3.37</td></tr><tr><td class="py-2 pr-4 border-b border-gray-200 whitespace-nowrap">All indicators</td><td class="py-2 pr-4 border-b border-gray-200 whitespace-nowrap">0.38</td><td class="py-2 pr-4 border-b border-gray-200 whitespace-nowrap">3.63</td></tr><tr><td class="py-2 pr-4 border-b border-gray-200 whitespace-nowrap">Price bars + trend indicators</td><td class="py-2 pr-4 border-b border-gray-200 whitespace-nowrap">0.33</td><td class="py-2 pr-4 border-b border-gray-200 whitespace-nowrap">2.96</td></tr><tr><td class="py-2 pr-4 border-b border-gray-200 whitespace-nowrap">Price bars + momentum indicators</td><td class="py-2 pr-4 border-b border-gray-200 whitespace-nowrap">0.32</td><td class="py-2 pr-4 border-b border-gray-200 whitespace-nowrap">2.81</td></tr></tbody></table></div>
+
+- No version with indicators is significantly better than price bars alone. Adding trend or momentum indicators lowers return (10% level) and lowers five-factor alpha by 0.05–0.06 (10% level).
+- Against simple baselines: short-term reversal earns 0.31 (Sharpe 1.36). The CNN's return lead over reversal (0.06) is not significant, though its Sharpe lead is. Price momentum (12–2 months) loses money in this market (−0.06).
+- The exception is the LSTM, where adding volume lifts Sharpe significantly (2.71–2.86 against 2.10); the paper credits volume, not the indicators.
+- Net of 10 basis points each way, the high-minus-low CNN portfolio returns 0.18 a year (Sharpe 1.59), with turnover of about 615–680% a month. Its breakeven cost is about 19 basis points each way; at 15 basis points the result is no longer significant.
+
+<strong>Limitations.</strong>
+
+- Survivorship: stocks had to be listed before 2011.
+- One fixed split, and the five-day labels overlap the split boundaries with no purge.
+- About 40 model and input comparisons, with no correction for multiple testing.
+- China's A-share market is dominated by short-term reversal, and momentum fails there. That is the opposite of the setting we work in, so treat the result as an analogy.
+
+<strong>Evidence vs speculation.</strong>
+
+- EVIDENCE: on a five-year holdout, standard technical indicators add nothing to a CNN that already sees the price bars, and trend and momentum indicators make it slightly worse.
+- EVIDENCE: the CNN's return advantage over plain short-term reversal is not statistically significant.
+- SPECULATION: that the same holds for U.S. large caps at weekly-to-monthly horizons. Not tested.
+
+<strong>What we will do with it.</strong> The stock-ranking score we retired in August mixed price momentum with oscillators such as MACD and RSI, and in our 2008–2026 replay it lagged the market badly. This paper is one more reason to suspect the oscillators added noise rather than information. As a diagnostic only, since we are not developing new ranking features, we will rerun that replay with MACD and RSI removed, keeping the dates, costs and books unchanged, and compare 60-day returns net of costs formation by formation. If the block-bootstrap interval for the difference includes zero, we will record the oscillators as inert and stop considering more of them; if removing them helps significantly, we will add that to the record of why the old score underperformed.
+
 ## Promising experiments
 
 - <strong>A breadth control for any optimiser</strong> (item 3). Cheap, and it changes how we read any future "the optimiser helped" result: most of the help may be a choice of how many stocks to hold.
 - <strong>A strong-baseline rule for risk inputs</strong> (item 2). No new model to build; a standard for the next time we are tempted to add one.
+- <strong>Stock selection or sector mix?</strong> (item 5). A same-sector placebo for our momentum portfolios, using portfolios we already have. It asks a question we have never asked, and the answer changes how we should read the strategy's live record.
+- <strong>Does our regime classifier know when the strategy stops working?</strong> (item 6). Cheap on our existing replay, and it tests the classifier on the job it actually does.
 - <strong>Graph residuals against plain residuals</strong> (item 1). Only if code appears, and only against plain residual reversal after our costs. Our own earlier results make this the least likely to survive.
 
 ## Watching / not yet credible
@@ -124,12 +272,14 @@ Nothing new reached our watch list this week.
 
 Item 2 was posted on 20 November, the date of last week's letter, and is covered here for the first time. No previously covered paper is repeated, and none appeared as a revised version in this week's listings. Older items were not systematically re-checked for new versions.
 
+On 3 December we added items 4 to 7, from a second review of the same week's listings, and checked their figures against the papers before publishing them.
+
 <em>This letter is drafted with AI research assistance and reviewed and signed by Bob Katz. It is research commentary, not investment advice. No result described here is a claim net of trading costs unless stated, and the experiments listed are planned tests of our own models, not findings.</em>`,
     author: 'Bob Katz',
     date: '2026-11-27',
     category: 'SentientEdge Research',
     image: '/images/blog/facts/sentientedge-research-letter-2026-11-27.jpg',
-    readTime: '9 min',
+    readTime: '21 min',
     slug: 'sentientedge-research-letter-2026-11-27',
   },
   {
