@@ -21,7 +21,7 @@ const partners: Partner[] = [
     urlLabel: 'streamkernel.io',
     contact: 'Steve Lopez, CEO',
     description: [
-      'StreamKernel puts a policy and authority check in front of automated payment and ERP actions. Before a payout reaches the processor, the request is allowed, held for a named reviewer, or refused, and each decision is recorded.',
+      'StreamKernel checks a proposed payout against policy and can hold it for a named reviewer before it reaches the payment processor. Its demonstration runs against a simulated processor; connecting it to a live ERP or processor would be pilot work.',
       'For finance teams automating payables and payouts, it addresses a question we raise often in our own work: who approved this action, and can you show it?',
     ],
   },
