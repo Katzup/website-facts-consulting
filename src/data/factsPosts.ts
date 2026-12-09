@@ -605,6 +605,166 @@ Securities and Exchange Commission, "Semiannual Reporting," proposed rule, File 
     slug: 'who-decides-how-often-bad-news-gets-reported',
   },
   {
+    id: 'facts-cxo-advisory-letter-2026-12-09',
+    title: "CxO Advisory Letter: Week of December 9, 2026",
+    excerpt: "In the Atlanta Fed's newest survey, 44% of firms with 50 or fewer employees use AI in finance and accounting, against 76% of the largest. Also this week: CFOs rank cleaning up their finance vendor stack last of 14 priorities, 30% of Dutch CFOs have no way to measure AI returns, Gartner says a third of organizations are stuck in AI pilots, and a Fed column on how little small firms spend on AI.",
+    content: `## This week
+
+Two Gartner teams, publishing about two weeks apart, framed AI measurement differently. A Gartner finance analyst says boards and investors are pressing CFOs for "clear, measurable returns" on AI. Gartner's infrastructure analysts tell heads of IT operations to shift "from ROI metrics to value metrics," because some of the biggest benefits show up in decision speed, resilience and adaptability. In the Netherlands, 30% of CFOs say they have no formal framework for AI returns at all. And the Atlanta Fed's newest survey shows the smallest firms using AI in finance and accounting at 44%, against 76% in the largest size class.
+
+## Finance &amp; performance management
+
+### CFOs rank process efficiency and cost first for 2027, and finance vendor-stack cleanup last
+
+<em>Gartner, "Gartner Survey Finds CFOs Focused on Finance Efficiency, Cost Optimization and Stronger Data Foundations for First Half of 2027," November 23, 2026; reported by CFO Dive (November 23) and CPA Practice Advisor (December 8).</em> <a href="https://www.gartner.com/en/newsroom/press-releases/2026-11-23-gartner-survey-finds-cfos-focused-on-finance-efficiency-cost-optimization" class="text-navy underline" target="_blank" rel="noopener noreferrer">Gartner release</a> · <a href="https://www.cfodive.com/news/cfos-prioritize-cost-control-efficiency-for-2027-ai-gartner/875536/" class="text-navy underline" target="_blank" rel="noopener noreferrer">CFO Dive</a> · <a href="https://www.cpapracticeadvisor.com/2026/12/08/cfos-are-focused-on-finance-efficiency-cost-optimization-and-stronger-data-in-2027/194803/" class="text-navy underline" target="_blank" rel="noopener noreferrer">CPA Practice Advisor</a>
+
+<strong>What the evidence shows.</strong> Gartner surveyed 100 finance leaders in September 2026 about their priorities for the first half of 2027.
+
+- Improving finance process efficiency was named in the top five by 52%, the most-selected priority for the second year running. Optimizing enterprise costs came second at 50%.
+- Asked for a single No. 1 priority, CFOs most often chose cost optimization (17%), then building digital and AI skills within finance (12%), improving financial planning maturity (11%) and process efficiency (9%).
+- 35% called managing the growth and unpredictability of enterprise AI costs an execution challenge.
+- Optimizing the finance technology vendor stack made the top five for only 24%, the lowest of the 14 priorities Gartner tested.
+- CFOs reported low readiness in three of their five most-cited priorities: process efficiency, financial and enterprise data quality, and digital and AI skills. Acquiring and developing skilled digital and AI talent for finance ranked as the top challenge.
+
+Gartner's Mallory Barg Bulman says the vendor stack "should be a higher priority for most finance leaders," and argues that a deliberate approach to it can help control AI costs and reduce dependence on any single vendor. The report also notes that traditional process mapping "may be overtaken by continuous, AI-driven process redesign."
+
+<strong>How solid is it.</strong> INDEPENDENT SURVEY. The sample is small (100), and neither account gives company size or region. The figures here are as CFO Dive and CPA Practice Advisor, which reproduces the release, reported them. The two outlets describe the sample slightly differently ("100 CFOs" against "100 finance leaders").
+
+<strong>Which roles it affects.</strong> CFO, Controller/Chief Accounting Officer, CIO, CPO (Procurement).
+
+<strong>For an SMB leadership team.</strong>
+
+- Ask your controller for a one-page list of every finance application and data tool you pay for, with annual cost, contract end date, and whether pricing is per seat or by usage. Mark the ones that overlap. Three in four CFOs left this work out of their top five.
+- For each finance AI tool on usage pricing, set a monthly spend ceiling and name who is alerted when it is crossed, before the 2027 budget is final.
+
+### Dutch CFOs are adopting AI in finance one use case at a time, and 30% have no way to measure what it returns
+
+<em>Deloitte Netherlands, "Dutch CFO Survey, Autumn 2026: Where uncertainty meets opportunity," December 4, 2026.</em> <a href="https://www.deloitte.com/nl/en/about/press-room/CFO-survey-najaar-2026.html" class="text-navy underline" target="_blank" rel="noopener noreferrer">Press release</a> · <a href="https://www.deloitte.com/content/dam/assets-zone2/nl/en/docs/services/boardroom-programs/deloitte-nl-cfo-survey-autumn-2026-eng.pdf" class="text-navy underline" target="_blank" rel="noopener noreferrer">Report (PDF)</a>
+
+<strong>What the evidence shows.</strong> This is the Dutch cut of Deloitte's semiannual European CFO Survey. Respondents range from companies under €100 million in revenue to those over €1 billion, and include family-owned, private-equity-owned, listed and closely held firms.
+
+- On deploying AI in finance: 45% pursue targeted use cases, 24% an enterprise-wide programme, 10% a finance-led roadmap, and 21% have no defined process.
+- 30% have no formal framework for assessing AI returns.
+- The single biggest constraint on scaling AI in finance: data and technology infrastructure not ready (45%), finance team culture and change readiness (25%), and leadership alignment (19%).
+- Ranked by share of responses, the finance activities most often "actively transformed" by AI are transactional processing such as AP, AR and invoice matching, then standard management reporting and variance analysis, then FP&amp;A model construction, with business partner roles and internal audit and controls testing next. Deloitte's European summary puts it more directly: 67% of Dutch respondents are actively transforming transactional finance processes with AI, and 57% standard reporting.
+- On the outlook, 78% expect revenue to rise and 61% expect operating margins to improve, but only 34% expect headcount to grow. 85% say now is not a good time to take on more balance-sheet risk.
+
+The report's introduction puts the headcount gap plainly: "Growth, however, no longer means more people."
+
+<strong>How solid is it.</strong> INDEPENDENT SURVEY (consultancy-run). Neither the Dutch report nor the press release says how many Dutch CFOs responded; the parent European survey drew 1,170 CFOs in 12 countries in September and October 2026. The report's text and charts disagree in places (23% against 25% for transactional processing, 61% against 62% for operating margins).
+
+<strong>Which roles it affects.</strong> CFO, Controller/Chief Accounting Officer, CIO, CAIO.
+
+<strong>For an SMB leadership team.</strong>
+
+- Before approving the next finance AI tool, write down the baseline it will be judged against, such as days to close, invoices processed per FTE or forecast error, and the date you will check it. If no one can name the baseline, that is the 30%.
+- Ask your controller which of the three most-transformed areas (AP/AR matching, variance reporting, FP&amp;A models) your team has touched with AI so far, and which one has the cleanest data to start with.
+
+## Tech/IT strategy for the mid-market
+
+### A third of organizations have AI in only a few production areas, and Gartner says the problem is the operating model, not the AI
+
+<em>Gartner, "Gartner Says 35% of Organizations Remain Locked in the AI Pilot Phase," December 9, 2026; text reproduced by IT Voice the same day.</em> <a href="https://www.gartner.com/en/newsroom/press-releases/2026-12-09-gartner-says-35-percent-of-organizations-remain-locked-in-the-ai-pilot-phase" class="text-navy underline" target="_blank" rel="noopener noreferrer">Gartner release</a> · <a href="https://www.itvoice.in/gartner-says-35-of-organizations-remain-locked-in-the-ai-pilot-phase" class="text-navy underline" target="_blank" rel="noopener noreferrer">IT Voice</a>
+
+<strong>What the evidence shows.</strong> Gartner surveyed 298 senior technology leaders responsible for infrastructure and operations (I&amp;O) and AI strategy, June through August 2026.
+
+- 35% restrict AI to a few specific production areas, which Gartner reads as still being in the pilot phase.
+- 31% named the inability to demonstrate clear, measurable business value or ROI as the primary barrier to scaling.
+- Gartner predicts that by 2029, 70% of enterprises will deploy agentic AI in IT infrastructure operations, up from less than 5% in 2025.
+
+VP Analyst Mark Margevicius: "Many firms believe they have an AI problem when they actually have an operating model problem." He adds that firms are scaling autonomous systems on processes designed for people. Gartner's three recommendations are to set governance for autonomous systems (decision rights, when a human steps in, who is accountable), shift from ROI metrics to value metrics, and redesign operating models for agents.
+
+<strong>How solid is it.</strong> INDEPENDENT SURVEY. The release gives only the 35% figure, not the full breakdown of where the other 65% stand, and there is no company size or region. The 2029 forecast is an analyst projection, not survey data.
+
+<strong>Which roles it affects.</strong> CIO/CTO, CAIO, CFO, COO.
+
+<strong>For an SMB leadership team.</strong>
+
+- For each AI tool now in production, write one line naming who can approve its output, when a person must review it, and who answers for errors. If you cannot fill in all three, the tool is still a pilot, whatever the contract says.
+- Have the CFO and CIO agree this quarter on the one measure each AI project will be judged by. Gartner's I&amp;O and finance analysts frame this differently, so expect your own teams to as well.
+
+## AI adoption in SMBs
+
+### The Atlanta Fed finds AI use in nearly every business function, and the smallest firms trailing in all of them
+
+<em>Federal Reserve Bank of Atlanta, Survey of Business Uncertainty, Monthly Report, November 2026 (Meyer, Barrero, Bloom, Davis, Foster and Mihaylov), released November 25, 2026.</em> <a href="https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research-and-data/surveys/business-uncertainty/monthly-report/2026/2026-11.pdf" class="text-navy underline" target="_blank" rel="noopener noreferrer">Report (PDF)</a>
+
+<strong>What the evidence shows.</strong> The SBU panel is about 1,500 senior finance and managerial executives at U.S. firms. The AI questions were fielded October 12–23, 2026.
+
+- Over 72% of firms used AI in at least one business function in the two weeks ending October 11, and 79% expect to within six months (employment-weighted, N = 219).
+- A larger sample of 1,109 firms reported which functions used AI in the past six months. Employment-weighted, the smallest size class (0–50 employees, 447 firms) trails the largest class (274 firms) in every function:
+
+- Information technology: 50.6% of the smallest firms, 88.0% of the largest
+- Management and administration: 51.3% and 79.1%
+- Finance and accounting: 44.3% and 75.5%
+- Sales and marketing: 56.4% and 75.5%
+- Human resources: 30.5% and 55.7%
+- Legal and compliance: 44.5% and 65.1%
+
+By industry, business and professional services firms lead in finance and accounting (74.6%) and IT (86.7%).
+
+<a href="/images/blog/facts/cxo-advisory-letter-2026-12-09.jpg" target="_blank" rel="noopener noreferrer"><img src="/images/blog/facts/cxo-advisory-letter-2026-12-09.jpg" alt="Bar chart: share of U.S. firms using AI in finance and accounting in the past six months, employment-weighted, by size class. 0 to 50 employees 44.3%, 50 to 99 employees 53.0%, the next size class 59.8%, the largest size class 75.5%. Source: Federal Reserve Bank of Atlanta, Survey of Business Uncertainty, November 2026 (1,109 firms)." class="my-6 max-w-full h-auto rounded" loading="lazy"/></a>
+
+<strong>How solid is it.</strong> PRIMARY DATA (Federal Reserve survey). The respondents are a standing panel of finance executives rather than a random draw, and employment weighting pulls the headline toward larger firms. "Unsure" and blank answers are counted as "No." The report labels its fourth size column "99–249" a second time; by order and count it is the largest class. For scale, the Census Bureau's nationally representative BTOS put AI use at 24.6% of employer businesses in its December 3, 2026 release (use in the two weeks ending November 15). That survey counts firms, not employment, and asks about use in a two-week window, so the two numbers measure different things.
+
+<strong>Which roles it affects.</strong> CEO, CFO, Controller, CIO, CPO (People).
+
+<strong>For an SMB leadership team.</strong>
+
+- In a company with 50 or fewer employees, finance and accounting is where the gap to the largest firms is widest after IT (31 points, against 37 for IT). Ask your controller to name the two recurring tasks (bank reconciliations, AP coding, month-end variance commentary) that take the most hours, and pilot an AI tool on one of them in Q1 with a before-and-after hours count.
+- Over half of small firms in the sample already report some AI use in management and administration. Find out whether that is happening in your company through personal accounts, and decide this quarter which tools are approved for company data.
+
+### A Fed economist's column: half of small firms invested in AI, and most are spending very little
+
+<em>Anna Kovner, "Size Matters: How Are Small Businesses Doing?", Econ Focus, Federal Reserve Bank of Richmond, Fourth Quarter 2026 (early release). Draws on the Richmond Fed/Atlanta Fed/Duke CFO Survey commentary "How Might AI Change the Workplace? Evidence From Corporate Executives," March 25, 2026.</em> <a href="https://www.richmondfed.org/publications/research/econ_focus/2026/q4_opinion" class="text-navy underline" target="_blank" rel="noopener noreferrer">Column</a> · <a href="https://www.richmondfed.org/research/national_economy/cfo_survey/research_and_commentary/2026/20260325_research_commentary" class="text-navy underline" target="_blank" rel="noopener noreferrer">CFO Survey commentary</a>
+
+<strong>What the evidence shows.</strong> Kovner pulls several Fed sources together on small firms. On AI, she cites the CFO Survey finding that 80% of large firms but only around 50% of small firms invested in AI in 2025. Both groups expect to keep increasing that investment. The underlying survey (603 CFO Survey panel responses, November 11 to December 16, 2025, plus 145 supplemental responses from mid-December 2025 to mid-January 2026) adds:
+
+- Nearly 60% of smaller firms planned to spend under $20,000 on AI in 2026, against 14% of larger firms. Around 30% of large firms planned more than $1 million, against 1% of smaller firms.
+- The share of small firms investing is expected to rise from about half in 2025 to about 80% in 2026.
+- Large firms expect AI to reduce their employment by 0.8% in 2026. Small firms are more likely to expand technical employment.
+
+Elsewhere in the column: only 52% of small firms had financing applications fully approved in 2025, down from 62% in 2019 (Small Business Credit Survey). Firms with fewer than 10 employees accounted for 21% of all jobs created from 2015 to 2025.
+
+<strong>How solid is it.</strong> OPINION (a signed column) built on INDEPENDENT SURVEY data. The AI figures are about a year old, and neither the column nor the CFO Survey commentary defines small and large. The underlying working paper defines large as 500 or more employees, so "small" here covers far bigger firms than the Atlanta Fed's 0–50 class.
+
+<strong>Which roles it affects.</strong> CEO, CFO, CIO.
+
+<strong>For an SMB leadership team.</strong>
+
+- If your 2026 AI spend was under $20,000, you are in the majority of small firms. Ask the CFO what that money bought in hours or dollars saved, and use the answer to decide whether the 2027 line should grow, shrink or move to a different function.
+- With financing approvals tighter, any AI project above that range should come with a payback period the CFO has signed off, so it competes on the same terms as other capital requests.
+
+## The numbers
+
+- <strong>44% vs 76%</strong>: Firms using AI in finance and accounting: 0–50 employees vs the largest size class (Atlanta Fed SBU, Nov 2026)
+- <strong>72%</strong>: Firms using AI in at least one business function (employment-weighted) (Atlanta Fed SBU, Nov 2026)
+- <strong>30%</strong>: Dutch CFOs with no formal framework for measuring AI returns (Deloitte Netherlands, Dec 4, 2026)
+- <strong>24%</strong>: CFOs ranking finance vendor-stack optimization in their top five, last of 14 priorities (Gartner, Nov 23, 2026)
+- <strong>35%</strong>: Organizations that restrict AI to a few production areas (I&amp;O leaders surveyed) (Gartner, Dec 9, 2026)
+- <strong>~60% vs 14%</strong>: Small vs large firms planning to spend under $20,000 on AI in 2026 (Richmond Fed / CFO Survey)
+
+## What I'm watching
+
+<strong>Which AI adoption number to believe for small firms.</strong> The Census Bureau's BTOS, the only nationally representative count, put AI use at about 25% of employer businesses in its December 3 release. The Atlanta Fed panel shows over 72% employment-weighted, and 51% to 56% of its smallest firms in their three most common functions. The gap is mostly about who is asked and how responses are weighted, but it means any statistic of the form "X% of small businesses use AI" needs its source and method named before it goes in front of a board.
+
+<strong>Whether small U.S. adopters start hiring less.</strong> A Danmarks Nationalbank working paper (Bonin, Darougheh and Kuchler, September 2026) links Danish firms' AI adoption to monthly payroll records. By late 2025, firms that first adopted AI in 2023 had fallen about 11% further below their own pre-2023 employment trend than comparable non-adopters. The whole gap came from adopters with fewer than 100 FTEs, and it came through slower hiring rather than layoffs; headcount at adopters still grew, just more slowly. The authors do not claim a causal effect. I have not seen U.S. data that could test this yet. Large U.S. firms in the CFO Survey expect cuts, while small firms expect to add technical staff.
+
+<strong>Whether "value metrics" become a way around accountability.</strong> Gartner's I&amp;O advice to shift from ROI metrics to value metrics makes sense where the benefit is resilience. It also hands vendors a reason to avoid committing to numbers. I suspect finance and IT will argue about this through 2027 budget reviews.
+
+<em>This letter is general information, not legal, tax, accounting or investment advice.</em>
+
+<em>FACTS Consulting — Finance, Analytics, Consultative Transformational Services</em>
+
+<em>We Make You Smarter.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-09',
+    category: 'CxO Advisory',
+    image: '/images/blog/facts/cxo-advisory-letter-2026-12-09.jpg',
+    readTime: '11 min',
+    slug: 'cxo-advisory-letter-2026-12-09',
+  },
+  {
     id: 'facts-cxo-advisory-letter-2026-12-02',
     title: "CxO Advisory Letter: Week of December 2, 2026",
     excerpt: "In the same Gartner survey, 47% had already overrun their 2026 AI budgets. Also this week: a coding-assistant study that found fewer junior hires and no rise in separations, the smallest online sellers' gains from platform AI, internal first-timers taking the top HR job, and what the Fed's November Beige Book did and didn't say about AI.",
