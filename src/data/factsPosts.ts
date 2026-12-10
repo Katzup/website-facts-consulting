@@ -436,6 +436,118 @@ Anirban Sen and Manya Saini, "Citadel buys most of Situational's stock holdings 
     slug: 'right-about-the-direction-wrong-about-the-date',
   },
   {
+    id: 'facts-when-ai-becomes-judge-and-jury',
+    title: "When AI Becomes Judge and Jury: The Abdication of Executive Judgment",
+    excerpt: "A probabilistic score is an input to judgment, not a substitute for it. A detector can be 99% accurate and still be wrong about half the people it flags, and the more accurate lending model can cost $1.32 million more. Who owns the decision when a score does the judging.",
+    content: `<a href="/images/blog/facts/when-ai-becomes-judge-and-jury.webp" target="_blank" rel="noopener noreferrer"><img src="/images/blog/facts/when-ai-becomes-judge-and-jury.webp" alt="Cover: When AI Becomes Judge and Jury: The Abdication of Executive Judgment. A probabilistic score is an input to judgment, not a substitute for it. By Bob Katz, FACTS CxO Advisory." class="my-6 max-w-full h-auto rounded" loading="lazy"/></a>
+
+<em>Analysis to AI to Action: a follow-up to <a href="/blog/what-would-make-you-reverse-it" class="text-navy underline">"What Would Make You Reverse It?"</a></em>
+
+In late November, <a href="https://www.thebookseller.com/news/author-denies-allegations-she-used-ai-to-write-book-after-novel-dropped-by-agent" class="text-navy underline" target="_blank" rel="noopener noreferrer">The Bookseller reported</a> that a literary agent had pulled Kathryn O'Connor Mertens's debut novel, <em>Wild Horse Country</em>, from submission after a UK publisher ran the manuscript through Pangram, an AI-detection tool, and raised concerns. The agent said she would unwind deals already in progress. The author denies using AI and says she has drafts, handwritten notes and research to show she wrote the book herself. Nothing has been ruled on, so I treat the case as reported, not established.
+
+It raises a question that reaches well beyond publishing: when does algorithmic decision support become an abdication of managerial responsibility?
+
+## The illusion of analytical certainty
+
+When I was in FP&A at Climax Molybdenum, then a division of AMAX Inc., a diversified mining and energy company, I built a model that set next year's budgeted commodity prices from macroeconomic indicators and projected inventory levels. With the economy turning down and competing mines adding supply, it called for a 30% cut to our reference price, and a short-term hit to revenue and profit. Our senior VP of Sales was reluctant to put that scenario in the budget and opted for 5%, which was much easier to sell to management. The budget sailed through. Our actual results did not: prices fell far more than the budget assumed.
+
+The model was not overruled by better evidence. It was overruled because its answer was unwelcome. A model's output can be accepted without challenge, and it can be dismissed without one. Both are failures of judgment.
+
+A number looks objective. A percentage looks precise. An algorithm looks rigorous. Combine the three and a decision-maker finds it hard to push back. But precision is not accuracy, and a detector's accuracy is not the same as the reliability of any single verdict it issues.
+
+Consider a hypothetical detector with 99% sensitivity (it catches 99% of AI-generated manuscripts) and 99% specificity (it clears 99% of human-written ones). Assume a publisher receives 10,000 manuscripts and 1% are AI-generated.
+
+- Of the 100 AI-generated manuscripts, it flags 99.
+- Of the 9,900 human-written manuscripts, it wrongly flags 99.
+
+Of 198 flagged manuscripts, only half are actually AI-generated. This is the base-rate problem, a direct consequence of Bayes' theorem. And the 1% is an assumption; nobody knows the true share, which is exactly why the output cannot be read in isolation. If the actual share of AI-generated submissions is:
+
+- 1%, a flagged submission is AI-generated 50.0% of the time
+- 5%, 83.9%
+- 10%, 91.7%
+- 20%, 96.1%
+- 50%, 99.0%
+
+<a href="/images/blog/facts/when-ai-becomes-judge-and-jury-base-rate.webp" target="_blank" rel="noopener noreferrer"><img src="/images/blog/facts/when-ai-becomes-judge-and-jury-base-rate.webp" alt="Bar chart: chance a flagged manuscript is really AI-generated, for a detector that is 99% sensitive and 99% specific, by actual share of AI-generated submissions: 1% gives 50.0%, 5% gives 83.9%, 10% gives 91.7%, 20% gives 96.1%, 50% gives 99.0%. Illustrative calculation." class="my-6 max-w-full h-auto rounded" loading="lazy"/></a>
+
+Same algorithm, same error rates, very different evidentiary value. These figures are illustrative, not an assessment of any commercial detector. Real-world performance can also vary by writing style, language and editing practice. In one Stanford study, seven detectors labeled 61% of essays written by non-native English speakers as AI-generated, on average, while classifying essays by U.S. eighth-graders almost perfectly (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10382961/" class="text-navy underline" target="_blank" rel="noopener noreferrer">Liang et al., <em>Patterns</em>, 2023</a>). Vendor benchmarks may not match your environment.
+
+## The economics of being wrong
+
+Most AI governance discussions focus on accuracy, ethics and compliance. Few ask the question a CFO would: what does it cost when the model is wrong? False positives and false negatives are rarely equally expensive, so the best threshold is rarely the most accurate one.
+
+A worked example, with illustrative figures:
+
+- 1,000 loan applications, average loan $200,000
+- 100 applicants (10%) would eventually default; 900 would repay
+- A missed defaulter costs $120,000 in net loss after recoveries
+- A good borrower wrongly rejected costs $8,000 in forgone lifetime profit
+
+Strict threshold:
+
+- Catches 90 of 100 defaulters; wrongly rejects 180 of 900 good borrowers
+- Overall accuracy 81.0%
+- Missed defaulters cost $1.20M; wrongly rejected borrowers cost $1.44M
+- Total cost of errors: $2.64M
+
+Lenient threshold:
+
+- Catches 70 of 100 defaulters; wrongly rejects 45 of 900 good borrowers
+- Overall accuracy 92.5%
+- Missed defaulters cost $3.60M; wrongly rejected borrowers cost $0.36M
+- Total cost of errors: $3.96M
+
+<a href="/images/blog/facts/when-ai-becomes-judge-and-jury-cost-of-errors.webp" target="_blank" rel="noopener noreferrer"><img src="/images/blog/facts/when-ai-becomes-judge-and-jury-cost-of-errors.webp" alt="Bar chart: total cost of errors on 1,000 loan applications. Strict threshold, 81.0% accurate: $2.64 million. Lenient threshold, 92.5% accurate: $3.96 million. Illustrative figures." class="my-6 max-w-full h-auto rounded" loading="lazy"/></a>
+
+The lenient model is 11.5 percentage points more accurate and 50% more costly: $1.32 million more in errors. A vendor dashboard reports accuracy. Your income statement reports consequences. Choosing the threshold is a financial and managerial decision, not a technical one, and it is where the CFO belongs in enterprise AI deployment.
+
+## The governance gap
+
+Organizations separate information, analysis, recommendation and authorization for good reason. AI tempts them to collapse all four into one automated step. Human oversight then becomes a formality: an employee who approves an algorithm's recommendation without the evidence, authority or expertise to challenge it is not exercising oversight. The organization has kept only the appearance of accountability.
+
+Routine, reversible, low-stakes decisions are good candidates for automation. As financial, legal, reputational or human consequences rise, so should the demand for independent evidence, meaningful review and named accountability. Before a tool like this goes live, decide what evidence would make you overrule its verdict, the question I took up in <a href="/blog/what-would-make-you-reverse-it" class="text-navy underline">"What Would Make You Reverse It?"</a>
+
+## Five questions every CEO should ask
+
+1. <strong>Validation.</strong> Does it work on our data, in our environment, for our population, or only on the vendor's benchmark?
+
+2. <strong>Calibration.</strong> Does a 90% score actually mean the outcome occurs about 90% of the time, or is it a proprietary confidence number?
+
+3. <strong>Economics.</strong> What do false positives and false negatives each cost us?
+
+4. <strong>Governance.</strong> Who can see the evidence, override the recommendation, and hear from the person affected?
+
+5. <strong>Accountability.</strong> When it goes wrong, who owns the decision: the vendor, IT, the approver or the executive who deployed it?
+
+## Why this matters for smaller companies
+
+Small and midsize businesses can now buy decision-support tools once reserved for large enterprises, but with far fewer resources for validation and governance. An inexpensive application can influence a decision worth hundreds of thousands of dollars. The cost of the tool bears little relation to the exposure it creates. Governance does not need committees. It needs discipline: state the objective, validate the evidence, challenge the assumptions, quantify the consequences, and assign a named owner.
+
+## From analysis to AI to action
+
+The publishing controversy also shows why contracts, documented provenance and clear AI-use expectations matter before a dispute, not after.
+
+The winners of the AI era may not be the companies that automate the most decisions, but the ones that get best at deciding which to automate, which to augment and which to keep firmly in human hands. AI gives executives better information with which to judge. It does not relieve them of the judging.
+
+When a score replaces judgment, you have not improved the decision. You may simply have automated the mistake.
+
+Intelligence can be augmented. Accountability cannot be outsourced.
+
+This article was developed with AI assistance. The author accepts full responsibility for its analysis, conclusions and editorial judgment.
+
+Bob Katz is the founder of FACTS (Finance, Analytics, Consultative Transformational Services), a consulting practice focused on financial planning and execution, advanced analytics and executive decision advisory. His CxO Advisory series examines the intersection of finance, technology, strategy and executive decision-making.
+
+<em>FACTS Consulting — Finance, Analytics, Consultative Transformational Services</em>
+
+<em>We Make You Smarter.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-10',
+    category: 'AI',
+    image: '/images/blog/facts/when-ai-becomes-judge-and-jury.webp',
+    readTime: '5 min',
+    slug: 'when-ai-becomes-judge-and-jury',
+  },
+  {
     id: 'facts-what-would-make-you-reverse-it',
     title: "The Recommendation Was Approved. What Would Make You Reverse It?",
     excerpt: "Most setbacks are not crises, and most plans never say which ones are. Why the condition for pausing a decision belongs on the page the day it is approved, who should be allowed to pause, and why the threshold has to come first.",
