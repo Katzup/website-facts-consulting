@@ -436,6 +436,73 @@ Anirban Sen and Manya Saini, "Citadel buys most of Situational's stock holdings 
     slug: 'right-about-the-direction-wrong-about-the-date',
   },
   {
+    id: 'facts-every-piece-has-to-work',
+    title: "Every Piece Has to Work: Why AI Projects Fail at the Weakest Link",
+    excerpt: "An AI project is a chain, not a bet. Five requirements at 75% each work together about one time in four. Why ownership of each link changes the arithmetic, and four ways to strengthen the chain before you count the benefits.",
+    content: `<a href="/images/blog/facts/every-piece-has-to-work.webp" target="_blank" rel="noopener noreferrer"><img src="/images/blog/facts/every-piece-has-to-work.webp" alt="Cover: Every Piece Has to Work. Why AI Projects Fail at the Weakest Link. An AI project is a chain, not a bet. By Bob Katz, FACTS CxO Advisory. A steel chain across a boardroom table with one cracked link glowing with circuit lines." class="my-6 max-w-full h-auto rounded" loading="lazy"/></a>
+
+<em>Analysis to AI to Action, Article 6. Earlier: <a href="/blog/when-ai-becomes-judge-and-jury" class="text-navy underline">"When AI Becomes Judge and Jury"</a></em>
+
+Most AI projects that stall don't stall because the model was wrong. They stall because something next to the model was: the data feed, the handoff to the system people already use, the team that was supposed to work differently on Monday.
+
+This week Brian Potter, who writes the Construction Physics newsletter, published <a href="https://www.construction-physics.com/p/the-structure-of-technological-search" class="text-navy underline" target="_blank" rel="noopener noreferrer">an essay on how inventions actually get made</a>. One idea in it deserves a wider audience than engineers. The pieces of any technology come in two kinds. Some are alternatives: you need only one of them to work, so trying several raises your odds. Others are requirements: every one of them has to work, and the odds multiply. His example is five requirements, each with a 75% chance of working. The whole thing works about 24% of the time.
+
+Seventy-five percent sounds like a safe bet. Five of them in a row are not.
+
+<a href="/images/blog/facts/every-piece-has-to-work-chain.webp" target="_blank" rel="noopener noreferrer"><img src="/images/blog/facts/every-piece-has-to-work-chain.webp" alt="Bar chart: chance the whole project works when every piece must work and each has a 75% chance. One piece 75%, two 56%, three 42%, four 32%, five 24%, six 18%. Illustrative arithmetic." class="my-6 max-w-full h-auto rounded" loading="lazy"/></a>
+
+## Count the requirements in an AI pilot
+
+A typical pilot needs all of these at once:
+- data that is clean enough and arrives on time
+- output that lands inside the system people already use
+- people who actually change how they work
+- an owner with the authority to act on the result
+- a way to measure whether it paid off
+
+Give each an honest 75% and the pilot has roughly one chance in four. That is one reason the profits are hard to find, the question <a href="/blog/ai-pilots-where-are-the-profits" class="text-navy underline">Article 1</a> asked. The model can be excellent and the project can still fail, because the model was only one link.
+
+## What planning systems taught me
+
+I learned this arithmetic long before AI, implementing financial planning systems. A planning system is a set of components that all have to be in place and validated: the actuals coming in from the general ledger, the mapping of accounts and departments, the driver assumptions, the allocation and consolidation rules, the reports people read. Until every one of them has been checked, you can't tell whether the plan it produces is correct, or even reasonable.
+
+The trap is that a plan with one broken component still looks like a plan. The totals add up and the reports print.
+
+What made it hold was ownership. We coordinated the effort across the organization so that each independent component was owned by the person or group responsible for it. An owner doesn't make a component perfect. An owner notices when it breaks, and fixes it before the plan goes out. That changes the arithmetic more than anything else on this list: raise each of five components from 75% to 90% and the chain goes from about one chance in four to about three in five.
+
+## Four ways to strengthen the chain
+
+1. Count the requirements, and give each one an owner. List every piece that has to work, put an honest probability on each, and name the person accountable for it. If you can't name the weakest link, or who owns it, the business case isn't finished.
+
+2. Turn the riskiest requirement into an alternative. If adoption is the shaky piece, try two rollout approaches with two teams instead of betting the project on one. Potter's examples come from big programs: the Manhattan Project pursued several ways to produce fissile material at once, and the Sidewinder missile program tried several sensor types, because the sensor was the riskiest part.
+
+3. Test the weak link alone, and cheaply, first. The Wright brothers tested wing-warping on a kite before they built a glider, and learned to control the glider before they added an engine. For an AI pilot, that might mean running the data feed for a month before anyone builds a model on it. And build in a cross-check that would catch a broken piece: tie the plan's actuals back to the general ledger, or compare the forecast with a simple trend. If the two disagree, one of the links has failed.
+
+4. Limit the novelty. Apollo used existing technology wherever it could. Dan McKinley, a software engineer, suggests giving each project about three "innovation tokens": three new things, and everything else proven and boring. Every new piece is another link with an uncertain probability.
+
+## Why this matters for smaller companies
+
+A large company can afford to fund two approaches to its riskiest piece. A small one usually can't, so the other three moves matter more. The good news is that a small company controls the length of its own chain: one data source, one team, one decision the tool feeds, one number that says whether it worked.
+
+## From analysis to AI to action
+
+The useful question about an AI proposal isn't how good the model is. It's how many things have to go right, and which one is most likely to go wrong.
+
+This article was developed with AI assistance. The author accepts full responsibility for its analysis, conclusions and editorial judgment.
+
+Bob Katz is the founder of FACTS (Finance, Analytics, Consultative Transformational Services), a consulting practice focused on financial planning and execution, advanced analytics and executive decision advisory. His CxO Advisory series examines the intersection of finance, technology, strategy and executive decision-making.
+
+<em>FACTS Consulting — Finance, Analytics, Consultative Transformational Services</em>
+
+<em>We Make You Smarter.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-14',
+    category: 'AI',
+    image: '/images/blog/facts/every-piece-has-to-work.webp',
+    readTime: '4 min',
+    slug: 'every-piece-has-to-work',
+  },
+  {
     id: 'facts-when-ai-becomes-judge-and-jury',
     title: "When AI Becomes Judge and Jury: The Abdication of Executive Judgment",
     excerpt: "A probabilistic score is an input to judgment, not a substitute for it. A detector can be 99% accurate and still be wrong about half the people it flags, and the more accurate lending model can cost $1.32 million more. Who owns the decision when a score does the judging.",
