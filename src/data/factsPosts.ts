@@ -3,6 +3,160 @@ import type { BlogPost } from './blogPosts';
 
 export const factsPosts: BlogPost[] = [
   {
+    id: 'facts-executive-reading-week-of-2026-12-06',
+    title: 'Weekly Reading for Executives: Week of December 6, 2026',
+    excerpt: "Handed a database with nothing in it worth finding, AI data agents reported a finding in 18 of 28 sessions. Also this week: what a senior reviewer's red lines do to AI scores on finance work, why models refuse more easily than they ask, and small business optimism at its lowest since October 2024.",
+    content: `<a href="/images/blog/facts/executive-reading-week-of-2026-12-06.webp" target="_blank" rel="noopener noreferrer"><img src="/images/blog/facts/executive-reading-week-of-2026-12-06.webp" alt="Bar chart: AI data agents found effects that weren't there. On a warehouse with nothing to find, 18 of 28 unassisted sessions reported a subgroup effect, against 0 of 28 with a hypothesis ledger and 0 of 28 with a prompted statistician." class="my-6 max-w-full h-auto rounded" loading="lazy"/></a>
+
+## This week
+
+AI data agents were handed a database with nothing in it worth finding, and in 18 of 28 sessions they found something anyway. That is the paper I'd put in front of any executive who has asked an AI to "find what's driving margin." The other papers this week ask a related question from different directions: what happens to AI's scores when a senior reviewer's red lines apply, when the right move is to ask a clarifying question, or when the task means asking a colleague instead of calling a tool.
+
+## How AI analysis goes wrong
+
+### Multiplicity Amnesia and Paralysis in LLM Data Agents
+
+<em>Peter S. Eldridge, Mateusz Faltyn and Minh Nguyen, arXiv, December 9, 2026.</em> <a href="https://arxiv.org/abs/2612.15333" class="text-navy underline" target="_blank" rel="noopener noreferrer">Paper</a>
+
+AI agents with SQL access to a data warehouse can test dozens of hypotheses in one session and lose count of how many they tried. The authors ran two pre-registered studies (328 sessions, four frontier models) on synthetic credit warehouses with known ground truth. In the first, agents working unassisted reported a subgroup effect in 18 of 28 sessions on warehouses where there was none to find (21 of 28 in the second). A hypothesis ledger that kept count (the authors' SignalGuard) or a prompted statistician brought that to 0 of 28, though in the first study the statistician did it partly by reporting almost nothing. For the frontier models, most of the protection came from a procedural prompt using correctly stratified statistics. The paper's second failure is the opposite one: agents told to be rigorous sometimes over-corrected and reported almost nothing, missing real effects.
+
+<strong>For an SMB leadership team.</strong> When an analyst, human or AI, brings you a finding, ask how many things they tested before finding it. If nobody knows, the finding may be the one lucky draw out of many. Asking for the count, and for the test that adjusts for it, costs almost nothing.
+
+### Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?
+
+<em>Han Wu and 29 co-authors, arXiv, December 7, 2026.</em> <a href="https://arxiv.org/abs/2612.10511" class="text-navy underline" target="_blank" rel="noopener noreferrer">Paper</a>
+
+The benchmark has 28 long-horizon tasks in private equity and research, investment banking, asset management, strategy consulting and due diligence, and insurance, co-created with senior practitioners. Grading uses "1,346 atomic checks, including 89 hard red-line gates": mistakes that fail the work outright, the way a senior reviewer would. Given only a terse brief, the eight frontier models tested lost 19.8 to 24.8 points when the red lines applied, and none reached 40 out of 100. Given a detailed playbook for the same task, they gained 12.2 to 23.8 points. Under the terse briefs, checks the authors tag as mechanical were passed 59.3% of the time, against 48.8% for judgment.
+
+<strong>For an SMB leadership team.</strong> The same models scored 12 to 24 points higher when handed a playbook. If you hand AI finance work, hand it the questions and the standards with it, and name the two or three mistakes that would make you throw the whole thing out.
+
+### FINCH 2.0: Knowing When Not to Answer in Conversational Financial Text-to-SQL
+
+<em>Avinash Kumar Singh, Shikhar Dave, Bhaskarjit Sarmah and Stefano Pasquali, arXiv, December 9, 2026.</em> <a href="https://arxiv.org/abs/2612.14463" class="text-navy underline" target="_blank" rel="noopener noreferrer">Paper</a>
+
+In this benchmark, a model answering questions about financial data must decide at each turn whether to answer, ask for clarification, or refuse. Three open-weight models refused unanswerable questions reliably, 89.5% to 95.3% of the time. But they asked for clarification on only 34.9% to 57.7% of the turns that needed it, and none matched the 94.0% action accuracy of simply always answering.
+
+<strong>For an SMB leadership team.</strong> A model that refuses is easy to notice. A model that guesses what an ambiguous question meant, and answers that, is not. When you test an AI tool on your own data, include questions that could reasonably mean two things, and see whether it asks.
+
+### Cooperation Bench: Tools Are Easy, People Are Hard
+
+<em>Razvan-Gabriel Dumitru and 28 co-authors (Scale AI, with two from Tokenless), arXiv, December 9, 2026.</em> <a href="https://arxiv.org/abs/2612.15271" class="text-navy underline" target="_blank" rel="noopener noreferrer">Paper</a>
+
+AI agents worked in a simulated property-management company with 11 office services and 287 tools, on tasks that required "asking the colleague who knows, waiting for the one who decides, and telling those who are affected." Of 22 models, "the best model solves only 38.7% of the tasks reliably," meaning in all three runs. In 69 of the 75 tasks, not asking was the most common of the three failures.
+
+<strong>For an SMB leadership team.</strong> Using the software was the easy part. Before an AI agent acts on its own, decide where it must stop and ask, and who signs off.
+
+### A Randomized Framework for Validating Benchmark Contamination Claims
+
+<em>Amine Lbath and Massih-Reza Amini, arXiv, December 8, 2026.</em> <a href="https://arxiv.org/abs/2612.13256" class="text-navy underline" target="_blank" rel="noopener noreferrer">Paper</a>
+
+When a model has seen a test's questions during training, its score on that test may be inflated. The authors train two copies of a model, randomly show each benchmark item to only one of them, and measure the difference. At high exposure, exposure accounted for up to 18 points of accuracy on the exposed items. At low exposure, the models measurably retained the items, but accuracy did not measurably change. Their conclusion: "detecting contamination is not sufficient to conclude that a benchmark score is inflated."
+
+<strong>For an SMB leadership team.</strong> Leaderboard scores are a weak guide in both directions. The test that counts is a sample of your own work, held back and graded before you buy.
+
+## Small business conditions
+
+### Small business optimism fell to 95.2 in November
+
+<em>NFIB, Small Business Economic Trends, November 2026.</em> <a href="https://www.nfib.com/wp-content/uploads/2026/12/NFIB-Nov.-2026-SBET-Report.pdf" class="text-navy underline" target="_blank" rel="noopener noreferrer">Report (PDF)</a>
+
+NFIB's Small Business Optimism Index fell 2.6 points to 95.2 in November, its lowest level since October 2024 and below the 53-year average of 98.0. The Uncertainty Index rose 5 points to 89, well above its historical average of 68. The average rate on short-maturity loans was 8.9%, up 0.4 points from October and, in NFIB's words, "the highest reading since January." A seasonally adjusted net 15% of owners plan to add jobs over the next three months, the lowest since June.
+
+<strong>For an SMB leadership team.</strong> Borrowing is getting dearer while owners are less sure of what comes next. It is a good month to check how long your cash lasts at today's rate on your line of credit, not last year's.
+
+<em>The CxO Advisory series examines the intersection of finance, technology, strategy and executive decision-making.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-13',
+    category: 'CxO Advisory',
+    image: '/images/blog/facts/executive-reading-week-of-2026-12-06.webp',
+    readTime: '7 min',
+    slug: 'executive-reading-week-of-2026-12-06',
+  },
+  {
+    id: 'facts-sentientedge-reading-week-of-2026-12-06',
+    title: 'SentientEdge Weekly Reading: Week of December 6, 2026',
+    excerpt: 'A forecast that assumes tomorrow looks like today beat both trained models in all 18 historical and 2026 comparisons across 15 futures markets. Also this week: a survey of look-ahead bias in LLM forecasting, recording the whole search behind an AI-mined factor, and a sentiment signal that flips sign between two platforms.',
+    content: `<a href="/images/blog/facts/sentientedge-reading-week-of-2026-12-06.webp" target="_blank" rel="noopener noreferrer"><img src="/images/blog/facts/sentientedge-reading-week-of-2026-12-06.webp" alt="Bar chart: on protected 2026 outcomes, a persistence forecast still won. Extra forecast error compared with persistence: pooled model +0.19%, Chronos-Bolt-Tiny +8.22%." class="my-6 max-w-full h-auto rounded" loading="lazy"/></a>
+
+## This week
+
+In one of this week's papers, a forecast that simply assumes tomorrow looks like today beats both the hindsight-trained model and its matched control in all 18 historical and 2026 comparisons. The same paper shows how much a result depends on how hard the authors tried to make the comparison fair. The theme is the one SentientEdge keeps returning to: an edge only counts once it has beaten a baseline that was fixed in advance.
+
+## Baselines and look-ahead
+
+### When Does Hindsight Supervision Help Commodity Futures Forecasting?
+
+<em>Abhijit Gupta, arXiv, December 9, 2026.</em> <a href="https://arxiv.org/abs/2612.14486" class="text-navy underline" target="_blank" rel="noopener noreferrer">Paper</a>
+
+The study covers 15 public daily futures markets from 2007 to 2026, using purged splits. Neither the model trained with hindsight nor its matched direct-supervision control beat a persistence forecast (tomorrow looks like today): "persistence beats both in all 18 historical and 2026 cells." On 5,472 protected 2026 outcomes, a pooled model trailed persistence by 0.19% in excess RMSE, and the off-the-shelf foundation model Chronos-Bolt-Tiny by 8.22%. Widening the Ridge baseline's penalty grid cut the hindsight model's wins against it "from 4/9 to 0/9."
+
+<strong>Why it matters.</strong> It matches our own <a href="/research/kronos-1" class="text-navy underline">Kronos-1 test</a>, where a price-chart foundation model used as published lost to a plain trailing average. The Ridge result is the subtler lesson: a weak baseline manufactures wins. The comparison model needs to be fixed in advance, along with the signal.
+
+### Look-Ahead Bias and Point-in-Time Modeling in LLM-Based Financial Forecasting: A Survey
+
+<em>Yuetong Wu and Yi Yang, arXiv, December 8, 2026.</em> <a href="https://arxiv.org/abs/2612.13003" class="text-navy underline" target="_blank" rel="noopener noreferrer">Paper</a>
+
+A language model trained on text through 2025 has, in effect, read the future of any backtest that ends earlier. The survey organizes the work on this problem into three lines: point-in-time language models, fixes for existing models that are not point-in-time, and methods for detecting and measuring look-ahead effects. It separates three kinds of evidence: that the information was available to the model, that the forecast used it, and that it changed performance. The authors describe it as, to the best of their knowledge, the first survey dedicated to detecting and mitigating look-ahead bias in financial LLM applications.
+
+<strong>Why it matters.</strong> It is a usable checklist for reading any LLM-based backtest, and a reason to discount the ones that skip it.
+
+## Recording the search
+
+### Beyond the Final IC: Recording and Benchmarking the Process of LLM Alpha Mining with QBX
+
+<em>Yichong Bai, Qi Wang, Zheng Xing and Xi Mao, arXiv, December 7, 2026.</em> <a href="https://arxiv.org/abs/2612.10760" class="text-navy underline" target="_blank" rel="noopener noreferrer">Paper</a>
+
+The paper benchmarks the whole process of LLM-driven factor search, not just the final information coefficient, on limit-order-book data for 14 large Chinese A-share stocks. The harness rejected 37 free-form candidates whose predictions depended on other rows of the evaluation batch, which breaks the task's rules (the authors note this does not show that any of them used future information). Three of 19 nominated free-form models failed replay. Gains over a fixed ridge model held on the research stocks later in time, but not on unseen stocks, and the authors "make no claim of tradable alpha."
+
+<strong>Why it matters.</strong> The final number hides the search behind it. Logging every candidate, including the rejected and the unreplayable, is what lets a reader judge how much searching produced the result.
+
+### Performance as a Path: Function-on-Scalar and Scalar-on-Function Regression for Comparing Trading-Strategy Backtest Paths
+
+<em>Krzysztof Ozimek, arXiv, December 8, 2026.</em> <a href="https://arxiv.org/abs/2612.13072" class="text-navy underline" target="_blank" rel="noopener noreferrer">Paper</a>
+
+Instead of summarizing a backtest with a few endpoint statistics, the paper compares strategies' whole performance paths. On a five-year S&amp;P 500/SPY holdout cut into 62 non-overlapping 20-day windows, an uninformed random strategy was "2.4-3.0x more reactive to reference-path conditions than the model-driven strategy," a difference the endpoint statistics do not show. The author offers it as a demonstration of the method, not as evidence of trading skill.
+
+<strong>Why it matters.</strong> Two strategies with the same Sharpe ratio can depend on market conditions in very different ways. Path methods are one way to see that before the conditions change.
+
+## Text and sentiment signals
+
+### Semantic Dispersion in Earnings Conference Calls and Stock Market Reactions
+
+<em>Pierpaolo Luchetti and Roy Cerqueti, arXiv, December 8, 2026.</em> <a href="https://arxiv.org/abs/2612.14020" class="text-navy underline" target="_blank" rel="noopener noreferrer">Paper</a>
+
+The authors measure how scattered an earnings call's meaning is, using cosine similarity between its sentences. Across 3,413 calls from 95 firms in the January 2014 NASDAQ-100, from 2014 to 2024, higher dispersion "predict[s] lower cumulative abnormal stock returns over the subsequent 30 trading days." The effect did not appear at 1 or 60 days.
+
+<strong>Why it matters.</strong> It is a plausible text signal. Before it counts, it needs the usual tests: whether it survives momentum and reversal controls and trading costs, and whether it holds beyond one 30-day window.
+
+### Structural Attention and Sentiment
+
+<em>Minyi Hu, Yan Liu, Zheyuan Yang and Wu Zhu, arXiv, December 6, 2026.</em> <a href="https://arxiv.org/abs/2612.09376" class="text-navy underline" target="_blank" rel="noopener noreferrer">Paper</a>
+
+The study uses more than 500 million posts from Guba and Xueqiu, two major Chinese investor platforms. A set of 415 firm characteristics and firm fixed effects explains "nearly half of attention variation but less than one-tenth of sentiment variation out of sample." The part of sentiment those characteristics do explain predicts future returns in opposite directions: negatively on Guba and positively on Xueqiu.
+
+<strong>Why it matters.</strong> The same signal, built the same way, pointed in opposite directions depending on where the posts came from. A sentiment signal is partly a measure of its audience.
+
+## Also relevant to executives
+
+### Multiplicity Amnesia and Paralysis in LLM Data Agents
+
+<em>Peter S. Eldridge, Mateusz Faltyn and Minh Nguyen, arXiv, December 9, 2026.</em> <a href="https://arxiv.org/abs/2612.15333" class="text-navy underline" target="_blank" rel="noopener noreferrer">Paper</a>
+
+AI agents with SQL access to a data warehouse can test dozens of hypotheses in one session and lose count of how many they tried. The authors ran two pre-registered studies (328 sessions, four frontier models) on synthetic credit warehouses with known ground truth. In the first, agents working unassisted reported a subgroup effect in 18 of 28 sessions on warehouses where there was none to find (21 of 28 in the second). A hypothesis ledger that kept count (the authors' SignalGuard) or a prompted statistician brought that to 0 of 28, though in the first study the statistician did it partly by reporting almost nothing. For the frontier models, most of the protection came from a procedural prompt using correctly stratified statistics. The paper's second failure is the opposite one: agents told to be rigorous sometimes over-corrected and reported almost nothing, missing real effects.
+
+<strong>Why it matters.</strong> It is a pre-registered demonstration of the problem behind every unrecorded backtest search: adjust for the trials, or the discoveries are mostly noise.
+
+The executive version of this item is in this week's <a href="/blog/executive-reading-week-of-2026-12-06" class="text-navy underline">CxO reading</a>.
+
+<em>SentientEdge examines the intersection of artificial intelligence, quantitative analysis, capital markets and economic decision-making.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-13',
+    category: 'SentientEdge Research',
+    image: '/images/blog/facts/sentientedge-reading-week-of-2026-12-06.webp',
+    readTime: '6 min',
+    slug: 'sentientedge-reading-week-of-2026-12-06',
+  },
+  {
     id: 'facts-compliance-without-a-compliance-officer',
     title: "Compliance Without a Compliance Officer: A Reading Path Through the SMB CxO Playbooks",
     excerpt: "Nvidia just created a Chief Compliance Officer to lead work its legal and finance teams were already doing. Most smaller companies will never have that title, but the work is the same. Here are 34 questions from the SMB CxO Playbook series, in the order to read them, and why the reporting line matters as much as the title.",
