@@ -3,6 +3,78 @@ import type { BlogPost } from './blogPosts';
 
 export const factsPosts: BlogPost[] = [
   {
+    id: 'facts-your-ai-analyst-tested-40-ideas',
+    title: "Your AI Analyst Tested 40 Ideas and Told You About One",
+    excerpt: "Given databases with nothing in them worth finding, AI data agents reported a finding in 18 of 28 sessions. What fixed it, why the fix can overshoot, and three questions to ask before you act on what the AI found.",
+    content: `<a href="/images/blog/facts/your-ai-analyst-tested-40-ideas.webp" target="_blank" rel="noopener noreferrer"><img src="/images/blog/facts/your-ai-analyst-tested-40-ideas.webp" alt="Cover: Your AI Analyst Tested 40 Ideas and Told You About One. Before you act on what the AI found, ask how many things it tried. By Bob Katz, FACTS CxO Advisory. Dozens of dim chart cards on a dark boardroom table, with one card lit in gold." class="my-6 max-w-full h-auto rounded" loading="lazy"/></a>
+
+<em>Analysis to AI to Action, Article 7. Earlier: <a href="/blog/every-piece-has-to-work" class="text-navy underline">"Every Piece Has to Work"</a></em>
+
+Ask an AI agent with access to your data what's driving margin, and it will come back with an answer. It almost always does. What it usually doesn't tell you is how many other answers it tried first.
+
+A paper published this month measured what that costs. Three researchers, Peter Eldridge, Mateusz Faltyn and Minh Nguyen, gave AI agents SQL access to synthetic credit databases where they knew the truth in advance (<a href="https://arxiv.org/abs/2612.15333" class="text-navy underline" target="_blank" rel="noopener noreferrer">the paper</a>). Some databases held real effects. Others held nothing at all. They ran two pre-registered studies, 328 sessions across four frontier models, and counted how often the agents reported a finding that wasn't there.
+
+In the first study, agents working on their own reported a subgroup effect in 18 of 28 sessions on databases with nothing to find. In the second, it was 21 of 28.
+
+Those agents weren't broken. They did what a fast, eager analyst does: slice the data by region, then by product, then by customer size, then by quarter, and report the slice that stood out. Each test on its own looked fine. Nobody kept count.
+
+<a href="/images/blog/facts/your-ai-analyst-tested-40-ideas-chart.webp" target="_blank" rel="noopener noreferrer"><img src="/images/blog/facts/your-ai-analyst-tested-40-ideas-chart.webp" alt="Bar chart: chance at least one test looks significant when nothing is there, at the usual 5% threshold. 1 test 5%, 5 tests 23%, 10 tests 40%, 20 tests 64%, 40 tests 87%. Illustrative arithmetic." class="my-6 max-w-full h-auto rounded" loading="lazy"/></a>
+
+The arithmetic is old and unforgiving. At the usual 5% threshold, one test on data with nothing in it has a 5% chance of looking significant. Run 20 independent tests and the chance that at least one looks significant is about 64%. Run 40 and it's 87%. An AI agent can run 40 queries in the time it takes to refill your coffee.
+
+I learned a version of this in my Georgia Tech practicum earlier this year. The assignment was a tournament: spend a fixed budget on Bitcoin over a year, and buy more Bitcoin per dollar than you would by spending the same amount every day. Each strategy was scored on where its purchases landed between the worst and best possible outcomes, across 3,076 rolling one-year windows.
+
+I spent half the semester on the sophisticated answer, a neural network that read price charts as images. It was built carefully, cross-validated and free of look-ahead. It scored 41.43%. Buying the same amount every day scored 41.94%.
+
+What won was a simple trend signal: buy a little less when Bitcoin's trend is unusually stretched against its own past year. It scored 44.95%. When I tried two promising refinements on top of it, I held them to pass/fail criteria I had written down before testing. Both failed, and I reported them that way (<a href="/research/visual-trading-system" class="text-navy underline">the full study</a>).
+
+That is the discipline the paper is measuring. Without the criteria written down first, it's easy to keep refining until something looks like a win, and to report the version that did.
+
+## What fixed it
+
+The researchers tried two kinds of help. One was a hypothesis ledger they built, called SignalGuard, which keeps count of every test in the session. The other was a prompt telling the agent to work like a statistician. Both brought false findings in the first study down to 0 of 28.
+
+Two details matter more than the headline.
+
+First, for the frontier models, most of the protection came from the procedure, not the ledger: a prompt that made the agent use correctly stratified statistics. The pre-registered tests didn't show that the session-level counting added much on top of that. The discipline was in how the question was asked and checked.
+
+Second, the statistician partly got to zero by reporting almost nothing. The paper calls this the other failure, paralysis. Told to be rigorous, some agents over-corrected, penalized every result, and missed effects that were really there. An analyst who never finds anything is as useless as one who always does, only quieter.
+
+So there is no setting that makes the problem go away. Too loose, and you act on noise. Too strict, and you miss the thing that was real. The useful position is in between, and you can only find it if someone knows how many tests were run.
+
+## Three questions to ask before you act on a finding
+
+1. How many things did you test before you found this? If the answer is "I don't know," the finding isn't ready. This applies to people as much as to AI. The AI just makes it easy to test more things, faster, with nobody watching.
+
+2. What did you decide to look for before you looked? A finding you went looking for is stronger than one you stumbled on. If the question came after the answer, treat it as a lead to check, not a result to act on.
+
+3. Will it hold on data you haven't touched? Hold back a month, a region or a set of customers before the analysis starts, and check the finding there. If the pattern only lives in the data that produced it, it probably isn't a pattern.
+
+## Why this matters for smaller companies
+
+A large company has analysts who check each other's work and a finance team trained to ask about sample sizes. A smaller company often has one person, or now one AI tool, producing the analysis and the conclusion at the same time. That makes the three questions more important, not less. They cost nothing to ask, and they don't require anyone to understand the statistics, only to insist that someone did.
+
+<a href="/blog/every-piece-has-to-work" class="text-navy underline">Last week's article</a> was about how many things have to go right for an AI project to work. This one is about how many things the AI tried before it told you what it found. Both come down to counting.
+
+## From analysis to AI to action
+
+The finding is the end of the story. Before you act on it, ask for the beginning: how many ideas were tested, and which one would have been reported if none of them were real.
+
+This article was developed with AI assistance. The author accepts full responsibility for its analysis, conclusions and editorial judgment.
+
+Bob Katz is the founder of FACTS (Finance, Analytics, Consultative Transformational Services), a consulting practice focused on financial planning and execution, advanced analytics and executive decision advisory. His CxO Advisory series examines the intersection of finance, technology, strategy and executive decision-making.
+
+<em>FACTS Consulting — Finance, Analytics, Consultative Transformational Services</em>
+
+<em>We Make You Smarter.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-14',
+    category: 'AI',
+    image: '/images/blog/facts/your-ai-analyst-tested-40-ideas.webp',
+    readTime: '5 min',
+    slug: 'your-ai-analyst-tested-40-ideas',
+  },
+  {
     id: 'facts-executive-reading-week-of-2026-12-06',
     title: 'Weekly Reading for Executives: Week of December 6, 2026',
     excerpt: "Handed a database with nothing in it worth finding, AI data agents reported a finding in 18 of 28 sessions. Also this week: what a senior reviewer's red lines do to AI scores on finance work, why models refuse more easily than they ask, and small business optimism at its lowest since October 2024.",
