@@ -3,6 +3,88 @@ import type { BlogPost } from './blogPosts';
 
 export const factsPosts: BlogPost[] = [
   {
+    id: 'facts-who-checks-the-work',
+    title: "Who Checks the Work When Everyone Has a Genius on Staff?",
+    excerpt: "When AI makes answers cheap, checking them becomes the scarce part. What this month's research says about where AI's work fails, whether AI can check itself, and four ways to budget for the checking before it becomes the bottleneck.",
+    content: `<a href="/images/blog/facts/who-checks-the-work.webp" target="_blank" rel="noopener noreferrer"><img src="/images/blog/facts/who-checks-the-work.webp" alt="Cover: Who Checks the Work When Everyone Has a Genius on Staff? When AI makes answers cheap, checking them becomes the scarce part. By Bob Katz, FACTS CxO Advisory. A tall stack of reports glowing blue on a boardroom table at night, and a brass desk lamp lighting a small checked pile beside a fountain pen." class="my-6 max-w-full h-auto rounded" loading="lazy"/></a>
+
+<em>Analysis to AI to Action, Article 8. Earlier: <a href="/blog/your-ai-analyst-tested-40-ideas" class="text-navy underline">"Your AI Analyst Tested 40 Ideas and Told You About One"</a></em>
+
+Innovaccer, a healthcare technology company, gave employees at every level unlimited access to the best AI models. The output went up. So did something else. "There was actually more work, and slop, being created," its chief executive told <a href="https://www.wsj.com/tech/ai/ai-adoption-workplace-productivity-15390dbb" class="text-navy underline" target="_blank" rel="noopener noreferrer">the Wall Street Journal</a> this month. Employees felt more productive. The company couldn't see it.
+
+Even the companies building the models see it. In October, Anthropic, which makes Claude, <a href="https://www.anthropic.com/research/employment-at-anthropic" class="text-navy underline" target="_blank" rel="noopener noreferrer">published data on its own employees</a>. Its researchers estimated how long it would take a person to read everything Claude produced for them in a week: about 35 hours in sales, 43 in finance and far more in engineering. "The deluge of Claude text needs organizing," they wrote.
+
+Producing an answer has become cheap. Checking it hasn't.
+
+## The arithmetic of checking
+
+Take a piece of analysis that used to take 160 hours: 40 to research it, 80 to build it, 20 to write it up and 20 for someone independent to check it. Checking was one hour in eight.
+
+With AI, the research takes an hour, the build four, the write-up one. The check might fall from 20 hours to 15, because the person checking still has to understand the work well enough to know whether it's right. The whole job now takes 21 hours, and 15 of them are checking. One hour in eight has become five in seven.
+
+<a href="/images/blog/facts/who-checks-the-work-chart.webp" target="_blank" rel="noopener noreferrer"><img src="/images/blog/facts/who-checks-the-work-chart.webp" alt="Bar chart: share of a project's hours spent checking the work. Before AI, 12.5% (20 of 160 hours). With AI, 71% (15 of 21 hours). An illustration, not a measurement." class="my-6 max-w-full h-auto rounded" loading="lazy"/></a>
+
+Those numbers are an illustration, not a measurement. The direction isn't. And there's a second effect. When answers are cheap, you ask for more of them. Ten analyses where there used to be one can mean more total checking than before, even if each check is faster.
+
+## Where AI's work fails is where checking happens
+
+This month's research keeps finding the same thing: AI does well until someone applies the standards a senior reviewer would.
+
+- In <a href="https://arxiv.org/abs/2612.10511" class="text-navy underline" target="_blank" rel="noopener noreferrer">Finance Last Exam</a>, practitioners built 28 finance tasks with "red-line" checks, mistakes that fail the work outright. Given a short brief, the eight frontier models tested lost 20 to 25 points once those checks applied, and none reached 40 out of 100.
+- In <a href="https://arxiv.org/abs/2612.15333" class="text-navy underline" target="_blank" rel="noopener noreferrer">a study of AI data agents</a>, unchecked agents reported effects that weren't there in 18 of 28 sessions. A procedure that checked their work brought that to zero. (<a href="/blog/your-ai-analyst-tested-40-ideas" class="text-navy underline">Article 7</a> covers it in detail.)
+- In <a href="https://arxiv.org/abs/2612.14463" class="text-navy underline" target="_blank" rel="noopener noreferrer">FINCH 2.0</a>, models asked a clarifying question on only 35% to 58% of the questions that needed one. The rest of the time, they answered anyway.
+- In <a href="https://arxiv.org/abs/2612.15271" class="text-navy underline" target="_blank" rel="noopener noreferrer">Cooperation Bench</a>, the best of 22 models solved 38.7% of office tasks reliably, and the most common failure was not asking a colleague.
+
+None of these failures is visible in the output. The work looks finished. The only way to find them is for someone to check.
+
+## Can AI check AI?
+
+Partly. In the data-agent study, most of the protection for the frontier models came from a prompt that told the agent to follow a statistical procedure. That's AI checking its own work, and it helped.
+
+But the same paper found the other failure. An agent told to be rigorous sometimes over-corrected and reported almost nothing, missing effects that were real. And someone still had to decide what the procedure should be, and to own the result when it was wrong.
+
+So I don't think AI removes the bottleneck it creates. I suspect it moves it up a level, from checking each answer to deciding how answers get checked and who signs for them. Whether that's a smaller job or just a different one is an open question, and I'm working on it.
+
+I saw this from the inside one morning in December. I run my own research, SentientEdge, with several AI assistants: one writes code, another reviews it, others search the literature and run simulations. By lunchtime they had produced an experiment design, data checks, statistical simulations, a paper outline and two article covers. One of them estimated it at 40 to 65 hours of work for one person.
+
+The same morning's record shows the other side. The code for one tool went through four rounds of rechecks before the reviewer reported every finding closed, and one of those rounds turned up two regression cases. One experiment design came back marked "revise before computing returns" and needed two amendments. Another went through two revisions before it was ready to freeze. Each round was fast. Each one still ended with me deciding whether to accept it.
+
+The assistant's estimate was confident about what had been produced. It also said, in its own words, that it still needed "to account for your supervision, subsequent corrections and the quality of the finished work." That's the part this article is about.
+
+
+## What leaders can do
+
+1. Budget the checking. Put reviewer time in the AI business case as a cost. If a tool saves 100 hours and adds 60 hours of review, the saving is 40. Track reviewer minutes per accepted piece of work, not just output.
+
+2. Write the red lines first. Before the AI starts, name the two or three mistakes that would make you throw the work out. It's the same discipline as deciding in advance what would make you reverse a decision (<a href="/blog/what-would-make-you-reverse-it" class="text-navy underline">Article 4</a>).
+
+3. Check in proportion to the stakes. Innovaccer's leadership spent about a month listing 1,200 processes and deciding which could be fully automated and which needed a human in control. Microsoft's Satya Nadella put the first step plainly in <a href="https://snscratchpad.com/posts/two-frontiers-of-intelligence/" class="text-navy underline" target="_blank" rel="noopener noreferrer">an essay this month</a>: "Don't assume that every task needs an LLM." Do the same for checking: a light look at reversible, low-stakes work, and a full review for anything that moves money, people or customers.
+
+4. Put a name on acceptance. Someone should sign that the work was checked, not just produced. Every piece needs an owner (<a href="/blog/every-piece-has-to-work" class="text-navy underline">Article 6</a>), and so does every answer.
+
+## Why this matters for smaller companies
+
+A large company has layers of review. A smaller one often has one person who produces the analysis and approves it. AI multiplies the producing. It doesn't multiply that person's time or judgment. In a smaller company, the bottleneck has a name, and it's usually the owner's.
+
+## From analysis to AI to action
+
+As analysis gets cheaper, judgment gets scarcer, and what's scarce is what's valuable. The question for the next AI investment isn't only how much work it will produce. It's who will check that work, and how many hours a week it will take them.
+
+This article was developed with AI assistance. The author accepts full responsibility for its analysis, conclusions and editorial judgment.
+
+Bob Katz is the founder of FACTS (Finance, Analytics, Consultative Transformational Services), a consulting practice focused on financial planning and execution, advanced analytics and executive decision advisory. His CxO Advisory series examines the intersection of finance, technology, strategy and executive decision-making.
+
+<em>FACTS Consulting — Finance, Analytics, Consultative Transformational Services</em>
+
+<em>We Make You Smarter.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-14',
+    category: 'AI',
+    image: '/images/blog/facts/who-checks-the-work.webp',
+    readTime: '6 min',
+    slug: 'who-checks-the-work',
+  },
+  {
     id: 'facts-your-ai-analyst-tested-40-ideas',
     title: "Your AI Analyst Tested 40 Ideas and Told You About One",
     excerpt: "Given databases with nothing in them worth finding, AI data agents reported a finding in 18 of 28 sessions. What fixed it, why the fix can overshoot, and three questions to ask before you act on what the AI found.",
