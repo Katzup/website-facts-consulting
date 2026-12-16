@@ -3,6 +3,60 @@ import type { BlogPost } from './blogPosts';
 
 export const factsPosts: BlogPost[] = [
   {
+    id: 'facts-locker-room-logic-cleveland',
+    title: "Locker Room Logic: The Cleveland File",
+    excerpt: "Five of Cleveland's favorite sports arguments, from 2016's two 3-1 series and the Guardians' Octobers since 1948 to Red Right 88, the Browns' analytics front office and the Deshaun Watson trade, tested against the evidence, with what each one means for running a business.",
+    content: `<em>Locker Room Logic city file: Cleveland. The book tests 62 sports sayings against the evidence; these are five of Cleveland's favorite arguments, and what the evidence says about each.</em>
+
+Every city has sports sayings. Cleveland has sports arguments, and a few plays with their own names. Here are five, each with the verdict from <em>Locker Room Logic: Sports Axioms and What They Mean for Your Business</em>.
+
+## 1. 2016: "It ain't over till it's over"
+
+In June 2016 the Cavaliers trailed the 73-9 Warriors three games to one in the NBA Finals and won Game 7, 93-89, the first team to come back from 3-1 in the Finals and Cleveland's first major title since 1964. That October the Indians led the Cubs three games to one in the World Series and lost Game 7, 8-7 in 10 innings.
+
+<strong>Verdict (Chapter 27): depends.</strong> A 3-1 lead usually holds, which is exactly why both are remembered. Being ahead is an advantage, not a result.
+
+## 2. Since 1948: "The playoffs are a crapshoot"
+
+Cleveland hasn't won a World Series since 1948, the longest wait in baseball. In 1997 the Indians led Game 7 2-1 in the ninth and lost in 11 innings; in 2016 they lost Game 7 in 10. In 2026 they won a third straight division title and lost the ALCS.
+
+<strong>Verdict (Chapter 13): holds in baseball.</strong> Getting to October is skill. Winning a short series once you're there is close to a coin flip.
+
+## 3. Red Right 88: "Play to win, not to lose"
+
+On Jan. 4, 1981, at 4 degrees, the Browns trailed Oakland 14-12 at the Raiders' 13 with under a minute left. Their kicker had already missed from 47 and 30 yards and had an extra point blocked. They threw instead of kicking, and Brian Sipe, that season's MVP, was intercepted in the end zone.
+
+<strong>Verdict (Chapter 2): holds, with a gap.</strong> The cautious option is only safe when it works. Judge the call on what was known when it was made, not on how one play turned out.
+
+## 4. The front office fired at 1-27: "Statistics don't win games"
+
+Sashi Brown's analytics-minded front office was fired in December 2017 with a 1-27 record. It had collected the picks that became Myles Garrett, Baker Mayfield, Denzel Ward and Nick Chubb. In 2020 those players led an 11-5 team to the Browns' first playoff win since the 1994 season.
+
+<strong>Verdict (Chapter 29): busts, as "trust the gut."</strong> A plan built for year three gets judged in year two.
+
+## 5. Deshaun Watson: "Win now: trade the future for a sure thing"
+
+In 2017 the Browns traded the pick Houston used on Deshaun Watson. In 2022 they traded three first-round picks for him and gave him a record $230 million, fully guaranteed. A torn Achilles cost him all of 2025, and a broken leg ended his 2026 season in November.
+
+<strong>Verdict (Chapter 8): busts, on price.</strong> Before you pay for certainty, price what happens if it doesn't arrive.
+
+## The question underneath all five
+
+How do you know? The next time a saying settles a decision in a meeting, ask it.
+
+<em>Sources: Basketball-Reference; Baseball-Reference; Pro-Football-Reference; NBA.com; MLB.com; NFL.com; Pro Football Hall of Fame; theScore; ClevelandBrowns.com. Figures checked December 2026.</em>
+
+<em>Get the book: Locker Room Logic on Amazon, <a href="https://www.amazon.com/dp/B0HWC1GQ7G" class="text-navy underline" target="_blank" rel="noopener noreferrer">Kindle</a> or <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">paperback</a>.</em>
+
+<em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Cleveland group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-15',
+    category: 'Analytics',
+    image: '/images/blog/facts/locker-room-logic-cleveland.webp',
+    readTime: '5 min',
+    slug: 'locker-room-logic-cleveland',
+  },
+  {
     id: 'facts-cxo-advisory-letter-2026-12-16',
     title: "CxO Advisory Letter: Week of December 16, 2026",
     excerpt: "Three in four finance leaders at billion-dollar companies have been surprised by AI agent costs, and only 17% are seriously worried. Also this week: CEO turnover falls except at the laggards, Gartner finds 41% of organizations govern AI formally, small firms using AI were more likely to hire, AI phone agents spread among the smallest businesses, and employers cite AI for 28% of November's announced job cuts.",
