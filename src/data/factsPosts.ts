@@ -3,6 +3,1072 @@ import type { BlogPost } from './blogPosts';
 
 export const factsPosts: BlogPost[] = [
   {
+    id: 'facts-locker-room-logic-san-francisco',
+    title: "Locker Room Logic: The San Francisco File",
+    excerpt: "Five of San Francisco's favorite sports arguments, from the Giants' even years and the Warriors after 73-9 to the Super Bowl LVIII coin toss, Brock Purdy and 1982's two famous endings, tested against the evidence, with what each one means for running a business.",
+    content: `<em>Locker Room Logic city file: San Francisco. The book tests 62 sports sayings against the evidence; these are five of the Bay Area's favorite arguments, and what the evidence says about each.</em>
+
+Every city has sports sayings. San Francisco has sports arguments, and a few dynasties nobody predicted. Here are five, each with the verdict from <em>Locker Room Logic: Sports Axioms and What They Mean for Your Business</em>.
+
+## 1. The even years: "The playoffs are a crapshoot"
+
+The Giants won the World Series in 2010 with 92 wins, in 2012 with 94, and in 2014 with 88, as a wild card. In 2021 they won a franchise-record 107 games and lost their first series to the Dodgers.
+
+<strong>Verdict (Chapter 13): holds in baseball.</strong> Over many Octobers the better team wins more often. Any one October is close to a coin flip.
+
+## 2. The Warriors after 73-9: "You can't buy a pennant"
+
+The 2015-16 Warriors went 73-9, the best record in NBA history, led Cleveland 3-1 in the Finals and lost in seven. That July they signed Kevin Durant, and they won the next two titles.
+
+<strong>Verdict (Chapter 5): busts.</strong> Money buys wins, and sometimes titles. The harder question is what it cost later, and whether the team was already good enough.
+
+## 3. The overtime coin toss: "Play to win, not to lose"
+
+In Super Bowl LVIII, the first played under the overtime rule that gives both teams a possession, the 49ers won the toss and took the ball. They kicked a field goal. The Chiefs, knowing exactly what they needed, scored a touchdown and won 25-22.
+
+<strong>Verdict (Chapter 2): holds, with a gap.</strong> Taking the ball first was the old habit. When the rules change, check whether the habit still fits.
+
+## 4. Brock Purdy: "Draft the best player available"
+
+Purdy was the last pick of the 2022 draft, No. 262. In 2025 he signed a five-year, $265 million extension, and this season the 49ers are 12-1.
+
+<strong>Verdict (Chapter 51): depends, mostly untested.</strong> Draft boards are good at ranking what's easy to measure. The best hire may be the one the process had at the bottom of the list.
+
+## 5. 1982: "It ain't over till it's over"
+
+In January 1982 Joe Montana found Dwight Clark with 58 seconds left to beat Dallas 28-27, and the 49ers went on to their first Super Bowl title. That November, Cal beat Stanford 25-20 on a kickoff return with five laterals that ran through the Stanford band.
+
+<strong>Verdict (Chapter 27): depends.</strong> Late leads usually hold, which is why these two are remembered.
+
+## The question underneath all five
+
+How do you know? The next time a saying settles a decision in a meeting, ask it.
+
+<em>Sources: Baseball-Reference; Basketball-Reference; NBA.com; NFL.com; 49ers.com; Pro Football Hall of Fame; Cal Athletics. Figures checked December 2026.</em>
+
+<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+
+<em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your San Francisco group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-15',
+    category: 'Analytics',
+    image: '/images/blog/facts/locker-room-logic-san-francisco.webp',
+    readTime: '5 min',
+    slug: 'locker-room-logic-san-francisco',
+  },
+  {
+    id: 'facts-locker-room-logic-new-orleans',
+    title: "Locker Room Logic: The New Orleans File",
+    excerpt: "Five of New Orleans' favorite sports arguments, from the Ambush onside kick and Drew Brees's shoulder to Mike Ditka's draft for Ricky Williams, Zion Williamson's availability and LSU's 2019 team, tested against the evidence, with what each one means for running a business.",
+    content: `<em>Locker Room Logic city file: New Orleans. The book tests 62 sports sayings against the evidence; these are five of New Orleans' favorite arguments, and what the evidence says about each.</em>
+
+Every city has sports sayings. New Orleans has sports arguments, and a few bets nobody else would have made. Here are five, each with the verdict from <em>Locker Room Logic: Sports Axioms and What They Mean for Your Business</em>.
+
+## 1. The Ambush: "Play to win, not to lose"
+
+The Saints trailed the Colts 10-6 at halftime of Super Bowl XLIV. Sean Payton opened the second half with a surprise onside kick. New Orleans recovered, scored a touchdown on the drive and won 31-17. From 2001 to 2010, surprise onside kicks were recovered about 60 percent of the time, against under 20 percent for expected ones.
+
+<strong>Verdict (Chapter 2): holds, with a gap.</strong> The call looked reckless and wasn't. Caution has a cost too; it's just harder to see.
+
+## 2. Drew Brees's shoulder: "Homegrown beats free agents"
+
+Brees tore his labrum in San Diego's last game of 2005. Miami passed over medical concerns, and New Orleans, coming off a 3-13 season, signed him for six years and $60 million. The Saints went 10-6 and reached the NFC Championship game in his first season. He retired as the NFL's career passing leader, with 80,358 yards.
+
+<strong>Verdict (Chapter 54): depends on how much of the job is local.</strong> Outside hires usually start slower. A quarterback's skill travels. Ask what the job runs on.
+
+## 3. Ditka's draft: "Win now"
+
+In 1999 Mike Ditka traded all six of the Saints' picks, plus their 2000 first- and third-rounders, to move up for Ricky Williams. The Saints went 3-13 and Ditka was fired. In 2002 Williams was traded to Miami for a package that became two first-round picks.
+
+<strong>Verdict (Chapter 8): busts, on price.</strong> Williams was a good player. Eight picks is a lot of roster to spend on one.
+
+## 4. Zion's availability: "The best ability is availability"
+
+New Orleans won the 2019 draft lottery with 6 percent odds and took Zion Williamson. In his first seven seasons he played 276 of about 554 games, and none in 2021-22. Last season the Pelicans went 26-56.
+
+<strong>Verdict (Chapter 46): holds.</strong> Teams that keep their players on the field finish higher. Talent you can't count on is a forecast, not a plan.
+
+## 5. LSU, 2019: "It's the Jimmys and Joes, not the X's and O's"
+
+Joe Burrow came to LSU as a transfer from Ohio State. In 2019 he threw 60 touchdown passes and won the Heisman, and LSU went 15-0 and won the national title.
+
+<strong>Verdict (Chapter 6): holds, mostly.</strong> Talent moves the needle most, and it can come from where nobody else was looking.
+
+## The question underneath all five
+
+How do you know? The next time a saying settles a decision in a meeting, ask it.
+
+<em>Sources: Pro-Football-Reference; ESPN; Sports Illustrated; NFL Football Operations; NBA.com; StatMuse; LSU Sports. Figures checked December 2026.</em>
+
+<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+
+<em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your New Orleans group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-15',
+    category: 'Analytics',
+    image: '/images/blog/facts/locker-room-logic-new-orleans.webp',
+    readTime: '5 min',
+    slug: 'locker-room-logic-new-orleans',
+  },
+  {
+    id: 'facts-locker-room-logic-nashville',
+    title: "Locker Room Logic: The Nashville File",
+    excerpt: "Four of Nashville's favorite sports arguments, from the Music City Miracle and One Yard Short to the 2017 Predators, the record-setting 2026 Nashville SC, Vanderbilt's rise and the Titans' coaching carousel, tested against the evidence, with what each one means for running a business.",
+    content: `<em>Locker Room Logic city file: Nashville. The book tests 62 sports sayings against the evidence; these are four of Nashville's favorite arguments, and what the evidence says about each.</em>
+
+Every city has sports sayings. Nashville has sports arguments, and a few endings nobody could have scripted. Here are four, each with the verdict from <em>Locker Room Logic: Sports Axioms and What They Mean for Your Business</em>.
+
+## 1. Sixteen seconds and one yard: "It ain't over till it's over"
+
+In January 2000 the Bills led the Titans 16-15 with 16 seconds left. On the kickoff, Frank Wycheck threw a lateral across the field to Kevin Dyson, who ran 75 yards for the winning touchdown. Three weeks later, in Super Bowl XXXIV, the Titans came back from 16-0 to tie the Rams, then lost 23-16 when Dyson was tackled at the 1-yard line on the final play.
+
+<strong>Verdict (Chapter 27): depends.</strong> Late leads usually hold, and when they don't, it's by inches. Count the lead; don't spend it, and don't write off a deficit either.
+
+## 2. A last seed and a record-setter: "The playoffs are a crapshoot"
+
+The 2017 Predators were the lowest of the 16 playoff seeds with 94 points. They swept Chicago, the West's top seed, and reached the Stanley Cup Final. In 2026 Nashville SC set the MLS points record with 77 and won the Supporters' Shield, then was swept in the first round by the No. 9 seed.
+
+<strong>Verdict (Chapter 13): holds in hockey, and soccer looks the same.</strong> A long season measures a team. A short series mostly measures a few nights. Don't fire anyone over a coin that landed wrong.
+
+## 3. Vanderbilt's rise: "It's the Jimmys and Joes, not the X's and O's"
+
+Diego Pavia came to Vanderbilt from junior college by way of New Mexico State. In October 2024 Vanderbilt beat No. 1 Alabama 40-35, its first win over a No. 1 team. In 2025 it went 10-2 in the regular season for the first time, and Pavia finished second for the Heisman. In 2026 it went 4-8.
+
+<strong>Verdict (Chapter 6): holds, mostly.</strong> Talent moves the needle most, and one player can move it a long way. Ask how much of your best year was the people, and plan for the year they aren't all there.
+
+## 4. The Titans' coaching carousel: "Firing the coach helps"
+
+The Titans went 6-11 in 2023 and let Mike Vrabel go. Under Brian Callahan they went 3-14 in 2024. He was fired at 1-5 in 2025 and they finished 3-14 again. Under Robert Saleh they are 2-11 so far in 2026.
+
+<strong>Verdict (Chapter 34): mostly busts.</strong> A new coach is the easiest change to announce and one of the least likely to fix things alone. When the record doesn't move, look at the roster before the next hire.
+
+## The question underneath all four
+
+How do you know? The next time a saying settles a decision in a meeting, ask it.
+
+<em>Sources: Pro-Football-Reference; Hockey-Reference; NBC Sports; MLSsoccer.com; ESPN; CBS Sports; Sports Illustrated; NFL.com; AP. Figures checked December 2026.</em>
+
+<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+
+<em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Nashville group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-15',
+    category: 'Analytics',
+    image: '/images/blog/facts/locker-room-logic-nashville.webp',
+    readTime: '5 min',
+    slug: 'locker-room-logic-nashville',
+  },
+  {
+    id: 'facts-locker-room-logic-charlotte',
+    title: "Locker Room Logic: The Charlotte File",
+    excerpt: "Five of Charlotte's favorite sports arguments, from Davidson's 2008 run and Stephen Curry's draft night to the 15-1 Panthers, the Bryce Young trade and the Hornets' lottery years, tested against the evidence, with what each one means for running a business.",
+    content: `<em>Locker Room Logic city file: Charlotte. The book tests 62 sports sayings against the evidence; these are five of Charlotte's favorite arguments, and what the evidence says about each.</em>
+
+Every city has sports sayings. Charlotte has sports arguments, and a long memory for draft night. Here are five, each with the verdict from <em>Locker Room Logic: Sports Axioms and What They Mean for Your Business</em>.
+
+## 1. Davidson, 2008: "The playoffs are a crapshoot"
+
+Davidson entered the 2008 NCAA tournament as a No. 10 seed. Stephen Curry, raised in Charlotte, scored 128 points in four games as the Wildcats beat Gonzaga, No. 2 Georgetown and No. 3 Wisconsin, then lost 59-57 to Kansas, the eventual champion.
+
+<strong>Verdict (Chapter 13): depends on the format.</strong> In a best-of-seven the better team usually wins. In one game, a hot shooter can beat anyone. Before you read a result, ask how many chances the better side got.
+
+## 2. Curry's draft night: "Draft the best player available"
+
+Curry went seventh in 2009. Minnesota took two point guards at five and six. He has since made 4,248 threes through 2025-26, the most ever, and was the first player to make 4,000.
+
+<strong>Verdict (Chapter 51): depends, mostly untested.</strong> What made Curry the best shooter ever was hard to see on a draft board. Ranking what you can measure isn't the same as ranking what matters.
+
+## 3. The 15-1 Panthers: "Turnovers decide games"
+
+The 2015 Panthers went 15-1, Cam Newton was MVP, and their turnover margin of +20 was the best in the NFL. In Super Bowl 50 they turned it over four times and lost 24-10 to Denver. The next season they went 6-10.
+
+<strong>Verdict (Chapter 35): holds in a game, busts as a skill.</strong> Win the turnover battle and you usually win the game. But a great turnover year rarely repeats. Don't build next year's plan on this year's luck.
+
+## 4. The Bryce Young trade: "Win now"
+
+In 2023 Carolina traded D.J. Moore, the No. 9 and No. 61 picks, its 2024 first-rounder and a 2025 second-rounder to Chicago for the No. 1 pick, and took Bryce Young. Carolina went 2-15, so the 2024 pick it gave away was No. 1 overall, and Chicago took Caleb Williams. In 2025 the Panthers won the NFC South at 8-9 and lost a wild-card game to the Rams by three. This season they lead the division.
+
+<strong>Verdict (Chapter 8): busts, on price.</strong> The price of a trade isn't the picks; it's where those picks land. Young may still make it worth it. Both can be true for a while.
+
+## 5. The Hornets' lottery years: "Tanking works"
+
+Charlotte drafted LaMelo Ball third in 2020, Brandon Miller second in 2023 and Kon Knueppel fourth in 2025. The Hornets have missed the playoffs ten straight seasons, and have made three trips since 2004, none past the first round. Last season they went 44-38 and lost in the play-in.
+
+<strong>Verdict (Chapter 7): depends.</strong> A high pick is a lottery ticket, not a plan. What gets you out is what you build around it, and that part doesn't come with the pick.
+
+## The question underneath all five
+
+How do you know? The next time a saying settles a decision in a meeting, ask it.
+
+<em>Sources: NBA.com; NFL.com; Panthers.com; ESPN; Pro-Football-Reference; StatMuse; Davidson Athletics; The Charlotte Post. Figures checked December 2026.</em>
+
+<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+
+<em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Charlotte group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-15',
+    category: 'Analytics',
+    image: '/images/blog/facts/locker-room-logic-charlotte.webp',
+    readTime: '5 min',
+    slug: 'locker-room-logic-charlotte',
+  },
+  {
+    id: 'facts-locker-room-logic-tampa-bay',
+    title: "Locker Room Logic: The Tampa Bay File",
+    excerpt: "Six of Tampa Bay's favorite sports arguments, from the Blake Snell hook and the Rays' payroll to the borrowed ballpark, the 62-win Lightning, Tom Brady and the 2002 defense, tested against the evidence, with what each one means for running a business.",
+    content: `<em>Locker Room Logic city file: Tampa Bay. The book tests 62 sports sayings against the evidence; these are six of Tampa Bay's favorite arguments, and what the evidence says about each.</em>
+
+Every city has sports sayings. Tampa Bay has sports arguments, and a front office that wins them with spreadsheets. Here are six, each with the verdict from <em>Locker Room Logic: Sports Axioms and What They Mean for Your Business</em>.
+
+## 1. The Snell hook: "Statistics don't win games"
+
+In Game 6 of the 2020 World Series, Blake Snell had a 1-0 lead with one out in the sixth: 73 pitches, two hits, nine strikeouts. Kevin Cash took him out rather than let Mookie Betts and Corey Seager see him a third time. The Dodgers scored twice off the bullpen that inning, won 3-1 and took the Series. Cash said afterward that he thought the process was right.
+
+<strong>Verdict (Chapter 29): busts as "trust the gut."</strong> The third-time rule is sound on average. That night, the evidence in front of him said leave Snell in. The outcome doesn't grade the decision, and both readings are defensible.
+
+## 2. The payroll: "You can't buy a pennant"
+
+The Rays won the 2008 pennant with the 29th-highest Opening Day payroll of 30, about $43.7 million, and the 2020 pennant at 28th, about $28.2 million. In 2026 they won 98 games and reached the World Series again, while drawing the 29th-largest crowds in baseball.
+
+<strong>Verdict (Chapter 5): busts.</strong> Money buys wins on average; that's why the saying busts. Tampa Bay is why "on average" matters. A small budget spent well can beat a big one spent on habit, though the Rays are still looking for a title.
+
+## 3. The borrowed ballpark: "Home-field advantage"
+
+Hurricane Milton tore the roof off Tropicana Field in October 2024. The Rays played 2025 at the Yankees' spring-training park in Tampa and went 41-40 there, 36-45 on the road. Back at the Trop in 2026 they went 55-26 at home, a franchise record.
+
+<strong>Verdict (Chapter 3): holds, cause depends.</strong> Home field is real. What causes it is harder to say: the building, the travel, the crowd or a much better roster. Two seasons can't separate them.
+
+## 4. The 62-win Lightning: "The playoffs are a crapshoot"
+
+The 2018-19 Lightning won 62 games, tying the NHL record, and were swept in the first round by Columbus. The next two Lightning teams, with fewer points, won the Stanley Cup.
+
+<strong>Verdict (Chapter 13): holds in hockey.</strong> One series is close to a coin flip. Judge the process over many springs, not one.
+
+## 5. Brady: "Win now"
+
+The 2019 Bucs went 7-9. In 2020 they signed Tom Brady, who turned 43 that summer, for about $50 million over two years, and traded a fourth-round pick for Rob Gronkowski. They won Super Bowl LV 31-9 over Kansas City, the first Super Bowl played in a team's home stadium.
+
+<strong>Verdict (Chapter 8): busts, on price.</strong> Win-now moves usually fail because of what they give away. Tampa Bay gave away cap space and a fourth-rounder, not its draft. The price is always the risk.
+
+## 6. The 2002 defense: "Defense wins championships"
+
+The 2002 Bucs allowed the fewest points in the NFL and ranked 18th in scoring. In Super Bowl XXXVII they beat Oakland, the league's top offense, 48-21.
+
+<strong>Verdict (Chapter 1): busts, and Tampa Bay is the exception people cite.</strong> Every saying has a game that proves it. One Super Bowl is one data point. Ask for the record, not the highlight.
+
+## The question underneath all six
+
+How do you know? The next time a saying settles a decision in a meeting, ask it.
+
+<em>Sources: MLB.com; ESPN; USA Today; Baseball-Reference; Pro-Football-Reference; CBS Sports; NHL.com; Buccaneers.com. Figures checked December 2026.</em>
+
+<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+
+<em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Tampa Bay group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-15',
+    category: 'Analytics',
+    image: '/images/blog/facts/locker-room-logic-tampa-bay.webp',
+    readTime: '5 min',
+    slug: 'locker-room-logic-tampa-bay',
+  },
+  {
+    id: 'facts-locker-room-logic-miami',
+    title: "Locker Room Logic: The Miami File",
+    excerpt: "Six of Miami's favorite sports arguments, from Ray Allen's corner three and LeBron's four years to the two eighth seeds of 2023, the 1997 Marlins, the 1972 Dolphins and The U, tested against the evidence, with what each one means for running a business.",
+    content: `<em>Locker Room Logic city file: Miami. The book tests 62 sports sayings against the evidence; these are six of Miami's favorite arguments, and what the evidence says about each.</em>
+
+Every city has sports sayings. Miami has sports arguments, and a few trophies bought and sold. Here are six, each with the verdict from <em>Locker Room Logic: Sports Axioms and What They Mean for Your Business</em>.
+
+## 1. Ray Allen's corner three: "It ain't over till it's over"
+
+Late in Game 6 of the 2013 Finals, San Antonio led by three and was one win from the title. Ushers brought out the yellow rope for the celebration. Ray Allen's corner three with 5.2 seconds left tied it at 95, the Heat won 103-100 in overtime, and they won Game 7.
+
+<strong>Verdict (Chapter 27): depends.</strong> A late lead is a big edge, and it usually holds. That's why the rope came out. Usually isn't always. Count the lead; don't spend it.
+
+## 2. LeBron's four years: "You can't win without a superstar"
+
+The 2009-10 Heat went 47-35 and lost in the first round. LeBron James arrived in 2010 promising "not one, not two, not three" titles, and up through seven. Miami reached four straight Finals and won two. The season after he left, the Heat went 37-45 and missed the playoffs.
+
+<strong>Verdict (Chapter 4): holds in basketball.</strong> One player is one of five on the floor, and the best one can swing a season. Price the star, and the promise, separately.
+
+## 3. Two eighth seeds: "The playoffs are a crapshoot"
+
+In the spring of 2023 both of Miami's winter teams got into the playoffs as eighth seeds and reached their finals. The Heat, in through the play-in, beat the top-seeded Bucks and lost the Finals to Denver. The Panthers came back from 3-1 down on a Boston team with a record 135 points, then lost the Stanley Cup Final to Vegas. They won the next two Cups, and in 2026 missed the playoffs.
+
+<strong>Verdict (Chapter 13): holds in hockey, busts in basketball.</strong> Hockey's playoffs are close to a coin flip. Basketball mostly crowns the best team. Know which game you're in.
+
+## 4. The 1997 Marlins: "You can't buy a pennant"
+
+Before the 1997 season the Marlins signed about $89 million in free-agent contracts. They won the World Series as a wild card, over Cleveland in seven, in only their fifth season. Then they traded most of the roster away, and in 1998 went 54-108, the worst record in baseball.
+
+<strong>Verdict (Chapter 5): busts.</strong> Money buys wins, and sometimes a title. The harder question is what the plan is for year two.
+
+## 5. The 1972 Dolphins: "Defense wins championships"
+
+The No-Name Defense gets the credit for the only perfect season through a Super Bowl. The 1972 Dolphins allowed the fewest points in the NFL, 171. They also scored the most, 385.
+
+<strong>Verdict (Chapter 1): busts.</strong> Defense gets the nickname because it makes the better story. The scoreboard counts both sides. Ask which half of the business actually earned the result.
+
+## 6. The U: "Home-field advantage"
+
+The Hurricanes have five national titles. In the 2025 season they entered the College Football Playoff as the No. 10 seed and reached the final, played in their own stadium. Undefeated Indiana won it 27-21.
+
+<strong>Verdict (Chapter 3): holds, cause depends.</strong> Home teams do win more often, by a few points. An unbeaten opponent is worth more than a few points. Home field is a tailwind, not a game plan.
+
+## The question underneath all six
+
+How do you know? The next time a saying settles a decision in a meeting, ask it.
+
+<em>Sources: Sports Illustrated; AP; ESPN; NBA.com; NHL.com; Basketball-Reference; Baseball-Reference; Pro-Football-Reference. Figures checked December 2026.</em>
+
+<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+
+<em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Miami group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-15',
+    category: 'Analytics',
+    image: '/images/blog/facts/locker-room-logic-miami.webp',
+    readTime: '5 min',
+    slug: 'locker-room-logic-miami',
+  },
+  {
+    id: 'facts-locker-room-logic-phoenix',
+    title: "Locker Room Logic: The Phoenix File",
+    excerpt: "Five of Phoenix's favorite sports arguments, from Seven Seconds or Less and the Durant-Beal Big Three to the 2021 Finals, the Diamondbacks and Kyler Murray's contract, tested against the evidence, with what each one means for running a business.",
+    content: `<em>Locker Room Logic city file: Phoenix. The book tests 62 sports sayings against the evidence; these are five of Phoenix's favorite arguments, and what the evidence says about each.</em>
+
+Every city has sports sayings. Phoenix has sports arguments, and a few expensive lessons. Here are five, each with the verdict from <em>Locker Room Logic: Sports Axioms and What They Mean for Your Business</em>.
+
+## 1. Seven Seconds or Less: "Shoot the three"
+
+Mike D'Antoni's fast-shooting Suns won Steve Nash two MVP awards, in 2005 and 2006, and never reached the Finals. In 2007, after Robert Horry hip-checked Nash into the scorer's table, two Suns were suspended for leaving the bench, and San Antonio won the series and the title. The league later came around to playing much the way those Suns did.
+
+<strong>Verdict (Chapter 17): depends.</strong> Being early isn't being wrong, but it rarely gets paid.
+
+## 2. The Big Three: "Win now"
+
+In 2023 the Suns traded two starters, four unprotected first-round picks and a swap for Kevin Durant, then added Bradley Beal. They were swept in the first round in 2024, went 36-46 with the league's largest payroll in 2025, and traded Durant that summer. The next season, with a first-year coach, they won 45 games against a preseason line of 31.5.
+
+<strong>Verdict (Chapter 8): busts, on price.</strong> Teams pay far too much for the future they give away. Expensive isn't the same as good.
+
+## 3. The 2021 Finals: "It ain't over till it's over"
+
+The Suns led Milwaukee 2-0 in the 2021 Finals and lost in six, with Giannis Antetokounmpo scoring 50 in the clincher.
+
+<strong>Verdict (Chapter 27): depends.</strong> A two-game lead is a big edge, not a finished deal. Count the lead; don't spend it.
+
+## 4. The Diamondbacks: "The playoffs are a crapshoot"
+
+Arizona won the 2001 World Series over the Yankees in seven, in only its fourth season. In 2023 an 84-win wild-card team won the pennant. In 2024 an 89-win team missed the playoffs.
+
+<strong>Verdict (Chapter 13): holds in baseball.</strong> In October, getting in matters more than how you got in.
+
+## 5. Kyler Murray: "You can't win without a superstar"
+
+The Cardinals gave their No. 1 pick a five-year, $230.5 million extension in 2022. He went 38-48-1 as their starter with no playoff wins, and they released him in March 2026, carrying about $55 million in dead money.
+
+<strong>Verdict (Chapter 4): holds in basketball, depends everywhere else.</strong> In football one player is one of 22 starters. A star contract is a bet on the roster around him.
+
+## The question underneath all five
+
+How do you know? The next time a saying settles a decision in a meeting, ask it.
+
+<em>Sources: ESPN; NBA.com; CBS Sports; Sports Illustrated; MLB.com; Baseball-Reference; NFL.com; NBC Sports. Figures checked December 2026.</em>
+
+<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+
+<em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Phoenix group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-15',
+    category: 'Analytics',
+    image: '/images/blog/facts/locker-room-logic-phoenix.webp',
+    readTime: '5 min',
+    slug: 'locker-room-logic-phoenix',
+  },
+  {
+    id: 'facts-locker-room-logic-minneapolis',
+    title: "Locker Room Logic: The Minneapolis File",
+    excerpt: "Five of Minnesota's favorite sports arguments, from Gary Anderson's perfect season and the 13-4 Vikings to the Herschel Walker trade, the Metrodome Octobers and the Twins' 18 straight playoff losses, tested against the evidence, with what each one means for running a business.",
+    content: `<em>Locker Room Logic city file: Minneapolis. The book tests 62 sports sayings against the evidence; these are five of Minnesota's favorite arguments, and what the evidence says about each.</em>
+
+Every city has sports sayings. Minnesota has sports arguments, and a long memory. Here are five, each with the verdict from <em>Locker Room Logic: Sports Axioms and What They Mean for Your Business</em>.
+
+## 1. Gary Anderson: "The hot hand"
+
+In 1998 Gary Anderson made all 35 of his field goals and all 59 extra points, the first perfect season on both. The 15-1 Vikings scored a record 556 points. In the NFC title game, with about two minutes left, he missed for the first time all year, and Atlanta won 30-27 in overtime.
+
+<strong>Verdict (Chapter 30): holds, but small.</strong> A perfect streak doesn't make a 100 percent kicker. Plan for the long-run rate, not the run you're on.
+
+## 2. The 2022 Vikings: "Run differential beats the win-loss record"
+
+The 2022 Vikings went 13-4 and won all 11 of their one-score games, an NFL record. They were also outscored for the season, by three points. They lost their first playoff game at home to the Giants, 31-24.
+
+<strong>Verdict (Chapter 37): holds, modestly.</strong> Close games are mostly coin flips. Points scored and allowed told the truth the record didn't. Read your margins, not just your wins.
+
+## 3. The Herschel Walker trade: "Win now"
+
+In 1989 the Vikings sent Dallas five players and a stack of draft picks for Herschel Walker. Dallas used the picks to build three Super Bowl winners in four years. In 2022 the Timberwolves gave Utah four first-round picks and five players for Rudy Gobert, and reached two conference finals without making the Finals.
+
+<strong>Verdict (Chapter 8): busts, on price.</strong> Teams pay far too much for the future they give away. The price is the question, not the player.
+
+## 4. The Metrodome: "Home-field advantage"
+
+The Twins won the 1987 and 1991 World Series and won all eight of their home games across the two Series. In both, the home team won every game.
+
+<strong>Verdict (Chapter 3): holds. The cause depends.</strong> The noise and the roof were real. So was the luck of eight games. A real advantage and a small sample can look exactly alike.
+
+## 5. Eighteen straight: "The playoffs are a crapshoot"
+
+From 2004 to 2023 the Twins lost 18 straight playoff games, 13 of them to the Yankees, a record in the four major leagues. The streak ended in 2023 against Toronto.
+
+<strong>Verdict (Chapter 13): holds in baseball, mostly.</strong> If every game were a coin flip, 18 straight losses would happen about once in 260,000 tries. A short series is close to a coin flip, not exactly one.
+
+## The question underneath all five
+
+How do you know? The next time a saying settles a decision in a meeting, ask it.
+
+<em>Sources: CBS News; Star Tribune; Vikings.com; Sports Illustrated; ESPN; NFL.com; NBA.com; Baseball-Reference; MLB.com. Figures checked December 2026.</em>
+
+<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+
+<em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Twin Cities group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-15',
+    category: 'Analytics',
+    image: '/images/blog/facts/locker-room-logic-minneapolis.webp',
+    readTime: '5 min',
+    slug: 'locker-room-logic-minneapolis',
+  },
+  {
+    id: 'facts-locker-room-logic-seattle',
+    title: "Locker Room Logic: The Seattle File",
+    excerpt: "Five of Seattle's favorite sports arguments, from the pass at the 1-yard line and the Legion of Boom to Super Bowl LX, the 116-win Mariners and the Huskies, tested against the evidence, with what each one means for running a business.",
+    content: `<em>Locker Room Logic city file: Seattle. The book tests 62 sports sayings against the evidence; these are five of Seattle's favorite arguments, and what the evidence says about each.</em>
+
+Every city has sports sayings. Seattle has one play it still argues about. Here are five arguments, each with the verdict from <em>Locker Room Logic: Sports Axioms and What They Mean for Your Business</em>.
+
+## 1. The pass from the 1: "Statistics don't win games"
+
+In Super Bowl XLIX the Seahawks trailed New England 28-24 with 26 seconds left, second and goal from the 1. They passed, and Malcolm Butler intercepted. Everyone's gut said hand it to Marshawn Lynch. The numbers were less sure: over the prior ten seasons, 270 second-down passes from the 1 produced 129 touchdowns and 5 interceptions, and Lynch had scored on 1 of 5 carries from the 1 that season.
+
+<strong>Verdict (Chapter 29): busts, as "trust the gut over the numbers."</strong> The call was defensible and the outcome was terrible. Judge a decision by what was known when it was made.
+
+## 2. The Legion of Boom: "Defense wins championships"
+
+The 2013 Seahawks led the NFL in points allowed, yards allowed and takeaways, the first team to lead all three since the 1985 Bears. In Super Bowl XLVIII they beat Denver, which had scored a record 606 points, 43-8.
+
+<strong>Verdict (Chapter 1): busts.</strong> Seattle is the game everyone cites. Across all champions, offense and defense carry about the same weight.
+
+## 3. Super Bowl LX: "Turnovers decide games"
+
+The 2025 Seahawks went 14-3 and won Super Bowl LX, 29-13 over New England, without a single turnover in the playoffs, a first for a Super Bowl champion.
+
+<strong>Verdict (Chapter 35): holds within a game, busts as a skill.</strong> Win the turnover battle and you usually win the game. Last season's turnover margin says little about this one, so don't budget next year on this year's luck.
+
+## 4. The Mariners: "The playoffs are a crapshoot"
+
+The 2001 Mariners won 116 games, tying the record, and lost the ALCS to the Yankees, 4-1. Then came 21 seasons without a playoff game. In 2025 they lost Game 7 of the ALCS to Toronto, 4-3. They remain the only current franchise never to play in a World Series.
+
+<strong>Verdict (Chapter 13): holds in baseball.</strong> The best regular season in a century still had to survive short series. Build for many Octobers, not one.
+
+## 5. The Huskies: coach or quarterback?
+
+Washington went 14-1 in 2023 and lost the national title game to Michigan. Then coach Kalen DeBoer left for Alabama and quarterback Michael Penix Jr. went eighth in the NFL draft. The next season the Huskies went 6-7.
+
+<strong>Verdict (Chapter 6): holds, mostly.</strong> Talent decides most of the result, but the coach's share is real. When talent and leadership walk out the same door, you can't tell which one you lost.
+
+## The question underneath all five
+
+How do you know? The next time a saying settles a decision in a meeting, ask it.
+
+<em>Sources: ESPN Stats &amp; Info; NFL.com; Seahawks.com; MLB.com; CBS Sports; NCAA.com; NBC. Figures checked December 2026.</em>
+
+<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+
+<em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Seattle group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-15',
+    category: 'Analytics',
+    image: '/images/blog/facts/locker-room-logic-seattle.webp',
+    readTime: '5 min',
+    slug: 'locker-room-logic-seattle',
+  },
+  {
+    id: 'facts-locker-room-logic-atlanta',
+    title: "Locker Room Logic: The Atlanta File",
+    excerpt: "Five of Atlanta's favorite sports arguments, from 28-3 and the Braves' Octobers to the Luka-Trae swap, Georgia's recruiting and Georgia Tech's triple option, tested against the evidence, with what each one means for running a business.",
+    content: `<em>Locker Room Logic city file: Atlanta. The book tests 62 sports sayings against the evidence; these are five of Atlanta's favorite arguments, and what the evidence says about each.</em>
+
+The book started in Atlanta, in a Georgia Tech graduate course called Machine Learning for Trading, when a question about stock returns sent me back to a book I'd read decades earlier. Atlanta also has a number nobody says out loud. Here are five arguments, each with the verdict from <em>Locker Room Logic: Sports Axioms and What They Mean for Your Business</em>.
+
+## 1. 28-3: "It ain't over till it's over"
+
+The Falcons led New England 28-3 in the third quarter of Super Bowl LI, about a 99.7 percent win probability by ESPN's model. Up 28-20 with under four minutes left, at the Patriots' 23, they called a pass. A sack and a holding penalty pushed them out of field-goal range, and they punted. New England won 34-28 in the first Super Bowl overtime.
+
+<strong>Verdict (Chapter 27): depends.</strong> Comebacks happen at about the rate the scoreboard says. The useful question isn't whether it's over. It's which decision near the end would have closed it.
+
+## 2. The Braves: "The playoffs are a crapshoot"
+
+The Braves won 14 straight division titles from 1991 to 2005 and one World Series. In 2021 they won it all with 88 wins, the fewest of any playoff team. The 101-win team of 2022 and the 104-win team of 2023 lost in the division series.
+
+<strong>Verdict (Chapter 13): holds in baseball.</strong> Getting there every year is the skill. October is close to a coin flip.
+
+## 3. Luka for Trae: "Draft the best player available"
+
+In 2018 the Hawks drafted Luka Doncic third and traded him to Dallas for Trae Young, the fifth pick, and a protected 2019 first. Dallas traded Doncic to the Lakers in February 2025. Atlanta traded Young to Washington in January 2026.
+
+<strong>Verdict (Chapter 51): depends, and mostly untested.</strong> Draft night gets judged forever. What a team does with the pick afterward usually matters more.
+
+## 4. Georgia: "It's the Jimmys and Joes, not the X's and O's"
+
+Under Kirby Smart, Georgia signed the No. 1 recruiting class four times and won national titles in 2021 and 2022, its first since 1980. The 65-7 win over TCU was the biggest title-game margin of the BCS and playoff era.
+
+<strong>Verdict (Chapter 6): holds, mostly.</strong> Talent decides most of the result.
+
+## 5. Georgia Tech: when the X's and O's mattered
+
+Paul Johnson went 82-59 in 11 seasons with the triple option. His successor dropped it and went 10-28. A school that can't outrecruit its rivals can outscheme them, and the option was Tech's way of doing it.
+
+<strong>The lesson (Chapter 6):</strong> the coach's share is bigger than the saying allows, and it can be measured. Take away the system, and you have to win on talent alone.
+
+## The question underneath all five
+
+How do you know? The next time a saying settles a decision in a meeting, ask it.
+
+<em>Sources: ESPN; NFL.com; MLB.com; CBS Sports; NBA.com; AJC; NPR; KSAT. Figures checked December 2026.</em>
+
+<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+
+<em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Atlanta group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-15',
+    category: 'Analytics',
+    image: '/images/blog/facts/locker-room-logic-atlanta.webp',
+    readTime: '5 min',
+    slug: 'locker-room-logic-atlanta',
+  },
+  {
+    id: 'facts-locker-room-logic-denver',
+    title: "Locker Room Logic: The Denver File",
+    excerpt: "Five of Denver's favorite sports arguments, from Coors Field and the 41st pick to the homegrown Avalanche, the 2015 Broncos and Coach Prime's transfer portal, tested against the evidence, with what each one means for running a business.",
+    content: `<em>Locker Room Logic city file: Denver. The book tests 62 sports sayings against the evidence; these are five of Denver's favorite arguments, and what the evidence says about each.</em>
+
+Every city has sports sayings. Denver has a mile of altitude to argue about. Here are five arguments, each with the verdict from <em>Locker Room Logic: Sports Axioms and What They Mean for Your Business</em>.
+
+## 1. Coors Field: "Home-field advantage"
+
+Through about 2021 the Rockies won .545 at home and .396 on the road, the biggest home-road gap in the majors. In 2026, a 104-loss season, they went 18-63 on the road and about .500 at home.
+
+<strong>Verdict (Chapter 3): holds. The cause depends.</strong> Most home-field advantage is hard to explain. Denver's isn't: the ball carries and visitors aren't used to it. A cause you can name is an advantage you can plan around.
+
+## 2. Nikola Jokic: "Draft the best player available"
+
+The Nuggets took Jokic 41st in 2014, while ESPN was showing a Taco Bell ad. He has won three MVP awards and led Denver to its first title in 2023, as the unanimous Finals MVP.
+
+<strong>Verdict (Chapter 51): depends, and mostly untested.</strong> Forty picks went before him. Talent evaluation is noisier than anyone admits, and that cuts both ways when you're hiring.
+
+## 3. The Avalanche: "Homegrown beats free agents"
+
+Colorado drafted Nathan MacKinnon first overall in 2013 and Cale Makar fourth in 2017. The 2022 Stanley Cup team, the franchise's third, was built around players it drafted.
+
+<strong>Verdict (Chapter 54): depends, on how much of the job is local knowledge.</strong> Outside hires cost more and do worse at first, and the gap closes in about two years.
+
+## 4. The 2015 Broncos: "Defense wins championships"
+
+The 2015 Broncos led the league in yards allowed and ranked 19th in points scored. Peyton Manning threw 9 touchdowns and 17 interceptions. They won Super Bowl 50, 24-10.
+
+<strong>Verdict (Chapter 1): busts.</strong> One great example is how a saying survives. Across all champions, offense and defense carry about the same weight.
+
+## 5. Coach Prime: hiring talent versus building it
+
+Colorado went 1-11 the year before Deion Sanders arrived. He rebuilt the roster with 50-plus transfers. The Buffaloes went 4-8, then 9-4 with Travis Hunter's Heisman, then 3-9 and 5-7.
+
+<strong>Verdict (Chapter 54): depends.</strong> Buying talent got Colorado to nine wins fast. It didn't build a pipeline behind the stars. Hiring fixes this year; development fixes the next five.
+
+## The question underneath all five
+
+How do you know? The next time a saying settles a decision in a meeting, ask it.
+
+<em>Sources: FanGraphs; Baseball-Reference; Denver7; NBA.com; NHL.com; Denver Broncos; NFL.com; StatMuse; CU Athletics. Figures checked December 2026.</em>
+
+<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+
+<em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Denver group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-15',
+    category: 'Analytics',
+    image: '/images/blog/facts/locker-room-logic-denver.webp',
+    readTime: '5 min',
+    slug: 'locker-room-logic-denver',
+  },
+  {
+    id: 'facts-locker-room-logic-dallas',
+    title: "Locker Room Logic: The Dallas File",
+    excerpt: "Five of Dallas's favorite sports arguments, from the Luka Doncic trade and the Cowboys' 30-year wait to the Rangers' payroll, the Stars' playoffs and SMU, tested against the evidence, with what each one means for running a business.",
+    content: `<em>Locker Room Logic city file: Dallas. The book tests 62 sports sayings against the evidence; these are five of Dallas's favorite arguments, and what the evidence says about each.</em>
+
+Every city has sports sayings. Dallas has one it bet a franchise on. Here are five arguments, each with the verdict from <em>Locker Room Logic: Sports Axioms and What They Mean for Your Business</em>.
+
+## 1. The Luka trade: "Defense wins championships"
+
+On February 2, 2025, the Mavericks traded Luka Doncic to the Lakers for Anthony Davis. The general manager's stated reason: "defense wins championships." He was fired on November 11, 2025, with the team 3-8. In between, Dallas won the draft lottery from 1.8 percent odds and took Cooper Flagg, the 2025-26 Rookie of the Year.
+
+<strong>Verdict (Chapter 1): busts.</strong> Offense and defense carry about the same weight in winning titles. A saying is a fine reminder. It's a poor reason to trade a 25-year-old superstar.
+
+## 2. The Cowboys: "Firing the coach helps"
+
+The Cowboys last reached the NFC title game in the 1995 season, when they won Super Bowl XXX. Since then they are 5-13 in the playoffs, with every win in the wild-card round. The owner has also been the general manager since 1989.
+
+<strong>Verdict (Chapter 34): mostly busts.</strong> Teams that fire the coach improve about as much as similar teams that don't. When the coaches keep changing and the results don't, look at the job that never changes.
+
+## 3. The Rangers: "You can't buy a pennant"
+
+In late 2021 the Rangers signed Corey Seager for $325 million and Marcus Semien for $175 million. In 2023 they won the franchise's first World Series, 4-1 over Arizona. Then they missed the playoffs three straight years.
+
+<strong>Verdict (Chapter 5): busts.</strong> In baseball, money buys less than people assume, but it still buys something. It bought a title. It didn't buy the next three Octobers.
+
+## 4. The Stars: "The playoffs are a crapshoot"
+
+The Stars lost three straight conference finals, 2023 to 2025, the first team since 1982 realignment to do it. In 2026 they had 112 points and the West's No. 2 seed, and lost in the first round to Minnesota.
+
+<strong>Verdict (Chapter 13): holds in hockey.</strong> Getting there every year is the skill. Winning once you're there is closer to a coin flip.
+
+## 5. SMU: when paying players became legal
+
+In 1987 the NCAA gave SMU football the death penalty for paying players, the only one ever. In 2024 SMU joined the ACC, went 8-0 in conference play and made the playoff, in an era when schools can pay players openly. In 2026 it went 7-5.
+
+<strong>Verdict (Chapter 5): busts.</strong> Money can buy a playoff trip. When the rules let everyone spend, money stops being an edge.
+
+## The question underneath all five
+
+How do you know? The next time a saying settles a decision in a meeting, ask it.
+
+<em>Sources: NBA.com; ESPN; Dallas Morning News; CBS Sports; MLB.com; NHL.com; History.com; SMU Athletics. Figures checked December 2026.</em>
+
+<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+
+<em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Dallas group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-15',
+    category: 'Analytics',
+    image: '/images/blog/facts/locker-room-logic-dallas.webp',
+    readTime: '5 min',
+    slug: 'locker-room-logic-dallas',
+  },
+  {
+    id: 'facts-locker-room-logic-houston',
+    title: "Locker Room Logic: The Houston File",
+    excerpt: "Five of Houston's favorite sports arguments, from the Astros' planned rebuild and the Rockets' threes to the 1995 sixth seed and Texas A&M's $77 million firing, tested against the evidence, with what each one means for running a business.",
+    content: `<em>Locker Room Logic city file: Houston. The book tests 62 sports sayings against the evidence; these are five of Houston's favorite arguments, and what the evidence says about each.</em>
+
+Every city has sports sayings. Houston has sports arguments, and two of the book's were practically invented here: the planned rebuild and the three-point offense. Here are five, each with the verdict from <em>Locker Room Logic: Sports Axioms and What They Mean for Your Business</em>.
+
+## 1. The Astros: "Tanking works"
+
+The Astros lost 106, 107 and 111 games from 2011 to 2013. In June 2014 Sports Illustrated put them on its cover as the 2017 World Series champions, and in 2017 they won it, 4-3 over the Dodgers. The title came with an asterisk: in January 2020 MLB found the 2017 team had used a camera and a trash can to steal signs.
+
+<strong>Verdict (Chapter 7): depends.</strong> A planned loss buys options. What you do with them still counts.
+
+## 2. The Rockets: "Shoot the three"
+
+The 2018-19 Rockets attempted 3,721 threes, a record at the time. A season earlier, in Game 7 of the 2018 Western Conference finals, they missed 27 straight and went 7 for 44. They led Golden State by 11 at the half and lost 101-92.
+
+<strong>Verdict (Chapter 17): depends.</strong> Over a season the three is a good shot. In one game it carries much more variance. The strategy can be right and still lose the night that matters.
+
+## 3. Hakeem's sixth seed: "The playoffs are a crapshoot"
+
+The 1995 Rockets went 47-35, finished sixth in the West and won the title, the lowest seed ever to do it. They swept Orlando in the Finals, and Hakeem Olajuwon was Finals MVP for the second straight year.
+
+<strong>Verdict (Chapter 13): busts in basketball.</strong> The NBA playoffs mostly crown the best team. A defending champion with a superstar at his peak was arguably never a sixth-best team.
+
+## 4. The Astros' Octobers: one October is not a verdict
+
+The Astros won four pennants in six years. The 107-win team of 2019 lost the World Series; the 101-win team of 2017 won it. In 2026 they won their division at 81-81 and were swept in the Wild Card round.
+
+<strong>Verdict (Chapter 13): holds in baseball.</strong> Over many Octobers the better team wins more often. Any one October is close to a coin flip.
+
+## 5. Texas A&M: "Firing the coach helps"
+
+Texas A&M fired Jimbo Fisher in November 2023 and owed him about $77 million, the largest buyout in college football history. Mike Elko went 8-5, then 11-2 with the school's first playoff berth, then 4-8 in 2026.
+
+<strong>Verdict (Chapter 34): mostly busts.</strong> Teams that fire the coach improve about as much as similar teams that don't. One good season after a firing doesn't prove the firing worked.
+
+## The question underneath all five
+
+How do you know? The next time a saying settles a decision in a meeting, ask it.
+
+<em>Sources: Baseball-Reference; Sports Illustrated; MLB; The Ringer; ESPN; Basketball-Reference; USA Today; KBTX. Figures checked December 2026.</em>
+
+<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+
+<em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Houston group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-15',
+    category: 'Analytics',
+    image: '/images/blog/facts/locker-room-logic-houston.webp',
+    readTime: '5 min',
+    slug: 'locker-room-logic-houston',
+  },
+  {
+    id: 'facts-locker-room-logic-detroit',
+    title: "Locker Room Logic: The Detroit File",
+    excerpt: "Five of Detroit's favorite sports arguments, from Dan Campbell's fourth downs and the 2023 NFC title game to the 2004 Pistons and the Red Wings, tested against the evidence, with what each one means for running a business.",
+    content: `<em>Locker Room Logic city file: Detroit. The book tests 62 sports sayings against the evidence; these are five of Detroit's favorite arguments, and what the evidence says about each.</em>
+
+Every city has sports sayings. Detroit has sports arguments, and one of them sits right in the middle of the book: going for it on fourth down. Here are five, each with the verdict from <em>Locker Room Logic: Sports Axioms and What They Mean for Your Business</em>.
+
+## 1. Dan Campbell's Lions: "Go for it on fourth down"
+
+In 2023 the Lions went for it on 34 percent of their fourth downs, the highest rate of any NFL team this century, and Campbell's teams attempted 151 fourth downs over four seasons, a record for a four-year span.
+
+<strong>Verdict (Chapter 16): holds, but the edge is smaller than first claimed.</strong> Teams kicked far too often, and the math said so. But bold isn't the same as right: the skill is going for it in the right spots.
+
+## 2. The 2023 NFC Championship: judge the decision, not the outcome
+
+On January 28, 2024, the Lions led San Francisco 24-7 at halftime, one game from the Super Bowl. Twice in the second half they passed up field goals to go for it on fourth down, and both tries failed. The 49ers won 34-31. Campbell said he didn't regret either call.
+
+<strong>The lesson:</strong> whether those were bad decisions or bad outcomes depends on the odds at the moment of each call, not on what happened next. Judging a decision by what was known when it was made is the hardest habit in business, too.
+
+## 3. From 0-16 to the No. 1 seed: "The playoffs are a crapshoot"
+
+The 2008 Lions went 0-16. The 2024 Lions went 15-2, earned the No. 1 seed, and lost their first playoff game at home to the No. 6 seed, Washington, 45-31. The next season they went 9-8 and missed the playoffs.
+
+<strong>The lesson (Chapter 13):</strong> a 17-game season says more than a one-game playoff. Judge the team, and the strategy, on the season.
+
+## 4. The 2004 Pistons: "You can't win without a superstar"
+
+The 2004 Pistons beat a Lakers team with Shaquille O'Neal and Kobe Bryant, 4-1, with Chauncey Billups as Finals MVP. Twenty years later the Pistons lost 28 straight games, a single-season NBA record, and two years after that they won 60 and finished first in the East.
+
+<strong>Verdict (Chapter 4): holds in basketball, depends everywhere else.</strong> The 2004 Pistons are the famous exception, and the book uses them. Exceptions are real; they just don't make the rule.
+
+## 5. The Red Wings: "Homegrown beats free agents"
+
+Detroit drafted Steve Yzerman fourth overall in 1983 and Nicklas Lidström 53rd in 1989, and won four Stanley Cups between 1997 and 2008 on the way to 25 straight playoff seasons. Since 2016 they have missed ten years in a row.
+
+<strong>Verdict (Chapter 54): depends, on how much of the job is local knowledge.</strong> A homegrown core can carry a franchise for a generation. It can also age out together. Plan the second generation while the first is still winning.
+
+## The question underneath all five
+
+How do you know? The next time a saying settles a decision in a meeting, ask it.
+
+<em>Sources: ESPN; StatMuse; AP; CBS News Detroit; NFL.com; NBA.com; NPR; WDET. Figures checked December 2026.</em>
+
+<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+
+<em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Detroit group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-15',
+    category: 'Analytics',
+    image: '/images/blog/facts/locker-room-logic-detroit.webp',
+    readTime: '5 min',
+    slug: 'locker-room-logic-detroit',
+  },
+  {
+    id: 'facts-locker-room-logic-boston',
+    title: "Locker Room Logic: The Boston File",
+    excerpt: "Six of Boston's favorite sports arguments, from Belichick's fourth and 2 and Pedro at 115 pitches to the 2004 comeback and the Celtics' threes, tested against the evidence, with what each one means for running a business.",
+    content: `<em>Locker Room Logic city file: Boston. The book tests 62 sports sayings against the evidence; these are six of Boston's favorite arguments, and what the evidence says about each.</em>
+
+I moved to Massachusetts in 1987, a few months after my Mets beat the Red Sox in the World Series. In time I became a Red Sox and Patriots fan, except in the two Super Bowls against the Giants. In 2011 I called sports radio to predict that the Bruins would win the Stanley Cup. My evidence: my son's bar mitzvah was that year, and the Red Sox had won the World Series in 2004, the year of my daughter's bat mitzvah. The producer ended the call. The Bruins won the Cup that June anyway, which proves nothing. Here are six Boston arguments, each with the verdict from <em>Locker Room Logic: Sports Axioms and What They Mean for Your Business</em>.
+
+## 1. Fourth and 2: "Go for it on fourth down"
+
+November 15, 2009, at Indianapolis. The Patriots led 34-28 with 2:08 left and faced fourth and 2 at their own 28. Bill Belichick went for it, the pass came up a yard short, and the Colts won 35-34. Brian Burke put the Patriots' chance of winning at about 79 percent if they went for it and 70 percent if they punted.
+
+<strong>Verdict (Chapter 16): holds, but the edge is smaller than first claimed.</strong> The cost of the safe choice never shows up on a statement. Write down your punts.
+
+## 2. Pedro at 115 pitches: "Statistics don't win games"
+
+Game 7 of the 2003 ALCS, Red Sox up 5-2 in the eighth. That season hitters had batted .231 against Pedro Martínez on his pitches 91 through 105 and .370 on 106 through 120, a small sample of 27 at-bats. Grady Little left him in, and the Yankees tied it.
+
+<strong>Verdict (Chapter 29): busts, as "trust the gut over the numbers."</strong> When judgment and a simple formula predict the same thing, the formula usually ties or wins.
+
+## 3. Down 0-3: "It ain't over till it's over"
+
+In 2004 the Red Sox trailed the Yankees three games to none and were three outs from elimination in Game 4 when Dave Roberts stole second. They won four straight and then the World Series. Of the 25 teams that had fallen behind 0-3 before them, none had even forced a Game 7. And in 2026 the Celtics led the 76ers three games to one in the first round, and lost in seven.
+
+<strong>Verdict (Chapter 27): depends.</strong> Comebacks happen at about the rate the scoreboard says they will. Rare isn't never, in either direction.
+
+## 4. The Celtics' threes: "Shoot the three"
+
+In 2024-25 the Celtics took 48.2 threes a game, the most in NBA history, and won 61 games. In Game 1 against the Knicks they took 60 and missed 45, a playoff record, and lost in overtime after leading by 20.
+
+<strong>Verdict (Chapter 17): depends.</strong> Over a season the three is a good shot. In one game it's far more volatile, and a favorite should want fewer coin flips, not more.
+
+## 5. The Nets trade: "Win now"
+
+In 2013 the Nets sent Boston three first-round picks and a swap for Paul Pierce, Kevin Garnett and Jason Terry. The picks became Jaylen Brown and, after a trade, Jayson Tatum, and the Celtics won their 18th title in 2024.
+
+<strong>Verdict (Chapter 8): busts, on price.</strong> Boston was the seller of the sure thing, and that is usually the side that wins.
+
+## 6. Brady or Belichick: "You can't win without a superstar"
+
+With Tom Brady starting, Belichick's Patriots went 219-64 and won six Super Bowls. With anyone else at quarterback, counting Cleveland, Belichick went 83-101.
+
+<strong>Verdict (Chapter 4): holds in basketball, depends everywhere else.</strong> Whether a business needs a star depends on whether the work runs through one person, and how much of the star's record belonged to the place they came from.
+
+## The question underneath all six
+
+How do you know? The next time a saying settles a decision in a meeting, ask it.
+
+<em>Sources: the book's chapters (Advanced NFL Stats; Baseball Prospectus; NBA and ESPN tracking); SABR; MLB.com; Sports Illustrated. Figures checked December 2026.</em>
+
+<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+
+<em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Boston group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-15',
+    category: 'Analytics',
+    image: '/images/blog/facts/locker-room-logic-boston.webp',
+    readTime: '6 min',
+    slug: 'locker-room-logic-boston',
+  },
+  {
+    id: 'facts-locker-room-logic-los-angeles',
+    title: "Locker Room Logic: The Los Angeles File",
+    excerpt: "Six of Los Angeles' favorite sports arguments, from Koufax and Drysdale to the Dodgers' Octobers, Ohtani's contract and the Rams' trades, tested against the evidence, with what each one means for running a business.",
+    content: `<em>Locker Room Logic city file: Los Angeles. The book tests 62 sports sayings against the evidence; these are six of Los Angeles' favorite arguments, and what the evidence says about each.</em>
+
+I grew up in Queens a Dodger fan, because of Sandy Koufax. I watched Koufax pitch at Shea from the comfort of home. I saw Don Drysdale pitch there in person on June 22, 1968, two weeks after he set the record of 58⅔ scoreless innings. And on September 14, 2014, I saw Clayton Kershaw win his 19th game in San Francisco, on his way to a 21-3 season, the Cy Young Award and the MVP. Here are six Los Angeles arguments, each with the verdict from <em>Locker Room Logic: Sports Axioms and What They Mean for Your Business</em>.
+
+## 1. "Good pitching beats good hitting"
+
+Koufax won five straight ERA titles, from 1962 to 1966, and three Cy Young Awards. Drysdale's 58⅔ scoreless innings ran from May 14 to June 8, 1968.
+
+<strong>Verdict (Chapter 12): busts, as "pitching wins the matchup."</strong> When a pitching team meets a hitting team in October, it's close to a coin flip. The joke version, "and vice versa," is the accurate one.
+
+## 2. The Dodgers' Octobers: "The playoffs are a crapshoot"
+
+From 2017 to 2026 the Dodgers won five pennants and three titles. But the 2022 team won 111 games and lost in the first round, and the 2025 team won 93 and the World Series, in an 11-inning Game 7.
+
+<strong>Verdict (Chapter 13): holds in baseball.</strong> A short series between good teams is close to a coin flip. Judge a strategy over many seasons, not one October.
+
+## 3. Ohtani's contract: "You can't buy a pennant"
+
+Shohei Ohtani signed for $700 million over ten years, with $680 million of it paid from 2034 to 2043. The Dodgers have run baseball's highest luxury-tax payroll, $417.3 million in 2025 plus a record $169.4 million in tax, and won the 2024 and 2025 World Series.
+
+<strong>Verdict (Chapter 5): busts, but money still buys something.</strong> Here it bought a lot. Spending raises the odds; the Dodgers raised them further than anyone. And deferred pay is still pay: ask what it's worth today.
+
+## 4. Kirk Gibson: "Clutch hitters exist"
+
+October 15, 1988: two outs in the bottom of the 9th of Game 1, Dodgers down 4-3. Gibson, hurt in both legs, pinch-hit and homered off Dennis Eckersley. It was his only at-bat of the Series.
+
+<strong>Verdict (Chapter 31): busts, as a skill worth paying for.</strong> The best predictor of who comes through in the big moment is how they do in all the others.
+
+## 5. The Rams: "Win now"
+
+The Rams traded first-round picks for Jalen Ramsey in 2019 and for Matthew Stafford in 2021, went seven drafts without a first-round pick, and won Super Bowl LVI, 23-20 over Cincinnati.
+
+<strong>Verdict (Chapter 8): busts, on price.</strong> Most teams pay far too much for the future they give away. One title makes the price right for the Rams; it doesn't make it right on average.
+
+## 6. The Lakers and Clippers: "The best ability is availability"
+
+The Lakers traded Anthony Davis for Luka Dončić in February 2025; Dončić missed the 2026 playoffs, and the Lakers were swept in the second round. The Clippers have never reached the NBA Finals, and Kawhi Leonard played 37 games in 2024-25.
+
+<strong>Verdict (Chapter 46): holds.</strong> Teams that keep more players on the field finish higher. The star you can't count on every week is a smaller asset than the résumé says.
+
+## The question underneath all six
+
+How do you know? The next time a saying settles a decision in a meeting, ask it.
+
+<em>Sources: Baseball-Reference; MLB.com; NBC Sports; CBS Sports; SABR; Sports Illustrated; NBA.com; ABC7. Figures checked December 2026.</em>
+
+<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+
+<em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Los Angeles group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-15',
+    category: 'Analytics',
+    image: '/images/blog/facts/locker-room-logic-los-angeles.webp',
+    readTime: '5 min',
+    slug: 'locker-room-logic-los-angeles',
+  },
+  {
+    id: 'facts-locker-room-logic-chicago',
+    title: "Locker Room Logic: The Chicago File",
+    excerpt: "Six of Chicago's favorite sports arguments, from the Cubs' rebuild and the Bartman inning to the '85 Bears and the 2017 draft, tested against the evidence, with what each one means for running a business.",
+    content: `<em>Locker Room Logic city file: Chicago. The book tests 62 sports sayings against the evidence; these are six of Chicago's favorite arguments, and what the evidence says about each.</em>
+
+Every city has sports sayings. Chicago has sports arguments, and for 108 years one of them was "wait till next year." Here are six, each with the verdict from <em>Locker Room Logic: Sports Axioms and What They Mean for Your Business</em>.
+
+## 1. The Cubs' rebuild: "Tanking works"
+
+Theo Epstein had already ended Boston's 86-year wait when the Cubs hired him in October 2011. His first team went 61-101. By 2016 the Cubs won 103 games and their first title since 1908, beating Cleveland 8-7 in ten innings of Game 7. They haven't won a pennant since.
+
+<strong>Verdict (Chapter 7): depends.</strong> The payoff came in year five, and it hasn't repeated. Price the wait, and don't assume a title buys a dynasty. (Across town, the White Sox lost a modern-record 121 games in 2024 and were back in the playoffs in 2026.)
+
+## 2. The Bartman inning: "Choking under pressure"
+
+October 14, 2003, Game 6 of the NLCS. The Cubs led the series 3-2 and the game 3-0, five outs from the World Series. A fan reached for a foul ball, Alex Gonzalez then misplayed a likely inning-ending double-play grounder, and Florida scored eight runs. The Cubs lost Game 7 too.
+
+<strong>Verdict (Chapter 56): holds, narrowly.</strong> But the lesson here is attribution. One visible moment took the blame for an inning of decisions. The last mistake before the loss is rarely the only one.
+
+## 3. The 1985 Bears: "Defense wins championships"
+
+The '85 Bears went 15-1 and allowed 198 points, the fewest in the NFL. They also scored 456, the second-most in the league, on the way to a 46-10 Super Bowl win over New England.
+
+<strong>Verdict (Chapter 1): busts, as "defense matters more."</strong> Offense and defense carry about the same weight in winning titles. Even that defense played next to the league's second-highest-scoring offense.
+
+## 4. The 2017 draft: "Draft the best player available"
+
+The Bears traded the No. 3 pick plus three later picks to move up one spot and take Mitchell Trubisky at No. 2. Patrick Mahomes went 10th and has won three Super Bowls; Deshaun Watson went 12th. The Bears declined Trubisky's fifth-year option, and he left after 2020.
+
+<strong>Verdict (Chapter 51): depends, and mostly untested.</strong> Teams tell nearby players apart barely better than a coin flip. Don't pay extra to move up for a precision you don't have. (The happier sequel: Caleb Williams, No. 1 in 2024, and a division title in 2025.)
+
+## 5. Jordan's baseball year: "You can't win without a superstar"
+
+In 1994 the greatest player in basketball hit .202 for the Double-A Birmingham Barons. Back with the Bulls, he led them to 72-10 in 1995-96 and three more titles, for six in all.
+
+<strong>Verdicts: Chapter 4, holds in basketball; Chapter 57, the 10,000-hour rule busts.</strong> A star in one job isn't automatically a star in the next. When you hire a star from another field, ask how much of the record belonged to the place they came from.
+
+## 6. The Blackhawks: "Homegrown beats free agents"
+
+Chicago drafted Jonathan Toews (No. 3, 2006) and Patrick Kane (No. 1, 2007), and won the Stanley Cup in 2010, 2013 and 2015. The first ended a wait that went back to 1961.
+
+<strong>Verdict (Chapter 54): depends, on how much of the job is local knowledge.</strong> Outside hires cost more and do worse at first; the gap closes in about two years.
+
+## The question underneath all six
+
+How do you know? The next time a saying settles a decision in a meeting, ask it.
+
+<em>Sources: Baseball-Reference; AP; MLB.com; NFL.com; NBC Sports Bay Area; Basketball-Reference; Hockey-Reference; ABC News. Figures checked December 2026.</em>
+
+<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+
+<em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Chicago group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-15',
+    category: 'Analytics',
+    image: '/images/blog/facts/locker-room-logic-chicago.webp',
+    readTime: '5 min',
+    slug: 'locker-room-logic-chicago',
+  },
+  {
+    id: 'facts-locker-room-logic-new-york',
+    title: "Locker Room Logic: The New York File",
+    excerpt: "Six of New York's favorite sports arguments, from 1986 Game 6 to the Knicks' title and the Mets' payroll, tested against the evidence, with what each one means for running a business.",
+    content: `<em>Locker Room Logic city file: New York. The book tests 62 sports sayings against the evidence; these are six of New York's favorite arguments, and what the evidence says about each.</em>
+
+I was born in Brooklyn, raised in Queens, schooled in the Bronx and worked in Manhattan, before moving to Massachusetts in 1987. New York doesn't have sports sayings so much as sports arguments. Here are six of them, each with the verdict from <em>Locker Room Logic: Sports Axioms and What They Mean for Your Business</em>.
+
+## 1. "It ain't over till it's over": October 25, 1986
+
+I was too nervous to watch Game 6. I couldn't stand to see the Red Sox win at the expense of my Mets, so I went into the next room to wait for what I thought was the inevitable outcome, until my wife came out of the bedroom to give me the good news.
+
+<strong>Verdict (Chapter 27): depends.</strong> It's literally true and almost never useful. Comebacks happen at about the rate the scoreboard says they will. The real question is what the comeback is worth, and what it costs to keep playing for it.
+
+## 2. The ground ball and the inning
+
+Everyone remembers Mookie Wilson's grounder going through Bill Buckner's legs. Fewer remember the inning. The Red Sox led 5-3 with two outs and nobody on in the bottom of the 10th. Carter, Mitchell and Knight singled off Calvin Schiraldi, Bob Stanley's wild pitch tied it, and then came the grounder.
+
+<strong>The lesson (Chapter 56 on choking): one visible failure took the blame for a whole inning of decisions.</strong> In a business, the last mistake before the loss is rarely the only one.
+
+## 3. "You can't buy a pennant": the Mets' payroll
+
+In 2023 the Mets ran a record luxury-tax payroll of $374.7 million, paid a record $100.8 million in tax, and went 75-87. They reached the NLCS in 2024, signed Juan Soto for 15 years and $765 million, then missed the playoffs in 2025, on the final day, and in 2026.
+
+<strong>Verdict (Chapter 5): busts, but money still buys something.</strong> Spending raises the odds; it doesn't buy the outcome.
+
+## 4. The contract year: Aaron Judge's bet
+
+In April 2022 Judge turned down a seven-year, $213.5 million extension. He hit 62 home runs, the American League record, and signed for nine years and $360 million that December.
+
+<strong>Verdict (Chapter 55): holds, but small.</strong> Players do a little better in the last year of a contract, mostly in the stats that get them paid. Judge is the famous exception, not the rule. A great year before a raise tells you less about the next five than it seems.
+
+## 5. "Win now" and "fire the coach": the Knicks
+
+In July 2024 the Knicks traded five first-round picks for Mikal Bridges. They reached the 2025 conference finals, their first since 2000, then fired Tom Thibodeau. Under Mike Brown they won the 2025 NBA Cup and the 2026 NBA title, their first since 1973.
+
+<strong>Verdicts: Chapter 8, busts on price; Chapter 34, mostly busts in sports.</strong> Most teams pay too much for the future they give away, and most fire the coach at a low point and credit the new one for the bounce. The Knicks paid the price, fired at a high point, and got better. One championship doesn't make the price right on average. Did the firing win the title? That's the argument worth having.
+
+## 6. Captains and the Core Four
+
+Joe Namath guaranteed Super Bowl III in 1969. Mark Messier guaranteed Game 6 in 1994, scored a hat trick, and the Rangers won their first Cup since 1940. <strong>Chapter 52's verdict: depends, on who the captain really is.</strong> We remember the guarantees that came true; nobody keeps a list of the ones that failed.
+
+The Yankees' homegrown Core Four (Jeter, Rivera, Posada, Pettitte) won four titles in five seasons, 1996 to 2000. <strong>Chapter 54's verdict: depends, on how much of the job is local knowledge.</strong> Outside hires cost more and do worse at first; the gap closes in about two years.
+
+## The question underneath all six
+
+How do you know? The next time a saying settles a decision in a meeting, ask it.
+
+<em>Sources: Baseball-Reference; NBC Sports; MLB.com; ESPN; NBA.com; Fox Sports; ABC7 New York; Hockey-Reference. Figures checked December 2026.</em>
+
+<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+
+<em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your New York group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-15',
+    category: 'Analytics',
+    image: '/images/blog/facts/locker-room-logic-new-york.webp',
+    readTime: '5 min',
+    slug: 'locker-room-logic-new-york',
+  },
+  {
+    id: 'facts-locker-room-logic-philadelphia',
+    title: "Locker Room Logic: The Philadelphia File",
+    excerpt: "Six of Philadelphia's favorite sports arguments, from the Philly Special to the tush push and The Process, tested against the evidence, with what each one means for running a business.",
+    content: `<em>Locker Room Logic city file: Philadelphia. The book tests 62 sports sayings against the evidence; these are six of Philadelphia's favorite arguments, and what the evidence says about each.</em>
+
+Every city has sports sayings. Philadelphia has sports arguments. Here are six of them, each with the verdict from <em>Locker Room Logic: Sports Axioms and What They Mean for Your Business</em>, and what it means for anyone running a business.
+
+## 1. The Philly Special: "Take the points"
+
+Super Bowl LII, February 4, 2018. Fourth and goal from the 1, 38 seconds left in the first half, Eagles up 15-12. Doug Pederson went for it: a direct snap to Corey Clement, a pitch to Trey Burton, and a touchdown pass to Nick Foles. It was 22-12 at the half, and the Eagles beat the Patriots 41-33.
+
+<strong>Verdict (Chapter 23): busts near the goal line.</strong> From the 1 or the 2, going for the touchdown is worth more than the field goal, by a wide margin. The gutsy call was the correct one.
+
+## 2. Pederson's fourth downs: "Go for it"
+
+It wasn't one call. In the 2017 regular season the Eagles went for it on fourth down 26 times, second in the NFL, and converted a league-high 17. The average team tried 15.
+
+<strong>Verdict (Chapter 16): holds, but the edge is smaller than first claimed.</strong> For a business: write down your punts, the safe defaults on decisions with real upside, and check a year later what they cost.
+
+## 3. The tush push: an edge and its expiration date
+
+In 2022 the Eagles got a first down on 88.1% of their tush pushes. Then the rest of the league copied it and defenses adjusted: 83.7% in 2023, 77.6% in 2024, and 65.5% in 2025, when the league average (75.8%) beat the Eagles for the first time. In May 2025 a proposal to ban the play had failed 22-10, two votes short. It didn't need banning.
+
+<strong>The lesson (Chapter 17 and the book's coda): an edge lasts only as long as its conditions.</strong> The rules never took the edge away. Copying and better defenses did. Write down why your advantage works, and check that it's still true before you lean on it harder.
+
+## 4. Trust the Process: "Tanking works"
+
+The 76ers went 19-63, 18-64 and 10-72, and Sam Hinkie resigned in April 2016 with a 13-page letter. The tank produced Joel Embiid (No. 3, 2014) and Ben Simmons (No. 1, 2016). The 76ers haven't been back to the NBA Finals since 2001.
+
+<strong>Verdict (Chapter 7): depends.</strong> A planned bad year buys options, not results. Price the wait: discount the payoff for how long it takes, and name everyone who can change the odds.
+
+## 5. The Phillies in October: "The playoffs are a crapshoot"
+
+The 2022 Phillies won 87 games, entered as the sixth seed and won the pennant. The next four Phillies teams won 90, 95, 96 and 88 games, and none of them got back to the World Series.
+
+<strong>Verdict (Chapter 13): holds in baseball.</strong> A short series between two good teams is not far from a coin flip, though the better team still wins more often. For a business: one quarter, good or bad, doesn't prove a strategy.
+
+## 6. The payroll: "You can't buy a pennant"
+
+Bryce Harper signed for 13 years and $330 million in 2019, and Trea Turner for 11 years and $300 million in December 2022. Since the 2008 championship, the Phillies have won two pennants, in 2009 and 2022.
+
+<strong>Verdict (Chapter 5): busts, but money still buys something.</strong> Spending raises the odds; it doesn't buy the outcome. Before you spend to win, ask whether the price tracks the quality.
+
+## And one for the Q&A
+
+"Not a game -- we're talking about practice." Allen Iverson, May 7, 2002 (ESPN's transcript). <strong>Chapter 57's verdict on the 10,000-hour rule: busts as a rule.</strong> Practice matters, but there's no magic number.
+
+## The question underneath all six
+
+How do you know? The next time a saying settles a decision in a meeting, ask it.
+
+<em>Sources: ESPN; NFL.com; PhillyVoice; PFF (tush push rates, June 2026); Basketball-Reference; Baseball-Reference; MLB.com. Figures checked December 2026.</em>
+
+<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+
+<em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Philadelphia group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-15',
+    category: 'Analytics',
+    image: '/images/blog/facts/locker-room-logic-philadelphia.webp',
+    readTime: '5 min',
+    slug: 'locker-room-logic-philadelphia',
+  },
+  {
     id: 'facts-who-checks-the-work',
     title: "Who Checks the Work When Everyone Has a Genius on Staff?",
     excerpt: "When AI makes answers cheap, checking them becomes the scarce part. What this month's research says about where AI's work fails, whether AI can check itself, and four ways to budget for the checking before it becomes the bottleneck.",
