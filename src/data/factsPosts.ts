@@ -3,6 +3,60 @@ import type { BlogPost } from './blogPosts';
 
 export const factsPosts: BlogPost[] = [
   {
+    id: 'facts-locker-room-logic-pittsburgh',
+    title: "Locker Room Logic: The Pittsburgh File",
+    excerpt: "Five of Pittsburgh's favorite sports arguments, from the 1976 Steel Curtain and the Immaculate Reception to Mazeroski in 1960, the Penguins' and Pirates' top draft picks and four Steelers coaches in 57 years, tested against the evidence, with what each one means for running a business.",
+    content: `<em>Locker Room Logic city file: Pittsburgh. The book tests 62 sports sayings against the evidence; these are five of Pittsburgh's favorite arguments, and what the evidence says about each.</em>
+
+Every city has sports sayings. Pittsburgh has sports arguments, and six Lombardi Trophies to back them up. Here are five, each with the verdict from <em>Locker Room Logic: Sports Axioms and What They Mean for Your Business</em>.
+
+## 1. The 1976 Steel Curtain: "Defense wins championships"
+
+After a 1-4 start, the 1976 Steelers won their last nine games and allowed 28 points in all nine, with five shutouts. They lost the AFC Championship at Oakland, 24-7, with Franco Harris and Rocky Bleier hurt. The dynasty's last two titles came with offense: the 1979 Steelers led the NFL with 416 points.
+
+<strong>Verdict (Chapter 1): busts, as "defense matters more."</strong> Defense is necessary. It isn't decisive.
+
+## 2. Twenty-two seconds: "It ain't over till it's over"
+
+On Dec. 23, 1972, trailing Oakland 7-6, facing fourth and 10 at their own 40 with 22 seconds left, the Steelers threw a pass that caromed to Franco Harris, who ran it in. It was the franchise's first playoff win. Seven years later the Pirates were down 3-1 to Baltimore in the World Series and won the last three games.
+
+<strong>Verdict (Chapter 27): depends.</strong> Late leads usually hold, which is exactly why Pittsburgh remembers these two.
+
+## 3. Mazeroski, 1960: "The playoffs are a crapshoot"
+
+The Yankees outscored the Pirates 55-27 in the 1960 World Series, winning their three games 16-3, 10-0 and 12-0. The Pirates won the other four, the last on Bill Mazeroski's home run in the bottom of the ninth of Game 7, still the only Game 7 walk-off homer in World Series history.
+
+<strong>Verdict (Chapter 13): holds in baseball.</strong> A short series counts games, not runs, and close games are close to coin flips.
+
+## 4. Top picks on both sides of town: "Tanking works"
+
+The Penguins finished last in 1983-84 and drafted Mario Lemieux; twenty years later they drafted Marc-Andre Fleury, Evgeni Malkin and Sidney Crosby in three straight years. They won Stanley Cups in 1991, 1992, 2009, 2016 and 2017. The Pirates took Gerrit Cole, Henry Davis and Paul Skenes first overall, and haven't reached the playoffs since 2015. Skenes won the 2025 Cy Young for a 71-91 team.
+
+<strong>Verdict (Chapter 7): depends.</strong> A hockey star carries a roster; an ace pitches every fifth day. The pick is the start. What you build around it decides.
+
+## 5. Four coaches in 57 years: "Firing the coach helps"
+
+Since 1969 the Steelers have had four head coaches: Chuck Noll, Bill Cowher, Mike Tomlin and, this season, Mike McCarthy. None was fired. That patience bought six Super Bowl titles. It also kept a coach through seven straight playoff losses, which ties the NFL record.
+
+<strong>Verdict (Chapter 34): mostly busts.</strong> A new coach rarely fixes things alone. The harder question is how you'd tell, from the inside, whether patience is still paying.
+
+## The question underneath all five
+
+How do you know? The next time a saying settles a decision in a meeting, ask it.
+
+<em>Sources: Pro-Football-Reference; Baseball-Reference; Hockey-Reference; Pro Football Hall of Fame; MLB.com; ESPN; NFL.com. Figures checked December 2026.</em>
+
+<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+
+<em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Pittsburgh group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-15',
+    category: 'Analytics',
+    image: '/images/blog/facts/locker-room-logic-pittsburgh.webp',
+    readTime: '5 min',
+    slug: 'locker-room-logic-pittsburgh',
+  },
+  {
     id: 'facts-locker-room-logic-san-francisco',
     title: "Locker Room Logic: The San Francisco File",
     excerpt: "Five of San Francisco's favorite sports arguments, from the Giants' even years and the Warriors after 73-9 to the Super Bowl LVIII coin toss, Brock Purdy and 1982's two famous endings, tested against the evidence, with what each one means for running a business.",
