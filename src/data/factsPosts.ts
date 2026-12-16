@@ -46,7 +46,7 @@ How do you know? The next time a saying settles a decision in a meeting, ask it.
 
 <em>Sources: Pro-Football-Reference; Baseball-Reference; Hockey-Reference; Pro Football Hall of Fame; MLB.com; ESPN; NFL.com. Figures checked December 2026.</em>
 
-<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+<em>Get the book: Locker Room Logic on Amazon, <a href="https://www.amazon.com/dp/B0HWC1GQ7G" class="text-navy underline" target="_blank" rel="noopener noreferrer">Kindle</a> or <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">paperback</a>.</em>
 
 <em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Pittsburgh group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
     author: 'Bob Katz',
@@ -100,7 +100,7 @@ How do you know? The next time a saying settles a decision in a meeting, ask it.
 
 <em>Sources: Baseball-Reference; Basketball-Reference; NBA.com; NFL.com; 49ers.com; Pro Football Hall of Fame; Cal Athletics. Figures checked December 2026.</em>
 
-<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+<em>Get the book: Locker Room Logic on Amazon, <a href="https://www.amazon.com/dp/B0HWC1GQ7G" class="text-navy underline" target="_blank" rel="noopener noreferrer">Kindle</a> or <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">paperback</a>.</em>
 
 <em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your San Francisco group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
     author: 'Bob Katz',
@@ -154,7 +154,7 @@ How do you know? The next time a saying settles a decision in a meeting, ask it.
 
 <em>Sources: Pro-Football-Reference; ESPN; Sports Illustrated; NFL Football Operations; NBA.com; StatMuse; LSU Sports. Figures checked December 2026.</em>
 
-<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+<em>Get the book: Locker Room Logic on Amazon, <a href="https://www.amazon.com/dp/B0HWC1GQ7G" class="text-navy underline" target="_blank" rel="noopener noreferrer">Kindle</a> or <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">paperback</a>.</em>
 
 <em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your New Orleans group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
     author: 'Bob Katz',
@@ -202,7 +202,7 @@ How do you know? The next time a saying settles a decision in a meeting, ask it.
 
 <em>Sources: Pro-Football-Reference; Hockey-Reference; NBC Sports; MLSsoccer.com; ESPN; CBS Sports; Sports Illustrated; NFL.com; AP. Figures checked December 2026.</em>
 
-<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+<em>Get the book: Locker Room Logic on Amazon, <a href="https://www.amazon.com/dp/B0HWC1GQ7G" class="text-navy underline" target="_blank" rel="noopener noreferrer">Kindle</a> or <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">paperback</a>.</em>
 
 <em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Nashville group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
     author: 'Bob Katz',
@@ -256,7 +256,7 @@ How do you know? The next time a saying settles a decision in a meeting, ask it.
 
 <em>Sources: NBA.com; NFL.com; Panthers.com; ESPN; Pro-Football-Reference; StatMuse; Davidson Athletics; The Charlotte Post. Figures checked December 2026.</em>
 
-<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+<em>Get the book: Locker Room Logic on Amazon, <a href="https://www.amazon.com/dp/B0HWC1GQ7G" class="text-navy underline" target="_blank" rel="noopener noreferrer">Kindle</a> or <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">paperback</a>.</em>
 
 <em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Charlotte group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
     author: 'Bob Katz',
@@ -316,7 +316,7 @@ How do you know? The next time a saying settles a decision in a meeting, ask it.
 
 <em>Sources: MLB.com; ESPN; USA Today; Baseball-Reference; Pro-Football-Reference; CBS Sports; NHL.com; Buccaneers.com. Figures checked December 2026.</em>
 
-<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+<em>Get the book: Locker Room Logic on Amazon, <a href="https://www.amazon.com/dp/B0HWC1GQ7G" class="text-navy underline" target="_blank" rel="noopener noreferrer">Kindle</a> or <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">paperback</a>.</em>
 
 <em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Tampa Bay group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
     author: 'Bob Katz',
@@ -376,7 +376,7 @@ How do you know? The next time a saying settles a decision in a meeting, ask it.
 
 <em>Sources: Sports Illustrated; AP; ESPN; NBA.com; NHL.com; Basketball-Reference; Baseball-Reference; Pro-Football-Reference. Figures checked December 2026.</em>
 
-<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+<em>Get the book: Locker Room Logic on Amazon, <a href="https://www.amazon.com/dp/B0HWC1GQ7G" class="text-navy underline" target="_blank" rel="noopener noreferrer">Kindle</a> or <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">paperback</a>.</em>
 
 <em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Miami group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
     author: 'Bob Katz',
@@ -430,7 +430,7 @@ How do you know? The next time a saying settles a decision in a meeting, ask it.
 
 <em>Sources: ESPN; NBA.com; CBS Sports; Sports Illustrated; MLB.com; Baseball-Reference; NFL.com; NBC Sports. Figures checked December 2026.</em>
 
-<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+<em>Get the book: Locker Room Logic on Amazon, <a href="https://www.amazon.com/dp/B0HWC1GQ7G" class="text-navy underline" target="_blank" rel="noopener noreferrer">Kindle</a> or <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">paperback</a>.</em>
 
 <em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Phoenix group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
     author: 'Bob Katz',
@@ -484,7 +484,7 @@ How do you know? The next time a saying settles a decision in a meeting, ask it.
 
 <em>Sources: CBS News; Star Tribune; Vikings.com; Sports Illustrated; ESPN; NFL.com; NBA.com; Baseball-Reference; MLB.com. Figures checked December 2026.</em>
 
-<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+<em>Get the book: Locker Room Logic on Amazon, <a href="https://www.amazon.com/dp/B0HWC1GQ7G" class="text-navy underline" target="_blank" rel="noopener noreferrer">Kindle</a> or <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">paperback</a>.</em>
 
 <em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Twin Cities group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
     author: 'Bob Katz',
@@ -538,7 +538,7 @@ How do you know? The next time a saying settles a decision in a meeting, ask it.
 
 <em>Sources: ESPN Stats &amp; Info; NFL.com; Seahawks.com; MLB.com; CBS Sports; NCAA.com; NBC. Figures checked December 2026.</em>
 
-<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+<em>Get the book: Locker Room Logic on Amazon, <a href="https://www.amazon.com/dp/B0HWC1GQ7G" class="text-navy underline" target="_blank" rel="noopener noreferrer">Kindle</a> or <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">paperback</a>.</em>
 
 <em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Seattle group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
     author: 'Bob Katz',
@@ -592,7 +592,7 @@ How do you know? The next time a saying settles a decision in a meeting, ask it.
 
 <em>Sources: ESPN; NFL.com; MLB.com; CBS Sports; NBA.com; AJC; NPR; KSAT. Figures checked December 2026.</em>
 
-<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+<em>Get the book: Locker Room Logic on Amazon, <a href="https://www.amazon.com/dp/B0HWC1GQ7G" class="text-navy underline" target="_blank" rel="noopener noreferrer">Kindle</a> or <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">paperback</a>.</em>
 
 <em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Atlanta group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
     author: 'Bob Katz',
@@ -646,7 +646,7 @@ How do you know? The next time a saying settles a decision in a meeting, ask it.
 
 <em>Sources: FanGraphs; Baseball-Reference; Denver7; NBA.com; NHL.com; Denver Broncos; NFL.com; StatMuse; CU Athletics. Figures checked December 2026.</em>
 
-<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+<em>Get the book: Locker Room Logic on Amazon, <a href="https://www.amazon.com/dp/B0HWC1GQ7G" class="text-navy underline" target="_blank" rel="noopener noreferrer">Kindle</a> or <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">paperback</a>.</em>
 
 <em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Denver group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
     author: 'Bob Katz',
@@ -700,7 +700,7 @@ How do you know? The next time a saying settles a decision in a meeting, ask it.
 
 <em>Sources: NBA.com; ESPN; Dallas Morning News; CBS Sports; MLB.com; NHL.com; History.com; SMU Athletics. Figures checked December 2026.</em>
 
-<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+<em>Get the book: Locker Room Logic on Amazon, <a href="https://www.amazon.com/dp/B0HWC1GQ7G" class="text-navy underline" target="_blank" rel="noopener noreferrer">Kindle</a> or <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">paperback</a>.</em>
 
 <em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Dallas group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
     author: 'Bob Katz',
@@ -754,7 +754,7 @@ How do you know? The next time a saying settles a decision in a meeting, ask it.
 
 <em>Sources: Baseball-Reference; Sports Illustrated; MLB; The Ringer; ESPN; Basketball-Reference; USA Today; KBTX. Figures checked December 2026.</em>
 
-<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+<em>Get the book: Locker Room Logic on Amazon, <a href="https://www.amazon.com/dp/B0HWC1GQ7G" class="text-navy underline" target="_blank" rel="noopener noreferrer">Kindle</a> or <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">paperback</a>.</em>
 
 <em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Houston group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
     author: 'Bob Katz',
@@ -808,7 +808,7 @@ How do you know? The next time a saying settles a decision in a meeting, ask it.
 
 <em>Sources: ESPN; StatMuse; AP; CBS News Detroit; NFL.com; NBA.com; NPR; WDET. Figures checked December 2026.</em>
 
-<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+<em>Get the book: Locker Room Logic on Amazon, <a href="https://www.amazon.com/dp/B0HWC1GQ7G" class="text-navy underline" target="_blank" rel="noopener noreferrer">Kindle</a> or <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">paperback</a>.</em>
 
 <em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Detroit group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
     author: 'Bob Katz',
@@ -868,7 +868,7 @@ How do you know? The next time a saying settles a decision in a meeting, ask it.
 
 <em>Sources: the book's chapters (Advanced NFL Stats; Baseball Prospectus; NBA and ESPN tracking); SABR; MLB.com; Sports Illustrated. Figures checked December 2026.</em>
 
-<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+<em>Get the book: Locker Room Logic on Amazon, <a href="https://www.amazon.com/dp/B0HWC1GQ7G" class="text-navy underline" target="_blank" rel="noopener noreferrer">Kindle</a> or <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">paperback</a>.</em>
 
 <em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Boston group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
     author: 'Bob Katz',
@@ -928,7 +928,7 @@ How do you know? The next time a saying settles a decision in a meeting, ask it.
 
 <em>Sources: Baseball-Reference; MLB.com; NBC Sports; CBS Sports; SABR; Sports Illustrated; NBA.com; ABC7. Figures checked December 2026.</em>
 
-<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+<em>Get the book: Locker Room Logic on Amazon, <a href="https://www.amazon.com/dp/B0HWC1GQ7G" class="text-navy underline" target="_blank" rel="noopener noreferrer">Kindle</a> or <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">paperback</a>.</em>
 
 <em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Los Angeles group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
     author: 'Bob Katz',
@@ -988,7 +988,7 @@ How do you know? The next time a saying settles a decision in a meeting, ask it.
 
 <em>Sources: Baseball-Reference; AP; MLB.com; NFL.com; NBC Sports Bay Area; Basketball-Reference; Hockey-Reference; ABC News. Figures checked December 2026.</em>
 
-<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+<em>Get the book: Locker Room Logic on Amazon, <a href="https://www.amazon.com/dp/B0HWC1GQ7G" class="text-navy underline" target="_blank" rel="noopener noreferrer">Kindle</a> or <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">paperback</a>.</em>
 
 <em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Chicago group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
     author: 'Bob Katz',
@@ -1048,7 +1048,7 @@ How do you know? The next time a saying settles a decision in a meeting, ask it.
 
 <em>Sources: Baseball-Reference; NBC Sports; MLB.com; ESPN; NBA.com; Fox Sports; ABC7 New York; Hockey-Reference. Figures checked December 2026.</em>
 
-<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+<em>Get the book: Locker Room Logic on Amazon, <a href="https://www.amazon.com/dp/B0HWC1GQ7G" class="text-navy underline" target="_blank" rel="noopener noreferrer">Kindle</a> or <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">paperback</a>.</em>
 
 <em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your New York group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
     author: 'Bob Katz',
@@ -1112,7 +1112,7 @@ How do you know? The next time a saying settles a decision in a meeting, ask it.
 
 <em>Sources: ESPN; NFL.com; PhillyVoice; PFF (tush push rates, June 2026); Basketball-Reference; Baseball-Reference; MLB.com. Figures checked December 2026.</em>
 
-<em>Get the book: <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">Locker Room Logic on Amazon</a> (paperback).</em>
+<em>Get the book: Locker Room Logic on Amazon, <a href="https://www.amazon.com/dp/B0HWC1GQ7G" class="text-navy underline" target="_blank" rel="noopener noreferrer">Kindle</a> or <a href="https://www.amazon.com/dp/B0HWBT21GB" class="text-navy underline" target="_blank" rel="noopener noreferrer">paperback</a>.</em>
 
 <em>Bob Katz is the founder of FACTS Consulting and the author of Locker Room Logic. To book a talk for your Philadelphia group, contact <a href="https://factservices.com" class="text-navy underline" target="_blank" rel="noopener noreferrer">FACTS Consulting</a>.</em>`,
     author: 'Bob Katz',
