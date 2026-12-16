@@ -3,6 +3,195 @@ import type { BlogPost } from './blogPosts';
 
 export const factsPosts: BlogPost[] = [
   {
+    id: 'facts-cxo-advisory-letter-2026-12-16',
+    title: "CxO Advisory Letter: Week of December 16, 2026",
+    excerpt: "Three in four finance leaders at billion-dollar companies have been surprised by AI agent costs, and only 17% are seriously worried. Also this week: CEO turnover falls except at the laggards, Gartner finds 41% of organizations govern AI formally, small firms using AI were more likely to hire, AI phone agents spread among the smallest businesses, and employers cite AI for 28% of November's announced job cuts.",
+    content: `## This week
+
+Three-quarters of finance leaders at billion-dollar companies say AI agents have produced costs they did not budget for, yet only 17% are seriously worried about it. Meanwhile, small firms that use AI were more than twice as likely to have added staff this year (23% against 9%), while employers attributed 28% of November's announced U.S. job cuts to AI, most of them at consumer-products makers and insurers rather than tech companies. Both readings can be true at once, and I don't think this week's evidence settles which one describes your company. On the governance side, Gartner finds 92% of organizations using AI and 41% with a formal framework to govern it.
+
+## Finance &amp; performance management
+
+### AI agents are producing costs most finance teams cannot see, forecast or stop
+
+<em>Bain &amp; Company, "AI Agents Are Spending. Are CFOs in Control?" by Michael Heric, Purna Doddapaneni, Steve Beam and Cristina Gutierrez, November 23, 2026.</em> <a href="https://www.bain.com/insights/ai-agents-are-spending-are-cfos-in-control/" class="text-navy underline" target="_blank" rel="noopener noreferrer">Bain report</a>
+
+<strong>What the evidence shows.</strong> Bain surveyed 150 CFOs and finance leaders at companies with more than $1 billion in annual revenue in October 2026. The visibility and control questions went to the 137 whose companies have agents live or in pilot.
+
+- 77% report unexpected or unbudgeted agentic AI costs. Only 17% are very or extremely concerned about controlling that spending. Most overruns have been minor so far; 19% call them significant.
+- Visibility is thin. Only 10% capture nearly all agent-related spending in formal cost reporting, 16% can forecast next quarter's agent costs to within 10%, and 8% are very confident they can see all agent use, including tools adopted without central approval.
+- Controls are thinner. 30% have agent spending limits, 17% can automatically slow or stop an agent when it hits a limit, and 13% can trace costs to specific teams or agents in real time.
+- Model usage charges are not where the money goes. Respondents cited systems integration (36%), premium AI models (32%), software licenses (29%) and data infrastructure (29%) more often than usage charges (24%).
+- 97% expect agentic AI spending to rise over the next two years, and 66% expect growth of at least 25%.
+- Only 16% keep a complete, current inventory of their agents, and 23% assign both a business owner and a budget owner to each one.
+- Companies that measure cost per workflow were more likely to say returns met or beat expectations (75% against 45%). Bain itself notes that "the survey doesn't establish cause and effect."
+
+Bain's first recommendation is to "register every agent with a named owner, cost center, and budget before it receives access to company systems."
+
+<a href="/images/blog/facts/cxo-advisory-letter-2026-12-16-bain-agent-cost-controls.png" target="_blank" rel="noopener noreferrer"><img src="/images/blog/facts/cxo-advisory-letter-2026-12-16-bain-agent-cost-controls.png" alt="Bar chart: CFOs and finance leaders at companies with more than $1 billion in revenue. Had unexpected agent costs 77%. Have agent spending limits 30%. Very or extremely concerned 17%. Can automatically stop an agent at its limit 17%. Keep a complete agent inventory 16%. Capture nearly all agent spend in cost reporting 10%. Source: Bain &amp; Company survey of 150 finance leaders, October 2026; control questions asked of the 137 with agents live or in pilot." class="my-6 max-w-full h-auto rounded" loading="lazy"/></a>
+
+<strong>How solid is it.</strong> INDEPENDENT SURVEY (consultancy-run). Every respondent works at a $1 billion-plus company, so this describes what is coming down to smaller firms rather than what is already there. The sample is modest, and the press release reports regions that the report page does not.
+
+<strong>Which roles it affects.</strong> CFO, Controller/Chief Accounting Officer, CIO/CTO, CAIO.
+
+<strong>For an SMB leadership team.</strong>
+
+- Ask IT and finance to produce one list of every AI agent or automated AI workflow running against company systems, with a named business owner and the cost center it charges. If the list takes more than a week to build, you are in the 84% without an inventory.
+- For each agent on usage pricing, set a monthly dollar ceiling in the vendor console and decide who gets the alert. Also ask for the integration and license costs behind each agent, because Bain's respondents found more surprise there than in usage charges.
+
+## C-suite role shifts
+
+### CEO turnover fell this year, except at the companies falling behind
+
+<em>The Conference Board, with ESGAUGE, Egon Zehnder and Semler Brossy, "CEO Succession Practices in the Russell 3000 and S&amp;P 500: 2026 Edition," press release December 3, 2026.</em> <a href="https://www.conference-board.org/research/ceo-succession-practices" class="text-navy underline" target="_blank" rel="noopener noreferrer">The Conference Board</a>
+
+<strong>What the evidence shows.</strong> The annual study covers CEO successions at S&amp;P 500 and Russell 3000 companies over ten years. The 2026 data run through November 15.
+
+- The annualized succession rate fell to 11.4% in the S&amp;P 500 (13.2% in 2025) and to 11% in the Russell 3000 (12.5% in 2025).
+- Forced exits made up 6.3% of classified S&amp;P 500 transitions, down from 15.6% in 2025 and 27.6% in 2017. In the Russell 3000 the figure was 10.1%.
+- Turnover diverged sharply by performance. At bottom-quartile S&amp;P 500 companies it rose from 15.2% to 22.8%. At the other three quartiles it fell from 12.5% to 7.6%.
+- Insiders took 76% of S&amp;P 500 CEO appointments and 66% in the Russell 3000. Among S&amp;P 500 insiders, 47.4% had at least 20 years at the company, against 31.4% in 2017.
+- CEOs are older and staying longer. Average Russell 3000 tenure reached 8.4 years, a 10-year high, and nearly one in five Russell 3000 CEOs is 65 or older.
+- Women were 22% of incoming S&amp;P 500 CEOs, the highest share in the study's ten years. In the Russell 3000 the share was 10.5%.
+
+Semler Brossy's Greg Arnold: "Having a successor ready is not the same as having the company ready for succession."
+
+<a href="/images/blog/facts/cxo-advisory-letter-2026-12-16-confboard-ceo-turnover-quartile.png" target="_blank" rel="noopener noreferrer"><img src="/images/blog/facts/cxo-advisory-letter-2026-12-16-confboard-ceo-turnover-quartile.png" alt="Bar chart: annualized CEO succession rate in the S&amp;P 500, 2025 against 2026. All S&amp;P 500: 13.2% to 11.4%. Bottom-quartile performers: 15.2% to 22.8%. Other three quartiles: 12.5% to 7.6%. Source: The Conference Board with ESGAUGE, Egon Zehnder and Semler Brossy, CEO Succession Practices 2026 (data through November 15, 2026)." class="my-6 max-w-full h-auto rounded" loading="lazy"/></a>
+
+<strong>How solid is it.</strong> PRIMARY DATA (public-company filings, compiled by a research organization). Its main weakness for this audience is that it covers listed companies only. The Russell 3000 is the closer proxy for a mid-market firm, and there boards picked fewer insiders and forced out more CEOs than in the S&amp;P 500. I read the press release, not the full report.
+
+<strong>Which roles it affects.</strong> CEO, board chair, CHRO/Chief People Officer, CFO and COO as likely internal successors.
+
+<strong>For an SMB leadership team.</strong>
+
+- If your CEO has been in the seat for eight years or more, put an emergency successor and a three-year successor on the next board agenda, by name. The data say boards now prefer long-tenured insiders, and that only works if someone has been given the stretch assignments in advance.
+- Decide now what role the internal candidates who are passed over will have afterwards. Arnold's point is that retention of those people is a succession risk in its own right.
+
+## Tech/IT strategy for the mid-market
+
+### 92% of organizations use AI; 41% have a formal framework to govern it
+
+<em>Gartner, "Gartner Survey Finds Only 41% of Organizations Have a Formal AI Governance Framework," December 14, 2026; read via Digital Terminal and CIO España coverage of the release.</em> <a href="https://www.gartner.com/en/newsroom/press-releases/2026-12-14-gartner-survey-finds-only-41-percent-of-organizations-have-a-formal-ai-governance-framework" class="text-navy underline" target="_blank" rel="noopener noreferrer">Gartner release</a> · <a href="https://digitalterminal.in/amp/story/ai/only-41-of-organisations-have-formal-ai-governance-as-ai-adoption-expands-gartner" class="text-navy underline" target="_blank" rel="noopener noreferrer">Digital Terminal</a> · <a href="https://www.cio.com/article/4260244/solo-el-41-de-las-empresas-cuenta-con-un-marco-formal-de-gobernanza-de-la-ia-segun-gartner.html" class="text-navy underline" target="_blank" rel="noopener noreferrer">CIO España</a>
+
+<strong>What the evidence shows.</strong> Gartner surveyed 697 AI leaders in July and August 2026.
+
+- 92% use AI in at least one business process. 41% have a formal AI governance framework.
+- The most-cited barrier was people, not tools: 44% named a shortage of qualified AI governance professionals.
+- 44% lack mandatory, role-specific AI literacy and risk training, and 43% do not embed AI stewards or champions in business lines.
+- 74% do not fast-track approvals for teams with a strong compliance record. Gartner reads this as low confidence in tailoring governance "even in the best of conditions."
+- 43% leave governance and compliance costs out when they calculate AI value. Only 15% track AI's financial value, total AI costs and forecast AI costs together.
+
+Gartner's Cameron Roche: "Nearly half of organizations could be overestimating AI's value by failing to consider the full range of resources necessary."
+
+<strong>How solid is it.</strong> INDEPENDENT SURVEY. Respondents are AI leaders, which skews toward organizations large enough to have one; company size and region are not given in the coverage. gartner.com blocks automated access, so these figures come from two outlets whose numbers match each other exactly.
+
+<strong>Which roles it affects.</strong> CIO/CTO, CAIO, General Counsel, CFO, Chief People Officer (for training).
+
+<strong>For an SMB leadership team.</strong>
+
+- Ask whoever owns AI to show, for your two largest AI uses, the value claimed and the full cost behind it: licenses, integration, review time, training. If governance and review time is missing, the value figure is overstated by Gartner's definition.
+- Name one person in each major business line as the AI contact who approves new tools for that team and reports problems. That is cheaper than hiring a governance specialist, and it covers the gap 43% of respondents report.
+
+## AI adoption in SMBs
+
+### Small firms using AI were more likely to hire this year, not less
+
+<em>U.S. Chamber of Commerce and Justworks, Small Business Index, Q4 2026, released December 15, 2026; read via Bloomberg News (republished by Staffing Industry Analysts).</em>
+
+<strong>What the evidence shows.</strong> The poll surveyed 751 U.S. small business owners from October 12 to 26, 2026.
+
+- 74% report using AI in at least one area of their operations. More than a third use it for social media and marketing content, and 29% for research and innovation.
+- About 23% of AI-using firms increased hiring over the past year, against 9% of firms not using AI.
+- More than a third of AI users plan to add headcount, against fewer than a quarter of non-users. More than 60% of AI users expect higher revenue next year, against fewer than half of non-users.
+- Fewer than one in five AI users or planned users have phased out specific roles or reduced entry-level positions. But among small businesses with 20 to 500 workers, nearly one-third said they had reduced or eliminated entry-level jobs.
+- Of those using or planning to use AI, 42% have prioritized critical thinking and communication skills over technical skills. About one in four now list AI skills as a requirement for entry-level positions.
+
+<a href="/images/blog/facts/cxo-advisory-letter-2026-12-16-chamber-ai-users-hiring.png" target="_blank" rel="noopener noreferrer"><img src="/images/blog/facts/cxo-advisory-letter-2026-12-16-chamber-ai-users-hiring.png" alt="Bar chart: share of U.S. small businesses that increased hiring over the past year. Firms using AI 23%, firms not using AI 9%. Source: U.S. Chamber of Commerce and Justworks, Small Business Index Q4 2026 (751 owners, October 12 to 26), as reported by Bloomberg. Correlation, not cause." class="my-6 max-w-full h-auto rounded" loading="lazy"/></a>
+
+<strong>How solid is it.</strong> VENDOR SURVEY (co-sponsored by Justworks, a payroll and benefits provider, with the U.S. Chamber). This is correlation, not cause: firms that are already growing are more likely to adopt new tools. The 74% figure counts any use at all. The Chamber and Justworks pages block automated access, so I worked from Bloomberg's account.
+
+<strong>Which roles it affects.</strong> CEO, Chief People Officer, CFO, CAIO.
+
+<strong>For an SMB leadership team.</strong>
+
+- Compare your 2026 entry-level hiring with 2025, by function. If it fell in the same functions where you adopted AI, decide deliberately whether that is the plan. Nearly a third of 20-to-500-employee firms say they have already reduced entry-level jobs.
+- Rewrite one entry-level job description for 2027 to state the AI tools the person will use and the judgment work that remains theirs.
+
+### AI phone agents went from 4% to 19% of one platform's small businesses in a year
+
+<em>Quo, "Quo Front Office AI Adoption Report," December 10, 2026.</em> <a href="https://quo.com/blog/ai-front-office-report" class="text-navy underline" target="_blank" rel="noopener noreferrer">Quo report</a>
+
+<strong>What the evidence shows.</strong> Quo, a business phone provider, analyzed over 100,000 paying businesses in the U.S. and Canada and 313 million calls from October 2025 to October 2026, plus a survey of nearly 1,000 customers. 98.5% of the businesses have ten or fewer seats.
+
+- The share of businesses with Quo's AI agent switched on rose every month, from 4.4% to 19.3%. Home services led, with more than one in four businesses using it.
+- In October 2025 larger businesses were about twice as likely as the smallest to use it. Since then, adoption at the smallest businesses grew fivefold.
+- Where AI is on, it answered about 1 in 8 incoming calls (13%) from July to October. At the smallest AI users it answered more than 1 in 3 after-hours calls.
+- Use is concentrated: the top 10% of AI-using businesses accounted for 63% of AI-handled calls, and the bottom half for about 4%.
+- AI users missed just over half of after-hours calls, against more than 8 in 10 at businesses without it. They also had 13% more calls in the third quarter than in the second, against 6% for non-users.
+- Among owners who use AI, 24% said it assists a person on calls and 6% said it replaces people.
+
+<strong>How solid is it.</strong> VENDOR SURVEY (platform data from Quo's own customers and its own AI product). The report is candid that it "can't show what a call was about or what the outcome of the call was," and that growing businesses may simply be the ones switching AI on. Trades and home services are about twice their share of U.S. small businesses in the sample.
+
+<strong>Which roles it affects.</strong> CEO/owner, COO, CRO/head of sales, CMO.
+
+<strong>For an SMB leadership team.</strong>
+
+- Pull last quarter's after-hours missed-call count from your phone system and estimate the value of those leads before you buy anything. If the number is small, an AI receptionist is a solution looking for a problem.
+- If you pilot one, track callback rate and booked appointments, not just calls answered. The report's own caveat is that answering a call is not the same as winning the job.
+
+### Employers cited AI for 28% of November's announced job cuts, led by consumer products and insurance
+
+<em>Challenger, Gray &amp; Christmas, "Challenger Report: November 2026 Job Cut Plans Rise 71%," December 3, 2026.</em> <a href="https://www.hcamag.com/us/specialization/recruitment/ai-job-cuts-near-21000-the-highest-monthly-total-since-may/600171" class="text-navy underline" target="_blank" rel="noopener noreferrer">HCAMag coverage</a>
+
+<strong>What the evidence shows.</strong> Challenger tallies U.S. employers' announced job-cut plans and the reasons they give.
+
+- Announced cuts totaled 75,321 in November, up 71% from October and the highest November since 2022.
+- AI was cited for 20,992 of them (28%), up from 1,265 in October. That was the highest monthly AI figure since May (38,579).
+- Year to date, AI has been cited for 142,393 cuts, about 21% of all cuts and up 160% from the same period in 2025.
+- Procter &amp; Gamble and Allstate were named, with both announcements reportedly tied to automation and AI. Consumer Products (16,807) had its highest month since at least 2012, and Insurance (5,711) its highest month on record.
+- Planned hiring was also up: 678,188 through November, up 36%, though Challenger notes most of it is seasonal and comes from a handful of large employers.
+
+Andy Challenger: "These are consumer products makers and insurers, not just technology companies, and they are tying AI and automation to long-term plans for how the work gets done."
+
+<strong>How solid is it.</strong> PRIMARY DATA, with a caveat: these are announced plans and the reasons employers choose to state, not measured layoffs or a verified cause. The count is dominated by large public companies.
+
+<strong>Which roles it affects.</strong> CEO, CFO, Chief People Officer, COO.
+
+<strong>For an SMB leadership team.</strong>
+
+- If you sell to consumer-products companies or insurers, ask your account leads which of your client contacts sit in the functions being cut. Back-office and supply roles at your customers are often the people who buy from you.
+- If you plan to cite AI in any 2027 restructuring, have the Chief People Officer and General Counsel agree the wording first. Public attribution to AI is now common enough to draw questions from employees and customers.
+
+## The numbers
+
+- <strong>77% / 17%</strong>: Finance leaders at $1B+ firms reporting unexpected AI agent costs / very or extremely concerned about them (Bain &amp; Company)
+- <strong>22.8% vs 7.6%</strong>: 2026 CEO turnover rate at bottom-quartile vs other S&amp;P 500 companies (The Conference Board)
+- <strong>92% / 41%</strong>: Organizations using AI in at least one process / with a formal AI governance framework (Gartner)
+- <strong>23% vs 9%</strong>: Small businesses that increased hiring in the past year, AI users vs non-users (U.S. Chamber &amp; Justworks)
+- <strong>4.4% → 19.3%</strong>: Share of Quo's small-business customers with an AI phone agent switched on, Oct. 2025 to Oct. 2026 (Quo, vendor data)
+- <strong>28%</strong>: Share of November's announced U.S. job cuts attributed to AI (Challenger, Gray &amp; Christmas)
+
+## What I'm watching
+
+<strong>Whether "AI users hire more" survives a control group.</strong> The Chamber/Justworks gap and Quo's growth comparison both come from firms that chose to adopt. I haven't yet seen small-business data that compares similar firms before and after adoption. Until then I'd treat the hiring gap as a sign of which firms adopt, not of what AI does to them.
+
+<strong>Agent spending in the mid-market.</strong> Bain's data are from $1 billion-plus companies. My guess is that smaller firms will meet the same surprise costs through software vendors adding agents to existing subscriptions, where the cost is harder to see, but I have no data on that yet.
+
+<strong>Duke/Richmond Fed CFO Survey for the fourth quarter.</strong> The fourth-quarter results were not out when I wrote this. Last year's edition reported small firms planning a sharp rise in AI investment for 2026, and this edition should show whether that happened.
+
+<em>This letter is general information, not legal, tax, accounting or investment advice.</em>
+
+<em>FACTS Consulting — Finance, Analytics, Consultative Transformational Services</em>
+
+<em>We Make You Smarter.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-16',
+    category: 'CxO Advisory',
+    image: '/images/blog/facts/cxo-advisory-letter-2026-12-16.jpg',
+    readTime: '11 min',
+    slug: 'cxo-advisory-letter-2026-12-16',
+  },
+  {
     id: 'facts-locker-room-logic-pittsburgh',
     title: "Locker Room Logic: The Pittsburgh File",
     excerpt: "Five of Pittsburgh's favorite sports arguments, from the 1976 Steel Curtain and the Immaculate Reception to Mazeroski in 1960, the Penguins' and Pirates' top draft picks and four Steelers coaches in 57 years, tested against the evidence, with what each one means for running a business.",
