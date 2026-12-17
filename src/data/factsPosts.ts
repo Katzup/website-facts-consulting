@@ -150,7 +150,7 @@ Gartner's Cameron Roche: "Nearly half of organizations could be overestimating A
 
 ### Small firms using AI were more likely to hire this year, not less
 
-<em>U.S. Chamber of Commerce and Justworks, Small Business Index, Q4 2026, released December 15, 2026; read via Bloomberg News (republished by Staffing Industry Analysts).</em>
+<em>U.S. Chamber of Commerce and Justworks, Small Business Index, Q4 2026, released December 15, 2026; read via Bloomberg News (republished by Staffing Industry Analysts and CPA Practice Advisor).</em> <a href="https://www.cpapracticeadvisor.com/2026/12/16/small-businesses-using-ai-are-more-likely-to-boost-hiring-survey-shows/196213/" class="text-navy underline" target="_blank" rel="noopener noreferrer">Bloomberg story (CPA Practice Advisor)</a> · <a href="https://www.staffingindustry.com/news/global-daily-news/small-us-firms-using-ai-are-more-likely-to-boost-hiring-survey-finds" class="text-navy underline" target="_blank" rel="noopener noreferrer">Staffing Industry Analysts</a>
 
 <strong>What the evidence shows.</strong> The poll surveyed 751 U.S. small business owners from October 12 to 26, 2026.
 
