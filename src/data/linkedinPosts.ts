@@ -4,6 +4,148 @@ import type { BlogPost } from './blogPosts';
 
 export const linkedinPosts: BlogPost[] = [
   {
+    id: 'linkedin-the-last-mile-of-a-journey',
+    title: "The Last Mile of a Journey, But Not the End of the Road",
+    excerpt: "From punch cards at NYU in 1969 to a Georgia Tech master's in analytics: what going back to the classroom taught me about experience, curiosity and judgment in the age of AI.",
+    content: `<em>The last mile of my GT journey took just 19 seconds. Getting there took years of determination, curiosity and perseverance. <a href="https://www.linkedin.com/pulse/last-mile-journey-end-road-bob-katz-cma-cfm-cfp--nwkze/" class="text-navy underline" target="_blank" rel="noopener noreferrer">Watch the walk on LinkedIn</a>.</em>
+
+<em>From punch cards to artificial intelligence: a journey across seven decades of computing.</em>
+
+Yesterday, I walked across the commencement stage at the Georgia Institute of Technology to celebrate earning my Master of Science in Analytics, with a specialization in Computational Data Analytics.
+
+It was the last mile of a remarkable journey.
+
+But in many respects, it was also the beginning of another.
+
+When I entered NYU's School of Engineering in 1969, computers occupied entire rooms. We submitted programs on punch cards, waited for our results and hoped we hadn't misplaced a comma somewhere along the way.
+
+Artificial intelligence was largely an academic pursuit. The personal computer, the internet, cloud computing and generative AI were still in our future.
+
+Over the ensuing decades, my professional journey took me through engineering, finance, technology, executive management and consulting. I witnessed successive generations of technology transform how organizations operate, compete and make decisions.
+
+Yet, despite all those years of experience, I found myself increasingly drawn to a question:
+
+What if the most interesting chapter of my intellectual journey was still ahead of me?
+
+That question brought me to Georgia Tech.
+
+## Experience Is a Foundation, Not a Finish Line
+
+Returning to the classroom after decades in the business world was both exhilarating and humbling.
+
+Machine learning. Probability and statistics. Network science. Natural language processing. Simulation. Optimization.
+
+There were assignments that challenged my assumptions, mathematical proofs that tested my patience, programming errors that consumed far too many hours and occasions when experience alone was simply not enough.
+
+Occasionally, the math won.
+
+But I persisted.
+
+I came to Georgia Tech to level up and to see whether I could still keep up. What I discovered was that experience and education are not competing assets. They are complementary ones.
+
+Experience helps us recognize which questions are worth asking. Education gives us new tools with which to answer them.
+
+And intellectual curiosity keeps us asking better questions.
+
+## Go Ask Someone How They Did It
+
+Earlier this year, I prepared a student reflection speech for Georgia Tech's commencement. Although I was a finalist rather than the selected speaker, its central message remains something I would like to share with you.
+
+During my Machine Learning for Trading course, a discussion reminded me of research I had encountered decades earlier in a book by Norman Fosback.
+
+Rather than simply wondering how he had conducted that research so many years ago, I decided to contact him.
+
+Within two hours, he responded.
+
+His reply began: "In the 50 years since I wrote that book, you're the first person to ask me how I did it!"
+
+Think about that. A question spanning nearly half a century of financial research, prompted by a contemporary machine learning course, answered through a conversation made possible by modern technology.
+
+It reminded me that some of our most valuable learning experiences begin not with having an answer, but with having the curiosity and initiative to ask a question.
+
+Find the person. Ask them how.
+
+Never assume that a question is too elementary, that someone is too accomplished to approach or that it is too late to learn something new.
+
+<em>The reflection I wrote for the ceremony:</em>
+
+<span class="block border-l-4 border-navy pl-4 italic">Most of you will remember Georgia Tech as the beginning of something.<br/><br/>I came here after decades of building decision systems for executives, so for me it was something else: a test of whether what I thought I knew could survive contact with the math.<br/><br/>Occasionally, the math won.<br/><br/>But the moment I'll remember happened in a side chat in Machine Learning for Trading.<br/><br/>One of our teaching assistants wondered whether stocks performed better on a particular day of the week. I remembered a book I'd read decades earlier, Stock Market Logic, by Norman Fosback.<br/><br/>And suddenly I had a different question.<br/><br/>How had he done such sophisticated analysis fifty years ago? No Python. No laptop.<br/><br/>So I found an email address in Jupiter, Florida, and wrote to ask.<br/><br/>He answered in two hours.<br/><br/>"In the fifty years since I wrote that book, you're the first person to ask me how I did it."<br/><br/>Fifty years. And nobody had asked.<br/><br/>That's what Georgia Tech did for me. A question from a fellow student connected with something I'd carried around for half a century. Together, they made me curious enough to write to a stranger.<br/><br/>I've spent decades in rooms where people admire results without asking how they were produced.<br/><br/>So here's my ask.<br/><br/>When you admire a result, don't stop there. Find the person. Ask them how.<br/><br/>Some of them have been waiting a long time for that question.<br/><br/>I came here to find out whether I could still keep up.<br/><br/>You answered that. And you were generous about it.<br/><br/>Congratulations, fellow graduates.<br/><br/>Go ask someone how they did it.</span>
+
+## Learning in the Age of Artificial Intelligence
+
+It seems particularly fitting to be graduating at a moment when artificial intelligence is fundamentally reshaping the nature of work, education and professional expertise.
+
+Much of what once took days or weeks can now be accomplished in minutes.
+
+But the ability to generate an answer is not the same as the ability to evaluate it.
+
+If anything, the emergence of AI has reinforced my appreciation for the importance of human judgment, intellectual rigor, critical thinking and the willingness to challenge conventional wisdom.
+
+AI can help us find answers. Education helps us understand which answers deserve our confidence.
+
+The more powerful our tools become, the more important it is that we understand how to use them responsibly.
+
+<em>More on this: <a href="/blog/who-checks-the-work" class="text-navy underline">"Who Checks the Work When Everyone Has a Genius on Staff?"</a></em>
+
+## Gratitude
+
+No journey of this kind is accomplished entirely alone.
+
+To my wife, Helaine, and my kids, Rachel and Michael, thank you for your patience, encouragement and understanding through the countless evenings, weekends and holidays that became study time.
+
+<a href="/images/blog/linkedin/the-last-mile-of-a-journey-tech-tower.webp" target="_blank" rel="noopener noreferrer"><img src="/images/blog/linkedin/the-last-mile-of-a-journey-tech-tower.webp" alt="Bob Katz in cap and gown with family in front of Georgia Tech's Tech Tower" class="my-6 max-w-full md:max-w-md mx-auto h-auto rounded" loading="lazy"/></a>
+
+To my brother-in-law, Jerry, thank you for your support and belief in this undertaking.
+
+<a href="/images/blog/linkedin/the-last-mile-of-a-journey-shoulders-of-giants.webp" target="_blank" rel="noopener noreferrer"><img src="/images/blog/linkedin/the-last-mile-of-a-journey-shoulders-of-giants.webp" alt="Bob Katz in cap and gown on the steps below Georgia Tech's Tech Tower, his hands on the shoulders of a seated friend" class="my-6 max-w-full md:max-w-md mx-auto h-auto rounded" loading="lazy"/></a>
+
+<em>As Newton once said about standing on the shoulders of giants...</em>
+
+To my longtime friends, Tom McEachin and Joe Impellizeri, who took the time to write recommendations in support of my application to Georgia Tech, thank you for believing in my ability to take on this challenge. You helped open the door to an extraordinary chapter in my life.
+
+To my Panera Pals, thank you for your friendship, encouragement, good humor and the many conversations along the way. Never underestimate the importance of good friends, good conversation and a good cup of coffee in sustaining an ambitious undertaking.
+
+To the Georgia Tech faculty, teaching assistants and my fellow OMSA students around the world, thank you for challenging me, inspiring me and reminding me that learning is as much a collaborative experience as an individual pursuit.
+
+While there will be only one name on my diploma, there are many people whose friendship, encouragement and support helped me earn it.
+
+I came to Georgia Tech with decades of professional experience. I leave with new knowledge, new perspectives, new friendships and an even greater appreciation for how much remains to be learned.
+
+To all of you who shared this journey with me, thank you.
+
+## The Next Chapter
+
+While yesterday's walk across the commencement stage marked the completion of a degree, it did not mark the completion of my education.
+
+If there is one message I hope others take away from my journey, it is this:
+
+Don't allow your résumé, your career stage or the expectations of others to define the boundaries of your intellectual ambition.
+
+You don't have to abandon everything you have accomplished to begin something new. Everything you have learned along the way can become the foundation for what comes next.
+
+There is no expiration date on curiosity.
+
+There is no deadline for reinvention.
+
+And there is no finish line for learning.
+
+From punch cards to prompt engineering, from operations research to artificial intelligence, the journey continues.
+
+Still curious. Still building. Still learning.
+
+And now, proudly, a Georgia Tech alumnus.
+
+Go Jackets! 🐝
+
+<em>Originally published on <a href="https://www.linkedin.com/pulse/last-mile-journey-end-road-bob-katz-cma-cfm-cfp--nwkze/" class="text-navy underline" target="_blank" rel="noopener noreferrer">LinkedIn</a>.</em>`,
+    author: 'Bob Katz',
+    date: '2026-12-20',
+    category: 'Analytics',
+    image: '/images/blog/linkedin/the-last-mile-of-a-journey.webp',
+    readTime: '6 min',
+    slug: 'the-last-mile-of-a-journey',
+  },
+  {
     id: 'linkedin-analysis-is-now-free-judgment-still-isnt',
     title: "Analysis is now free. Judgment still isn't.",
     excerpt: "Back in the early years of my business career, we used to joke about the size of the report we would issue clients: the more pages, the better. However, if there's one thing I learned as a…",
