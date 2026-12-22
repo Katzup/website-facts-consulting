@@ -3,6 +3,134 @@ import type { BlogPost } from './blogPosts';
 
 export const factsPosts: BlogPost[] = [
   {
+    id: 'facts-cxo-advisory-letter-2026-12-23',
+    title: "CxO Advisory Letter: Week of December 23, 2026",
+    excerpt: 'Business owners and employees report the same AI productivity gains, but 78% of owners expect AI to raise their pay against 49% of employees. Also this week: AI-exposed industries pulled ahead on productivity, CFOs plan another 4% price increase in 2027 with the smallest firms planning more, and small-business optimism fell to its lowest point since 2024.',
+    content: `## This week
+
+Business owners and their employees report about the same productivity gains from AI. They disagree about who will get paid for them. In Anthropic's latest Economic Index survey, 78% of owners expect AI to raise their pay; only 49% of employees expect the same. The same report finds no sign yet that AI has changed unemployment or wages. It does find productivity growing faster in the industries that use AI most, and labor's share of output falling again since 2025. Prices are the other story: CFOs plan another 4% increase next year, and the smallest firms in the Fed's survey plan more, while small-business owners' outlook has fallen to its lowest point since 2024.
+
+## People &amp; workforce
+
+### Owners and employees see the same AI gains and expect different paychecks
+
+<em>Anthropic, "Anthropic Economic Index report: Undercurrents," by Russell Legate-Yang, Eva Lyubich, Ryan Heller, Maxim Massenkoff and Peter McCrory, December 15, 2026.</em> <a href="https://www.anthropic.com/research/economic-index-december-2026-report" class="text-navy underline" target="_blank" rel="noopener noreferrer">Anthropic report</a> (I use Anthropic's Claude in my practice; see the disclosure at the end.)
+
+<strong>What the evidence shows.</strong> The report combines public data (BEA output, BLS and Census employment, college enrollment) with Anthropic's monthly survey of Claude users and its own usage data. Industries are grouped by how much of their workers' tasks show up in Claude usage.
+
+- In the most AI-exposed quarter of industries, which includes computer systems, data processing, banks and software, annual labor productivity growth has sped up 6 percentage points more than in other industries since 2025. Productivity in these industries was already growing faster before ChatGPT. Anthropic's own estimate of what AI has added to U.S. productivity growth since 2025 is 0.3 to 1 percentage point a year. Its regression alone would have suggested 4.4.
+- The gaps in unemployment and real hourly pay between more and less AI-exposed workers have held steady since the end of the pandemic. Headcount in AI-exposed industries has declined since 2023 while it grew elsewhere.
+- Employees report large productivity gains almost as often as owners (70% against 78%; 77% for the self-employed). But 49% of employees expect AI to be good for their pay, against 69% of the self-employed and 78% of owners. The gap holds among people reporting the same productivity gain.
+- Labor's share of output began declining again in 2025, and Anthropic says the decline is concentrated in AI-exposed industries. Earlier research it cites finds that less than half of firm productivity gains reach workers.
+- Outside technical jobs, people mostly use Claude for computing work, not their core job. For salespeople, 34% of work conversations were computing tasks and 6% were sales tasks. Office and administrative work (12%) and writing and editing (10%) came next across occupations.
+- 25% of U.S. firms report using AI, up from 17% a year earlier (46% in the information sector). Four-year enrollment in computing majors has fallen almost 20% from its 2024 peak.
+
+<a href="/images/blog/facts/cxo-advisory-letter-2026-12-23-anthropic-productivity-by-industry.png" target="_blank" rel="noopener noreferrer"><img src="/images/blog/facts/cxo-advisory-letter-2026-12-23-anthropic-productivity-by-industry.png" alt="Industries that use AI more sped up more, with wide scatter: labor productivity growth since 2025 above each industry's 2020 to 2024 rate, plotted against AI exposure, for 20 industries Anthropic labeled, from software, data processing, securities and banks near the fitted line at the high-exposure end to petroleum, trucking and retail well below it. Positions are approximate, read from Anthropic's Figure 2." class="my-6 max-w-full h-auto rounded" loading="lazy"/></a>
+
+<a href="/images/blog/facts/cxo-advisory-letter-2026-12-23-anthropic-owner-employee-pay.png" target="_blank" rel="noopener noreferrer"><img src="/images/blog/facts/cxo-advisory-letter-2026-12-23-anthropic-owner-employee-pay.png" alt="Same AI gains, different expectations about pay: employees 70% report large productivity gains and 49% expect AI to help their pay; self-employed 77% and 69%; owners with employees 78% and 78%." class="my-6 max-w-full h-auto rounded" loading="lazy"/></a>
+
+<strong>How solid is it.</strong> VENDOR RESEARCH (an AI developer analyzing public statistics plus its own survey and usage data). The authors are unusually candid about the weak points: they chose 2025 as the start date partly after seeing the data, and other forces (interest rates, tariffs, remote work) overlap with AI's rise. Two more for this audience. First, "exposure" is measured by Claude usage, which tilts toward industries that were already growing fast. Second, the survey reaches people who pay for Claude personally, and the April-to-October comparison rests on about 650 of them. The owner/employee split is the finding I'd trust most, because it compares people within the same sample. The steady unemployment numbers also have a blind spot: if AI's first effect on jobs is hires that never happen rather than layoffs, the unemployment rate will not show it, and the decline in headcount in exposed industries since 2023 fits that pattern without proving it.
+
+<strong>Which roles it affects.</strong> CEO, CFO, CHRO/Chief People Officer, COO.
+
+<strong>For an SMB leadership team.</strong>
+
+- Ask each manager which of their people have become noticeably faster with AI in the past six months and what happened to the time saved. If nobody knows, you can't share the gain, and your staff will reach their own conclusion about where it went.
+- Decide before review season how productivity gains show up for the people producing them: a bonus pool, fewer hours, training, or a larger role. Employees already doubt they will benefit, so a written answer is worth more than a verbal one.
+- Expect your non-technical staff to be building small tools and automations. The report's sales example is the pattern: the gain comes from software work around the job. Those tools belong on the agent inventory from last week's Bain item.
+
+## Finance &amp; performance management
+
+### CFOs plan another 4% price increase in 2027, and the smallest firms plan more
+
+<em>Federal Reserve Banks of Richmond and Atlanta with Duke University's Fuqua School of Business, "The CFO Survey," fourth quarter 2026, released December 16, 2026.</em> <a href="https://www.richmondfed.org/research/national_economy/cfo_survey/data_and_results/2026/20261216_data_and_results" class="text-navy underline" target="_blank" rel="noopener noreferrer">Richmond Fed results</a> · <a href="https://www.richmondfed.org/press_room/press_releases/2026/the_cfosurvey_20261216" class="text-navy underline" target="_blank" rel="noopener noreferrer">News release</a>
+
+<strong>What the evidence shows.</strong> The survey was fielded November 2 to 20, 2026. Between 451 and 482 firms answered the questions about their own expectations.
+
+- Prices: the median firm plans a 4% increase in 2027, after 4% in 2026. The averages are 4.4% for 2027 and 6.0% for 2026.
+- Costs and pay: the median firm expects unit costs and average wages each to rise 4% in 2027. Median revenue growth expected for 2027 is 5%.
+- Hiring slows. Median headcount growth expected for 2027 is 1.3%. The average falls to 2.3% from 5.8% this year.
+- By firm size, from the survey's published data file: firms with fewer than 25 employees report a median price increase of 12% this year and plan 6% in 2027. Their median unit costs rose 6% this year and are expected to rise 5% next year, and they expect wages to rise 5% in both years. Firms with 500 or more employees plan 4% price increases, expect 4% unit cost growth and 3.75% wage growth.
+- Firms with 25 to 99 employees plan the most hiring: median headcount growth of 3.3% in 2027, against about 1% at firms with 500 or more.
+- About 85% of firms had energy- or fuel-driven cost increases in 2026, and almost 60% absorbed some or all of them in their margins.
+- Between February 2025 and February 2026, 46.1% of firms paid tariffs indirectly through higher prices and 21.5% paid them directly (or both). Firms that received or expect tariff refunds plan, on average, to hold 43% as cash and use 35% to pay down debt.
+- CFOs expect real GDP growth of 2.1% over the next four quarters and put the chance of a contraction at 11.6%. On a 0 to 100 scale, optimism about their own firm averages 69 at firms with fewer than 500 employees and 73 at larger ones. Their top concerns, in nearly equal measure, are customer demand, inflation and interest rates.
+
+<a href="/images/blog/facts/cxo-advisory-letter-2026-12-23-cfo-price-plans-by-size.png" target="_blank" rel="noopener noreferrer"><img src="/images/blog/facts/cxo-advisory-letter-2026-12-23-cfo-price-plans-by-size.png" alt="The smallest firms raised prices the most, and plan to again: median price increase of 12% in 2026 and 6% planned for 2027 at firms with fewer than 25 employees; 3% and 3% at 25 to 99; 4% and 3% at 100 to 499; 4% and 4% at 500 or more." class="my-6 max-w-full h-auto rounded" loading="lazy"/></a>
+
+<strong>How solid is it.</strong> INDEPENDENT SURVEY (run by two Federal Reserve Banks and a university). It has run quarterly since 2020 in its current form, with roughly 450 to 500 firms each quarter. The size breakdown is my own tabulation of the survey's posted data file, not a figure from the release, and each size group has only about 90 to 145 respondents, so I've used medians, which are less distorted by a few large answers than averages. These are plans, not results.
+
+<strong>Which roles it affects.</strong> CFO, Controller, CEO, COO, head of purchasing.
+
+<strong>For an SMB leadership team.</strong>
+
+- Assume your suppliers will ask for about 4% next year, and smaller suppliers for more. Before January, list your ten largest suppliers by spend, ask each for its 2027 price plan, and lock terms where you can.
+- Check, product line by product line, whether your 2026 price increases covered your 2026 cost increases. Most firms absorbed some of this year's energy costs; decide on purpose whether you will do that again in 2027.
+- Budget wage growth of 4% to 5%. The smallest firms in the survey expect 5%.
+
+## Small business conditions
+
+### Small-business owners' outlook fell to its lowest point since 2024, while price plans stay high
+
+<em>NFIB Research Center, "Small Business Economic Trends," November 2026, by William C. Dunkelberg and Holly Wade, released December 8, 2026.</em> <a href="https://www.nfib.com/wp-content/uploads/2026/12/NFIB-Nov.-2026-SBET-Report.pdf" class="text-navy underline" target="_blank" rel="noopener noreferrer">NFIB report</a> · <a href="https://bankingjournal.aba.com/2026/12/nfib-small-business-optimism-fell-to-95-2-in-november/" class="text-navy underline" target="_blank" rel="noopener noreferrer">ABA Banking Journal</a>
+
+<strong>What the evidence shows.</strong> NFIB surveyed a sample of 5,000 of its members in November 2026 and received 514 usable responses.
+
+- The Small Business Optimism Index fell 2.6 points to 95.2, the lowest since October 2024 and below the 53-year average of 98.0. Eight of its ten components declined. The share expecting better business conditions fell 17 points to a net -9%, the lowest since September 2024.
+- The Uncertainty Index rose 5 points to 89, against a historical average of 68.
+- A net 15% plan to add jobs in the next three months, the lowest since June. 35% have openings they cannot fill, and 51% of all owners report few or no qualified applicants. Labor quality was the top problem for the fifth straight month (24%), followed by inflation (18%, against a historical average of 7%).
+- A net 25% plan to raise compensation in the next three months, the highest since November 2024.
+- A net 30% raised average selling prices and a net 34% plan to, both well above the historical average of a net 14% raising prices.
+- 19% plan capital outlays in the next six months, the fourth straight monthly decline and 9 points below the historical average. The average rate on short-maturity loans rose to 8.9%, the highest since January.
+- NFIB's commentary: "The major driver of economic growth in the U.S. continues to be business investment, primarily AI related," while small-business capital spending "is not surging."
+
+<strong>How solid is it.</strong> INDEPENDENT SURVEY (a trade association surveying its own members). The series goes back to 1973, so month-to-month comparisons are meaningful, but the response rate is about 10%, and NFIB members are mostly Main Street firms: retailers, contractors and service businesses, smaller than the firms in the CFO Survey. December's reading comes out in mid-January.
+
+<strong>Which roles it affects.</strong> CEO/owner, CFO/Controller, COO.
+
+<strong>For an SMB leadership team.</strong>
+
+- If you are hiring, half of your peers say they are getting few or no qualified applicants. Put next year's raises for the people you already have in the budget before you budget for new hires.
+- Recheck your 2027 capital projects at a borrowing rate near 9%. If a project only works at last year's rate, decide now whether to fund it from cash, shrink it or defer it.
+- Read this next to the CFO Survey: larger firms plan to keep raising prices while small firms' sales expectations are weakening. If you are the smaller party in a supply relationship, negotiate next year's terms before your customers do.
+
+
+## The numbers
+
+- 78% vs 49%: Business owners vs employees who expect AI to help their pay, among Claude users reporting similar productivity gains (Anthropic)
+- 13 vs 5 points: How much more labor productivity grew in AI-exposed industries than in others since 2025, actual vs the 2020–2024 trend (Anthropic)
+- 0.3 to 1 point: Anthropic's own estimate of what AI has added to annual U.S. labor productivity growth since 2025 (Anthropic)
+- 4%: Median price increase CFOs plan for 2027 (Fed/Duke CFO Survey)
+- 12% → 6%: Median price increase at firms with fewer than 25 employees, 2026 vs planned 2027 (CFO Survey data, FACTS tabulation)
+- ~60%: Firms that absorbed some or all of this year's energy cost increases in their margins (CFO Survey)
+- 95.2: NFIB Small Business Optimism Index for November, the lowest since October 2024 (NFIB)
+- 51%: Small-business owners reporting few or no qualified applicants for open positions (NFIB)
+
+## What I'm watching
+
+Whether anyone starts counting the jobs that are never created. Unemployment won't show an AI effect if firms simply stop adding people as revenue grows. The measures that would show it are entry-level openings, how often departing employees are replaced, and hiring relative to revenue growth. NFIB's hiring plans fell to their lowest since June while 59% of owners were still hiring or trying to; December's reading in mid-January is the next look.
+
+Whether the productivity speedup spreads beyond software and finance. Anthropic says it will become more confident that AI is behind the gains if AI-exposed industries keep pulling ahead and others don't. The manufacturers that sped up with little AI use are the part I'd watch: if their gains come from selling into the AI build-out, they will fade when that spending slows.
+
+A follow-up I owe you. Last week I said the fourth-quarter CFO Survey should show whether small firms' planned rise in AI investment for 2026 happened. This edition didn't ask about AI, so that question is still open. I'll look for it in the next survey.
+
+Happy holidays to you, your families and your teams, and thank you for reading this year.
+
+Disclosure: I use Anthropic's Claude and OpenAI's ChatGPT in my practice. Both were used to research, analyze and draft this letter and to build its charts.
+
+This letter is general information, not legal, tax, accounting or investment advice.
+
+FACTS Consulting — Finance, Analytics, Consultative Transformational Services
+
+We Make You Smarter.`,
+    author: 'Bob Katz',
+    date: '2026-12-23',
+    category: 'CxO Advisory',
+    image: '/images/blog/facts/cxo-advisory-letter-2026-12-23.jpg',
+    readTime: '10 min',
+    slug: 'cxo-advisory-letter-2026-12-23',
+  },
+  {
     id: 'facts-locker-room-logic-cleveland',
     title: "Locker Room Logic: The Cleveland File",
     excerpt: "Five of Cleveland's favorite sports arguments, from 2016's two 3-1 series and the Guardians' Octobers since 1948 to Red Right 88, the Browns' analytics front office and the Deshaun Watson trade, tested against the evidence, with what each one means for running a business.",
