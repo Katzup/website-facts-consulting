@@ -3,6 +3,184 @@ import type { BlogPost } from './blogPosts';
 
 export const factsPosts: BlogPost[] = [
   {
+    id: 'facts-cxo-advisory-letter-2026-12-30',
+    title: "CxO Advisory Letter: Week of December 30, 2026",
+    excerpt: '84% of finance leaders expect AI spending to rise in 2027, and 29% consistently measure what it returns. Also this week: large-company CFO confidence slipped to its only "medium" reading of 2026, the S&P 500 now has as many CIOs as CFOs, ransomware victims with MFA were still encrypted, and half of SMBs say they use AI agents.',
+    content: `## This week
+
+In Grant Thornton's Q4 survey, 90% of finance leaders expect net profit to grow in the next year, the highest share in 19 quarters. Over the same weeks, the confidence score in Deloitte's CFO Signals survey of billion-dollar companies slipped to 5.7, the only reading this year that Deloitte rated "medium" rather than "high." The two samples differ and neither is wrong, but the year is ending with finance chiefs more sure about their own companies than about the conditions those companies operate in. The same Grant Thornton survey finds 84% expecting AI spending to rise in 2027 and 29% consistently measuring what AI returns, which is the number I would put in front of a budget committee this month.
+
+## Finance &amp; performance management
+
+### AI budgets are rising faster than anyone is measuring them
+
+<em>Grant Thornton, "Profit forecast soars as CFOs prepare for 2027," 2026 Q4 CFO Survey executive summary, December 2026.</em> <a href="https://grantthornton.com/insights/survey-reports/cfo-survey/2026/profit-forecast-soars" class="text-navy underline" target="_blank" rel="noopener noreferrer">Article</a> · <a href="https://www.grantthornton.com/content/dam/grantthornton/website/assets/content-page-files/campaigns/q4-cfo-survey-2026/261207-adv-2026-q4-cfo-survey-exec-summary-261211.pdf.coredownload.inline.pdf" class="text-navy underline" target="_blank" rel="noopener noreferrer">Report (PDF)</a>
+
+<strong>What the evidence shows.</strong> Grant Thornton surveyed 227 U.S. senior finance leaders between November 4 and 13, 2026. By title, 36% were CFOs, 28% directors of finance, 12% EVPs or SVPs of finance, and the rest VPs of finance, controllers, treasurers and chief accounting officers. 56% work at private for-profit companies.
+
+- 84% expect total AI investment to rise in 2027 compared with 2026; 48% plan a significant increase. 69% expect IT and digital transformation expenses to rise over the next 12 months, a six-year high.
+- Only 29% consistently measure AI results against defined business cases, KPIs or ROI targets.
+- The money is coming from several places (respondents could pick up to three). Half are combining new funding with budget reallocations. By source: new funding added to the overall budget (37%), savings from AI initiatives already running (35%), individual business unit budgets (30%), reallocation from other operating expenses (29%), from other tech initiatives (24%), and from workforce or labor costs (11%).
+- The top AI investment priority for 2027 is cybersecurity and privacy controls for AI (45%), followed by data infrastructure and modernization (33%), employee productivity tools (28%), customer-facing AI products (26%) and AI governance, risk and compliance (25%).
+- 52% expect training and development costs to rise, a high for the survey. 35% expect to increase hiring over the next six months; 29% expect potential layoffs, below the 19-quarter average of 34%.
+- 90% expect net profit growth over the next 12 months, and 46% expect growth above 10%. Only 53% are optimistic about the U.S. economy.
+- Grant Thornton flags the 30% funding AI through business unit budgets as a risk of fragmented platforms, vendors and architectures. Its chief growth officer, Paul Melville, expects that responsible use "will include a discussion of which large language model people are using and whether it's appropriate for the function."
+
+<a href="/images/blog/facts/cxo-advisory-letter-2026-12-30-gt-ai-funding-2027.png" target="_blank" rel="noopener noreferrer"><img src="/images/blog/facts/cxo-advisory-letter-2026-12-30-gt-ai-funding-2027.png" alt="Where the 2027 AI budget comes from: new funding combined with reallocations 50%, new funding added to the budget 37%, savings from AI already running 35%, business unit budgets 30%, other operating expenses 29%, other tech initiatives 24%, workforce or labor costs 11%. Respondents could choose up to three." class="my-6 max-w-full h-auto rounded" loading="lazy"/></a>
+
+<strong>How solid is it.</strong> INDEPENDENT SURVEY (run by an advisory firm that sells AI and finance-modernization services). The sample is modest and the summary does not report respondents' company revenue, so the mid-market share is unknown; 10% of respondents are from government, schools or universities. One oddity: the PDF Grant Thornton posted still carries template placeholder text on its first two pages. The survey pages themselves read as final, and the figures here come from those pages.
+
+<strong>Which roles it affects.</strong> CFO, Controller/Chief Accounting Officer, CIO/CTO, CAIO, CPO (People).
+
+<strong>For an SMB leadership team.</strong>
+
+- Before the 2027 budget is final, require every AI line item above a threshold you choose (say $25,000) to carry a written business case with one metric and a date for checking it. You will then be in the 29%, which is a short list to join.
+- Ask finance to list which AI spending sits in department budgets rather than the IT or central budget. If more than a third does, decide this quarter who approves new AI tools, and whether a second tool doing the same job gets funded.
+
+### Large-company CFOs ended the year less sure of the economy than of themselves
+
+<em>Deloitte, Q4 2026 CFO Signals, released December 21, 2026.</em> <a href="https://www.deloitte.com/us/en/insights/topics/leadership/cfo-survey-data-dashboard.html" class="text-navy underline" target="_blank" rel="noopener noreferrer">Deloitte CFO Signals dashboard</a> · <a href="https://www.cfo.com/news/cfos-close-the-year-with-less-optimism-than-at-the-start/886422/" class="text-navy underline" target="_blank" rel="noopener noreferrer">CFO.com</a> · <a href="https://www.constellationr.com/insights/news/cfos-dogged-ai-deployment-concerns-cybersecurity-risks" class="text-navy underline" target="_blank" rel="noopener noreferrer">Constellation Research</a>
+
+<strong>What the evidence shows.</strong> Deloitte surveyed 200 CFOs at companies with at least $1 billion in revenue in the U.S., Canada and Mexico, fielded November 17 to December 7.
+
+- Its confidence score slipped to 5.7 out of 10 from 6.1 in Q3 and 6.6 a year earlier. It was the only 2026 reading Deloitte rated "medium" rather than "high."
+- 86% are optimistic about their own company's prospects, down from 90%.
+- Expected revenue growth over the next 12 months fell to 3.5% from 4.6%. Expected earnings growth is 3.3% and capital spending growth 3.2%.
+- Cybersecurity is the most-cited external risk (57%), ahead of the economy (52%), supply chains (46%) and inflation (43%). Technology deployment, which Deloitte defines to include generative AI, is the top internal risk (49%).
+
+<strong>How solid is it.</strong> INDEPENDENT SURVEY, large-company sample only. The figures come from Deloitte's own CFO Signals dashboard and two press reports (CFO.com and Constellation Research, both December 21); I could not find Deloitte's press release for the quarter. The press reports gave 85% for company optimism; Deloitte's dashboard shows 86%, which is what I've used.
+
+<strong>Which roles it affects.</strong> CEO, CFO, CIO/CTO, CISO.
+
+<strong>For an SMB leadership team.</strong>
+
+- These CFOs cut their revenue expectations by more than a point in one quarter. If your 2027 plan assumes more growth than 2026 delivered, write down which customers or products produce the difference, and set a mid-year date to cut discretionary spending if they haven't.
+- Cybersecurity is their top external risk and technology deployment, including generative AI, their top internal one. Put both on one agenda: who approves a new AI tool's access to company data (see the Sophos item below).
+
+## C-suite role shifts
+
+### The S&amp;P 500 now has as many sitting CIOs as CFOs, and most new ones came from outside
+
+<em>Spencer Stuart, "S&amp;P 500 C-Suite Snapshot 2026: Profiles in Functional Leadership," December 2026.</em> <a href="https://www.spencerstuart.com/research-and-insight/sp-500-c-suite-snapshot-2026-profiles-in-functional-leadership" class="text-navy underline" target="_blank" rel="noopener noreferrer">Report</a>
+
+<strong>What the evidence shows.</strong> Spencer Stuart profiled 3,867 executives in nine C-suite roles at S&amp;P 500 companies, with data as of June 30, 2026.
+
+- The number of CIOs rose 7%, from 459 in 2025 to 490, against 489 CFOs. Chief supply chain officers rose 12% to 373. The firm says the CIO increase reflects "the growing importance of AI and technology to company strategy and performance."
+- 54% of sitting CIOs were hired from outside, and 65% of the CIOs appointed in the past year came from outside. Across all nine roles, 58% of executives were internal appointments and 42% external.
+- For CIOs, the firm writes that experience leading AI, data and enterprise technology transformation "can matter more" than having held the CIO title before. Only 40% of sitting CIOs held the role before.
+- Average tenure: CEO 7.4 years, chief legal officer 6.1, CIO 5.0, CHRO 4.9, CFO 4.5, CMO 4.1, COO 3.8. Annual turnover was 18% for CFOs and COOs, 13% for CIOs.
+- A quarter or more of CFOs, CHROs and CMOs leave within the first 14 months of a new CEO's tenure, and half are gone within four years.
+- The report covers no chief AI or chief data officer roles.
+
+<a href="/images/blog/facts/cxo-advisory-letter-2026-12-30-spencer-stuart-cio-outside-hires.png" target="_blank" rel="noopener noreferrer"><img src="/images/blog/facts/cxo-advisory-letter-2026-12-30-spencer-stuart-cio-outside-hires.png" alt="More than half of S&amp;P 500 CIOs were hired from outside: 65% of CIOs appointed in the past year, 54% of all sitting CIOs, and 42% across all nine C-suite roles." class="my-6 max-w-full h-auto rounded" loading="lazy"/></a>
+
+<strong>How solid is it.</strong> PRIMARY DATA (a count of public-company executives compiled by a search firm, not a survey). The weakness for this audience is scale: S&amp;P 500 practice usually takes years to reach a $50 million company, and a search firm has an interest in external hiring.
+
+<strong>Which roles it affects.</strong> CEO, CIO/CTO, CFO, CHRO/CPO, CMO, GC.
+
+<strong>For an SMB leadership team.</strong>
+
+- If your senior technology leader reports to the CFO or the COO, ask the CEO whether that line still fits a role that now owns the AI program. Decide it as part of 2027 planning rather than after a failed project forces it.
+- Write a one-page succession note for your CFO and top technology seat that names an internal candidate or states plainly that you would hire from outside. For the technology seat, describe the transformation experience you want rather than the title.
+
+### Executives outside IT now run much of the company's technology, and most say they lack the knowledge to decide it well
+
+<em>Gartner, press release, December 16, 2026, as republished by FinTech BizNews.</em> <a href="https://www.gartner.com/en/newsroom/press-releases/2026-12-16-gartner-survey-finds-only-24-percent-of-executives-say-their-c-suite-shares-accountability-for-technology-workforce-enablement-outcomes" class="text-navy underline" target="_blank" rel="noopener noreferrer">Gartner release</a> · <a href="https://fintechbiznews.com/fintech-technology/non-tech-executives-preparing-teams-to-run-ai" class="text-navy underline" target="_blank" rel="noopener noreferrer">FinTech BizNews</a>
+
+<strong>What the evidence shows.</strong> Gartner surveyed 251 C-suite members at commercial businesses with at least $1 billion in revenue, May through June 2026.
+
+- On average, 22% of full-time employees who report to non-technology executives are dedicated to building, managing or implementing technology, and 81% of those executives have added technology headcount over the past three years.
+- Nearly one-quarter of those executives' operating budgets goes to technology, and they spend nearly one-third of their own time managing technology initiatives.
+- Only 32% agreed that leaders in their function understand technology well enough to decide investment priorities, trade-offs and risks. Only 36% are clear on which technology decisions their function can make on its own.
+- Only 24% say their C-suite shares accountability for technology workforce enablement tied to AI outcomes, and 23% for compliance and risk management.
+- Gartner's analyst Jennifer Carter says many of these executives "lack the knowledge and decision rights to translate it into AI value."
+
+<strong>How solid is it.</strong> INDEPENDENT SURVEY. Large-company sample, small n, fieldwork six months old. I read it through FinTech BizNews's republication of the release, because Gartner's site blocks automated access.
+
+<strong>Which roles it affects.</strong> CIO/CTO, CFO, CMO, CRO, COO, CPO (People), CAIO.
+
+<strong>For an SMB leadership team.</strong>
+
+- Ask each department head to list the people on their team who spend most of their time on systems, data or automation. Add those salaries to IT spending and look at the true total before you set the 2027 IT budget.
+- Put a one-page decision-rights table in front of the leadership team: which technology purchases a department can make alone, which need IT sign-off, and which need the CEO or CFO. Read it alongside Grant Thornton's finding that 30% of companies are funding AI from business unit budgets.
+
+## Tech/IT strategy for the mid-market
+
+### Ransomware victims had MFA, backups and firewalls, and were still encrypted
+
+<em>Sophos, "The State of Ransomware in Enterprise 2026."</em> <a href="https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-enterprise-2026" class="text-navy underline" target="_blank" rel="noopener noreferrer">Sophos summary</a>
+
+<strong>What the evidence shows.</strong> Sophos surveyed 1,097 IT and cybersecurity leaders at organizations with 1,001 to 5,000 employees in 17 countries, January to March 2026. Every respondent's organization had been hit by ransomware in the prior 12 months. Sophos defines mid-sized as 100 to 1,000 employees and reports some figures for that group.
+
+- Identity-based vectors started 76% of attacks, up from 67%. Compromised credentials were the top single root cause (27%), ahead of malicious email (25%) and phishing (21%). Exploited vulnerabilities fell to 20%, from 36% in 2023.
+- 97% of victims hit through credential attacks had MFA in place, and 66% of those were still encrypted. Firewalls flagged 64% of attacks before deployment, and 51% of those still ended in encryption.
+- 55% of attacks encrypted data, up from 49%. 67% restored from backups, up from 53%. 54% paid the ransom.
+- Median enterprise ransom demand: $2 million, up from $1.03 million; median payment $1.54 million. For mid-sized organizations, the median demand fell to $300,000 and the median payment to $260,000, and 41% paid.
+- Mean recovery cost excluding ransom was $2.12 million for enterprises against $1.26 million for mid-sized organizations.
+
+<a href="/images/blog/facts/cxo-advisory-letter-2026-12-30-sophos-mfa-encrypted.png" target="_blank" rel="noopener noreferrer"><img src="/images/blog/facts/cxo-advisory-letter-2026-12-30-sophos-mfa-encrypted.png" alt="MFA was there. The encryption happened anyway: 97% of victims hit through stolen credentials had MFA, and 66% of those were still encrypted; firewalls flagged 64% of attacks first, and 51% of those were still encrypted." class="my-6 max-w-full h-auto rounded" loading="lazy"/></a>
+
+<strong>How solid is it.</strong> VENDOR SURVEY (Sophos sells security products and services). It samples only victims, so it says what happened to companies that were attacked, not how likely an attack is. No outside research firm is named, and the summary page carries no date. The mid-sized figures are given without that group's sample size, and I read the summary page rather than the full report.
+
+<strong>Which roles it affects.</strong> CIO/CTO, CISO, CFO, GC, CEO.
+
+<strong>For an SMB leadership team.</strong>
+
+- Ask IT which MFA methods you allow. If text-message or push-approval codes are still accepted for administrators, email or remote access, set a date this quarter to move those accounts to phishing-resistant methods (hardware keys or device-bound passkeys).
+- Have the CFO and the IT lead write down, before an incident, who decides on a ransom payment, what the insurer requires, and the most the company would pay. A $260,000 median payment is a board-level decision for most firms in this readership, and it should not be made for the first time during an incident.
+
+## AI adoption in SMBs
+
+### Half of small and mid-sized businesses say they use AI agents, and most say they cannot build them
+
+<em>Salesforce, "SMB Leaders Say AI Helps Them Stay Competitive and Lean, Even as 54% Lack In-House Agent-Building Expertise," December 8, 2026; Small and Medium Business Trends Report, 7th edition.</em> <a href="https://www.salesforce.com/news/stories/smb-ai-trends/" class="text-navy underline" target="_blank" rel="noopener noreferrer">Salesforce news</a> · <a href="https://www.salesforce.com/small-business/smb-trends/" class="text-navy underline" target="_blank" rel="noopener noreferrer">Report page</a>
+
+<strong>What the evidence shows.</strong> Salesforce received 3,100 responses from leaders of businesses with 300 or fewer employees in 18 markets, July 28 to September 1, 2026. Respondents were third-party panelists; AI use is self-reported.
+
+- 90% say their companies use AI and 50% say they use AI agents. 54% say setting up agents takes more technical expertise than they have in-house, including 53% of companies already using agents.
+- The average SMB uses 10 applications to run the business but connects 3 data sources to AI.
+- 94% of leaders using AI say it lets their team take on work that once needed more staff, and 85% call AI tools critical for staying competitive without adding staff. Yet 71% of SMBs using AI still plan to grow their teams.
+- 68% say AI output usually needs editing. Leaders at agent-using firms were more likely to say output meets their quality standards (93% against 79%).
+- 83% of SMBs with agents expect growth next year, against 67% of those without.
+- 89% expect AI investment to rise over the next year, up from 72% in 2024.
+
+<strong>How solid is it.</strong> VENDOR SURVEY (Salesforce sells AI agents to this market). Adoption is self-reported with no definition of "agent," and the agent-versus-growth comparison is correlation: growing firms may simply buy more software. The full report is gated; these figures come from the news release and the report page, and the survey firm is not named. For calibration, the Census Bureau's <a href="https://census.gov/library/stories/2026/05/ai-use-businesses.html" class="text-navy underline" target="_blank" rel="noopener noreferrer">Business Trends and Outlook Survey</a> put AI use at 19.8% of U.S. employer businesses in early May 2026.
+
+<strong>Which roles it affects.</strong> CEO, COO, CIO/CTO, CAIO, CMO, CPO (People).
+
+<strong>For an SMB leadership team.</strong>
+
+- If you run agents today, find out who built them and who could fix them. If the answer is one employee or one vendor contact, document each agent's purpose, data access and owner before that person leaves.
+- Count the systems your business runs on and the ones connected to any AI tool. Pick the one unconnected system whose data would most improve the AI output you already pay for (often the ERP or CRM) and price that integration before buying another AI license.
+
+## The numbers
+
+- 29%: U.S. finance leaders who consistently measure AI results against a business case, KPIs or ROI targets; 84% expect AI spending to rise in 2027 (Grant Thornton Q4 2026 CFO Survey)
+- 5.7 out of 10: Deloitte's CFO confidence score for Q4 2026, down from 6.1, the only "medium" reading of the year (Deloitte CFO Signals)
+- 490 vs. 489: Sitting CIOs vs. CFOs in the S&amp;P 500, mid-2026 (Spencer Stuart)
+- 32%: Non-technology executives at $1B+ firms who say their function understands technology well enough to make investment decisions (Gartner, Dec. 16, 2026)
+- 66%: Ransomware victims hit through credential attacks who had MFA and were still encrypted (Sophos, vendor survey)
+- 54%: SMB leaders who say setting up AI agents takes more expertise than they have in-house (Salesforce, vendor survey)
+
+## What I'm watching
+
+Tariff refunds as a 2027 cash source. Grant Thornton finds two-thirds of companies have filed or plan to file for tariff refunds and 22% have received one; in last week's CFO Survey, refund recipients planned to hold 43% as cash and use 35% to pay down debt. Neither survey says how large the refunds are relative to revenue, so I can't yet tell whether this is a rounding error or a meaningful one-time lift for mid-sized importers.
+
+Model choice as a cost control. Grant Thornton's survey commentary argues that companies are overspending by using models more expensive than the task needs and sending them unnecessary context. That is plausible, and it fits last week's Bain data on unbudgeted agent costs, but I have not seen measured evidence of how much of a typical AI bill this explains.
+
+Technology work moving into the business units. Gartner's numbers and Grant Thornton's 30% business-unit funding share point the same way. Nobody has yet measured whether companies that let functions run their own technology get better or worse AI results, and I suspect the answer depends more on decision rights than on where the budget sits.
+
+This letter is general information, not legal, tax, accounting or investment advice.
+
+FACTS Consulting — Finance, Analytics, Consultative Transformational Services`,
+    author: 'Bob Katz',
+    date: '2026-12-30',
+    category: 'CxO Advisory',
+    image: '/images/blog/facts/cxo-advisory-letter-2026-12-30.jpg',
+    readTime: '12 min',
+    slug: 'cxo-advisory-letter-2026-12-30',
+  },
+  {
     id: 'facts-cxo-advisory-letter-2026-12-23',
     title: "CxO Advisory Letter: Week of December 23, 2026",
     excerpt: 'Business owners and employees report the same AI productivity gains, but 78% of owners expect AI to raise their pay against 49% of employees. Also this week: AI-exposed industries pulled ahead on productivity, CFOs plan another 4% price increase in 2027 with the smallest firms planning more, and small-business optimism fell to its lowest point since 2024.',
