@@ -1,6 +1,11 @@
 # Redirects from the old WordPress site (factservices.com, retired 2026).
 # Processed before netlify.toml, so these win over the single-page-app fallback.
 
+# --- 100 Questions campaign page: not rebuilt yet, so send visitors to CxO Advisor.
+# --- 302 (temporary) so this can become a landing page again later.
+/100questions      /cxo-advisor      302
+/100-questions     /cxo-advisor      302
+
 # --- Blog posts: old /slug/ -> /blog/slug ---
 /apple-cpu-benchmarking                                                 /blog/apple-cpu-benchmarking  301
 /the-future-for-bitcoin-et-al                                           /blog/the-future-for-bitcoin-et-al  301
