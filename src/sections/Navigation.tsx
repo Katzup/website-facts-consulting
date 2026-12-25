@@ -1,12 +1,17 @@
 import { useState, useEffect } from 'react';
+import { useLocation } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Menu } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import { scrollToSection } from '@/lib/scrollToSection';
 
 const Navigation = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  // Only the home page has a dark section behind the menu; elsewhere the white
+  // menu text needs its own background.
+  const isHome = useLocation().pathname === '/';
 
   useEffect(() => {
     const handleScroll = () => {
@@ -29,13 +34,6 @@ const Navigation = () => {
     { name: 'Contact', href: '#contact' },
   ];
 
-  const scrollToSection = (href: string) => {
-    const element = document.querySelector(href);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
-
   // The mobile sheet locks page scrolling while open, so close it first and
   // scroll once its 300ms close animation has finished.
   const handleMobileNav = (href: string) => {
@@ -49,7 +47,7 @@ const Navigation = () => {
       animate={{ y: 0 }}
       transition={{ duration: 0.6, ease: [0.25, 0.46, 0.45, 0.94] }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled
+        isScrolled || !isHome
           ? 'bg-dark-blue/95 backdrop-blur-md shadow-lg'
           : 'bg-transparent'
       }`}

@@ -19,9 +19,12 @@ import CxoAdvisor from './pages/CxoAdvisor';
 import Team from './pages/Team';
 import Partners from './pages/Partners';
 import NotFound from './pages/NotFound';
+import { useScrollToHash } from './hooks/useScrollToHash';
 import './App.css';
 
 function HomePage() {
+  useScrollToHash();
+
   return (
     <>
       <Navigation />
