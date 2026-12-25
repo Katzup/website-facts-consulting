@@ -18,6 +18,7 @@ import SentientEdge from './pages/SentientEdge';
 import CxoAdvisor from './pages/CxoAdvisor';
 import Team from './pages/Team';
 import Partners from './pages/Partners';
+import NotFound from './pages/NotFound';
 import './App.css';
 
 function HomePage() {
@@ -53,6 +54,7 @@ function App() {
         <Route path="/cxo-advisor" element={<CxoAdvisor />} />
         <Route path="/team" element={<Team />} />
         <Route path="/partners" element={<Partners />} />
+        <Route path="*" element={<NotFound />} />
       </Routes>
     </Router>
   );
